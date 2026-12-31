@@ -1,0 +1,172 @@
+# Cerebral cortex and diencephalon
+@ central-sulcus
+d.pt Sulco da face lateral do hemisfério cerebral que separa o lobo frontal do lobo parietal. À sua frente fica o giro pré-central e, atrás, o giro pós-central.
+d.en Sulcus on the lateral surface of the cerebral hemisphere that separates the frontal lobe from the parietal lobe. The precentral gyrus lies in front of it and the postcentral gyrus behind.
+f.pt Marca o limite entre o córtex motor primário e o córtex somatossensitivo primário.
+f.en Marks the boundary between the primary motor cortex and the primary somatosensory cortex.
+r anterior: precentral-gyrus | posterior: postcentral-gyrus
+s SP:NBK549789; SP:NBK554483; SP:NBK542179; GR:820
+k separates the frontal lobe
+
+@ parieto-occipital-sulcus
+d.pt Sulco profundo da face medial do hemisfério, que separa o lobo parietal do occipital e encontra o sulco calcarino. Só um trecho curto aparece na face lateral.
+d.en Deep sulcus on the medial surface of the hemisphere that separates the parietal lobe from the occipital lobe and joins the calcarine sulcus. Only a short part is seen on the lateral surface.
+f.pt Serve de limite entre os lobos parietal e occipital.
+f.en Serves as the boundary between the parietal and occipital lobes.
+r anterior: precuneus | posterior: cuneus
+s GR:820; GR:823; SP:NBK549789; SP:NBK554483
+k deep cleft
+
+@ calcarine-sulcus
+d.pt Sulco da face medial do lobo occipital, entre o cúneo, acima, e o giro lingual, abaixo.
+d.en Sulcus on the medial surface of the occipital lobe, between the cuneus, above, and the lingual gyrus, below.
+f.pt Suas margens abrigam o córtex visual primário.
+f.en Its banks house the primary visual cortex.
+c.pt A lesão bilateral do córtex visual primário pode causar cegueira cortical.
+c.en Bilateral damage to the primary visual cortex can cause cortical blindness.
+r superior: cuneus | inferior: lingual-gyrus
+s SP:NBK544320; GR:820; SP:NBK537247
+k primary visual cortex; cortical blindness
+
+@ superior-frontal-gyrus
+d.pt Giro do lobo frontal acima do sulco frontal superior. Continua na face medial do hemisfério.
+d.en Gyrus of the frontal lobe above the superior frontal sulcus. It continues onto the medial surface of the hemisphere.
+f.pt No hemisfério dominante, participa da memória de trabalho; no outro, do controle dos impulsos.
+f.en In the dominant hemisphere it takes part in working memory; in the other, in impulse control.
+r inferior: middle-frontal-gyrus | supplied-by: anterior-cerebral-artery
+s GR:821; SP:NBK554483; SP:NBK532297
+k working memory; impulse control
+
+@ middle-frontal-gyrus
+d.pt Giro do lobo frontal entre os sulcos frontais superior e inferior.
+d.en Gyrus of the frontal lobe between the superior and inferior frontal sulci.
+f.pt Contém o campo ocular frontal, que comanda os movimentos sacádicos dos olhos para o lado oposto.
+f.en Contains the frontal eye field, which commands saccadic eye movements toward the opposite side.
+c.pt A lesão do campo ocular frontal pode desviar os olhos para o lado lesado.
+c.en Damage to the frontal eye field may cause the eyes to deviate toward the side of the lesion.
+r superior: superior-frontal-gyrus
+s GR:822; SP:NBK549789; SP:NBK537247
+k frontal eye field; saccadic eye movement
+
+@ paracentral-lobule
+d.pt Área do hemisfério cerebral onde a parte mais alta do giro pré-central se prolonga.
+d.en Area of the cerebral hemisphere onto which the uppermost part of the precentral gyrus continues.
+f.pt Contém o controle motor do pé, da perna e da coxa.
+f.en Contains the motor control of the foot, leg and thigh.
+c.pt A oclusão da artéria cerebral anterior causa fraqueza do membro inferior.
+c.en Occlusion of the anterior cerebral artery causes weakness of the lower limb.
+r supplied-by: anterior-cerebral-artery
+s SP:NBK544218; SP:NBK554616; SP:NBK534818; GR:849
+k foot; lower extremity weakness
+
+@ superior-parietal-lobule
+d.pt Parte do lobo parietal acima do sulco intraparietal e atrás do sulco pós-central.
+d.en Part of the parietal lobe above the intraparietal sulcus and behind the postcentral sulcus.
+f.pt Faz parte do córtex parietal, que processa a informação somatossensitiva.
+f.en Belongs to the parietal cortex, which processes somatosensory information.
+r inferior: inferior-parietal-lobule | anterior: postcentral-gyrus
+s GR:823; SP:NBK542179
+k somatosensory information
+
+@ inferior-parietal-lobule
+d.pt Parte do lobo parietal abaixo do sulco intraparietal. Divide-se nos giros supramarginal e angular.
+d.en Part of the parietal lobe below the intraparietal sulcus. It is divided into the supramarginal and angular gyri.
+f.pt No hemisfério dominante, participa da linguagem.
+f.en In the dominant hemisphere it takes part in language.
+c.pt A lesão do lobo parietal dominante, em geral o esquerdo, causa agrafia, acalculia, agnosia dos dedos e confusão entre direita e esquerda. A do lobo não dominante causa negligência do lado oposto.
+c.en Damage to the dominant parietal lobe, usually the left, causes agraphia, acalculia, finger agnosia and left-right disorientation. Damage to the nondominant lobe causes neglect of the opposite side.
+r superior: superior-parietal-lobule
+s GR:823; SP:NBK574552; SP:NBK549789
+k hemispatial neglect; acalculia
+
+@ supramarginal-gyrus
+d.pt Giro do lóbulo parietal inferior que contorna a extremidade posterior do sulco lateral.
+d.en Gyrus of the inferior parietal lobule that arches over the posterior end of the lateral sulcus.
+f.pt No hemisfério dominante, faz parte da área de Wernicke, da linguagem.
+f.en In the dominant hemisphere it belongs to the Wernicke language area.
+r posterior: angular-gyrus | anterior: postcentral-gyrus
+s GR:823; SP:NBK574552
+k wernicke s language area
+
+@ cuneus
+d.pt Área em cunha da face medial do lobo occipital, entre o sulco calcarino e o sulco parieto-occipital.
+d.en Wedge-shaped area on the medial surface of the occipital lobe, between the calcarine sulcus and the parieto-occipital sulcus.
+f.pt Contém a margem superior do córtex visual primário, que recebe a metade inferior do campo visual do lado oposto.
+f.en Contains the upper bank of the primary visual cortex, which receives the lower half of the opposite visual field.
+r inferior: lingual-gyrus
+s GR:823; SP:NBK544320; SP:NBK553189
+k wedge shaped; inferior visual field
+
+@ lingual-gyrus
+d.pt Giro da face medial do lobo occipital, entre o sulco calcarino e o sulco colateral. À frente, une-se ao giro para-hipocampal.
+d.en Gyrus on the medial surface of the occipital lobe, between the calcarine sulcus and the collateral sulcus. In front, it joins the parahippocampal gyrus.
+f.pt Contém a margem inferior do córtex visual primário.
+f.en Contains the lower bank of the primary visual cortex.
+r superior: cuneus | anterior: parahippocampal-gyrus
+s GR:823; SP:NBK544320
+k primary visual cortex
+
+@ parahippocampal-gyrus
+d.pt Giro da face medial do lobo temporal, entre a fissura do hipocampo, acima, e o sulco colateral, abaixo. A extremidade anterior se curva e forma o úncus.
+d.en Gyrus on the medial surface of the temporal lobe, between the hippocampal fissure, above, and the collateral sulcus, below. Its anterior end curves back to form the uncus.
+f.pt Faz parte do lobo límbico e se liga ao giro do cíngulo. Participa da memória e do reconhecimento de cenas.
+f.en Belongs to the limbic lobe and is connected with the cingulate gyrus. It takes part in memory and scene recognition.
+r posterior: lingual-gyrus | adjacent: hippocampus
+s GR:825-826; SP:NBK538491
+k uncus; limbic lobe; scene recognition
+
+@ transverse-temporal-gyri
+d.pt Giros curtos na face superior do giro temporal superior, escondidos no sulco lateral. O mais anterior e longo é o giro de Heschl.
+d.en Short gyri on the upper surface of the superior temporal gyrus, hidden in the lateral sulcus. The most anterior and longest is the Heschl gyrus.
+f.pt O giro de Heschl contém o córtex auditivo primário.
+f.en The Heschl gyrus contains the primary auditory cortex.
+r inferior: superior-temporal-gyrus
+s GR:824; SP:NBK574552; SP:NBK549789
+k heschl; brodmann area 41; primary auditory cortex
+
+@ anterior-commissure
+d.pt Feixe de fibras brancas que cruza o plano mediano à frente das colunas do fórnice. Em corte sagital é oval, com cerca de 5 mm de altura.
+d.en Bundle of white fibres that crosses the midline in front of the columns of the fornix. In sagittal section it is oval, about 5 mm high.
+f.pt Liga os dois lobos temporais. Também leva fibras dos tratos olfatórios, que ali cruzam para o outro lado.
+f.en Connects the two temporal lobes. It also carries fibres of the olfactory tracts, which cross there to the other side.
+r posterior: fornix
+s GR:840
+k two temporal lobes; decussating fibers; olfactory tract
+
+@ septum-pellucidum
+d.pt Lâmina fina e vertical entre os cornos anteriores dos ventrículos laterais, do corpo caloso ao fórnice.
+d.en Thin vertical sheet between the anterior horns of the lateral ventricles, from the corpus callosum to the fornix.
+f.pt Forma a parede medial do corno anterior e do corpo do ventrículo lateral.
+f.en Forms the medial wall of the anterior horn and body of the lateral ventricle.
+v.pt Entre suas duas lâminas pode haver uma cavidade, o cavo do septo pelúcido.
+v.en A cavity, the cavum septi pellucidi, may be present between its two layers.
+r superior: corpus-callosum | inferior: fornix | lateral: lateral-ventricle
+s GR:840; SP:NBK532932
+k cavum septi pellucidi; medial wall
+
+@ lateral-geniculate-body
+d.pt Núcleo do tálamo na parte posterior e inferior, junto ao pulvinar.
+d.en Nucleus in the posterior and inferior part of the thalamus, next to the pulvinar.
+f.pt É a estação da via visual: recebe o trato óptico e origina a radiação óptica para o córtex visual primário.
+f.en It is the relay of the visual pathway: it receives the optic tract and gives origin to the optic radiation for the primary visual cortex.
+r medial: medial-geniculate-body | supplied-by: posterior-cerebral-artery, internal-carotid-artery
+s SP:NBK541137; GR:811; SP:NBK553189
+k optic radiations; pulvinar
+
+@ medial-geniculate-body
+d.pt Núcleo oval do tálamo, sob o pulvinar e ao lado dos colículos do mesencéfalo. Menor e mais claro que o corpo geniculado lateral.
+d.en Oval nucleus of the thalamus, beneath the pulvinar and lateral to the colliculi of the midbrain. Smaller and lighter in colour than the lateral geniculate body.
+f.pt É a estação da via auditiva: recebe fibras do colículo inferior e as envia ao lobo temporal.
+f.en It is the relay of the auditory pathway: it receives fibres from the inferior colliculus and sends them to the temporal lobe.
+r medial: inferior-colliculus
+s GR:811; SP:NBK544297; SP:NBK549908
+k auditory
+
+@ habenula
+d.pt Pequeno núcleo do epitálamo, junto à glândula pineal.
+d.en Small nucleus of the epithalamus, next to the pineal gland.
+f.pt Recebe fibras dos núcleos septais, dos núcleos anteriores do tálamo e da região pré-óptica do hipotálamo.
+f.en Receives fibres from the septal nuclei, the anterior nuclei of the thalamus and the preoptic region of the hypothalamus.
+r medial: pineal-gland
+s SP:NBK560589; GR:812
+k epithalamus

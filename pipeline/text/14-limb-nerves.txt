@@ -1,0 +1,411 @@
+@ spinal-nerves
+d.pt Trinta e um pares de nervos mistos que saem da medula espinal pelos forames intervertebrais. Cada um se divide em um ramo anterior e um posterior.
+d.en Thirty-one pairs of mixed nerves that leave the spinal cord through the intervertebral foramina. Each divides into an anterior and a posterior ramus.
+f.pt Levam comandos motores aos músculos e trazem a sensibilidade do tronco e dos membros.
+f.en Carry motor commands to the muscles and bring sensation from the trunk and limbs.
+r contains: posterior-root-of-spinal-n, anterior-root-of-spinal-n | medial: spinal-cord
+s SP:NBK542218; SP:NBK525969; OS:13.4
+k mixed; intervertebral foramen
+
+@ brachial-plexus
+d.pt Rede formada pelos ramos anteriores de C5 a T1, que passa entre os escalenos anterior e médio até a axila. Tem raízes, três troncos (superior, médio e inferior), seis divisões e três fascículos (lateral, posterior e medial).
+d.en Network formed by the anterior rami of C5 to T1 that passes between the anterior and middle scalenes to the axilla. It has roots, three trunks (superior, middle and inferior), six divisions and three cords (lateral, posterior and medial).
+f.pt Inerva o membro superior.
+f.en Supplies the upper limb.
+c.pt A paralisia de Erb-Duchenne resulta de lesão da parte superior do plexo; a de Klumpke, da inferior (C8 e T1).
+c.en Erb-Duchenne palsy results from a lesion of the upper plexus; Klumpke paralysis, of the lower plexus (C8 and T1).
+m.pt No modelo, os troncos passam atrás do escaleno médio. Pelas fontes, eles passam entre os escalenos anterior e médio.
+m.en In the model, the trunks pass behind the middle scalene. According to the sources, they pass between the anterior and middle scalenes.
+r continues-as: musculocutaneous-n, axillary-n, radial-n, median-n, ulnar-n | adjacent: subclavian-a, axillary-a | anterior: scalenus-anterior-m | posterior: scalenus-medius-m
+s SP:NBK500016; SP:NBK531473; SP:NBK519058; SP:NBK544222; SP:NBK482174; GR:930-933
+k Erb Duchenne; Klumpke
+
+@ dorsal-scapular-n
+d.pt Ramo da raiz C5 do plexo braquial. Perfura o escaleno médio e desce sob o levantador da escápula e os romboides.
+d.en Branch of the C5 root of the brachial plexus. It pierces the middle scalene and descends deep to the levator scapulae and the rhomboids.
+f.pt Inerva os romboides maior e menor e o levantador da escápula.
+f.en Supplies the rhomboid major and minor and the levator scapulae.
+r branch-of: brachial-plexus | passes-through: scalenus-medius-m | adjacent: levator-scapulae-m, rhomboid-major-m, rhomboid-minor-m
+s SP:NBK459343; GR:932
+k middle scalene
+
+@ long-thoracic-n
+d.pt Nervo formado pelas raízes C5, C6 e C7. Desce atrás do plexo braquial e segue pela parede lateral do tórax, sobre o serrátil anterior.
+d.en Nerve formed by the C5, C6 and C7 roots. It descends behind the brachial plexus and runs along the lateral chest wall on the serratus anterior.
+f.pt Inerva o serrátil anterior.
+f.en Supplies the serratus anterior.
+v.pt Recebe fibras de C8 em cerca de 10% da população.
+v.en It also receives fibres from C8 in about 10% of the population.
+c.pt A lesão paralisa o serrátil anterior e causa a escápula alada.
+c.en Injury paralyses the serratus anterior and causes a winged scapula.
+r branch-of: brachial-plexus | medial: serratus-anterior-m
+s SP:NBK535396; GR:932
+k winged scapula
+
+@ suprascapular-n
+d.pt Ramo do tronco superior do plexo braquial (C5, C6). Passa sob o ligamento transverso superior da escápula, chega à fossa supraespinal e contorna a espinha da escápula pela incisura espinoglenoidal.
+d.en Branch of the superior trunk of the brachial plexus (C5, C6). It passes under the superior transverse scapular ligament into the supraspinous fossa and winds around the spine of the scapula through the spinoglenoid notch.
+f.pt Inerva os músculos supraespinal e infraespinal.
+f.en Supplies the supraspinatus and infraspinatus muscles.
+c.pt Pode ser comprimido nas incisuras da escápula e espinoglenoidal.
+c.en It may be compressed at the suprascapular and spinoglenoid notches.
+r branch-of: brachial-plexus | adjacent: superior-transverse-scapular-l, scapula | posterior: supraspinatus-m
+s SP:NBK557880; GR:932
+k compressional; spinoglenoid notch
+
+@ lateral-pectoral-n
+d.pt Ramo do fascículo lateral do plexo braquial, que chega à face profunda do peitoral maior.
+d.en Branch of the lateral cord of the brachial plexus that reaches the deep surface of the pectoralis major.
+f.pt Inerva o músculo peitoral maior.
+f.en Supplies the pectoralis major.
+r branch-of: brachial-plexus | anterior: pectoralis-major-m
+s SP:NBK538321; GR:933
+k lateral cord
+
+@ medial-pectoral-n
+d.pt Ramo do fascículo medial do plexo braquial (C8, T1). Passa pela margem inferior do peitoral menor.
+d.en Branch of the medial cord of the brachial plexus (C8, T1). It runs along the lower border of the pectoralis minor.
+f.pt Inerva o peitoral menor e a parte inferior do peitoral maior.
+f.en Supplies the pectoralis minor and the lower part of the pectoralis major.
+v.pt Pode nascer da divisão anterior do tronco inferior do plexo.
+v.en It may arise from the anterior division of the inferior trunk of the plexus.
+r branch-of: brachial-plexus | adjacent: pectoralis-minor-m
+s SP:NBK556059; SP:NBK538321
+k lower border
+
+@ thoracodorsal-n
+d.pt Ramo do fascículo posterior do plexo braquial, que desce pela axila com os vasos do latíssimo do dorso.
+d.en Branch of the posterior cord of the brachial plexus that descends through the axilla with the vessels of the latissimus dorsi.
+f.pt Inerva o latíssimo do dorso.
+f.en Supplies the latissimus dorsi.
+r branch-of: brachial-plexus | adjacent: axillary-v, latissimus-dorsi-m
+s SP:NBK539761; GR:934
+k posterior cord
+
+@ axillary-n
+d.pt Ramo terminal do fascículo posterior do plexo braquial (C5, C6). Passa à frente do subescapular, atravessa o espaço quadrangular com a artéria circunflexa posterior do úmero e contorna o colo cirúrgico do úmero.
+d.en Terminal branch of the posterior cord of the brachial plexus (C5, C6). It passes in front of the subscapularis, crosses the quadrangular space with the posterior circumflex humeral artery and winds around the surgical neck of the humerus.
+f.pt Inerva o deltoide e o redondo menor e a pele sobre o ombro.
+f.en Supplies the deltoid and teres minor muscles and the skin over the shoulder.
+c.pt Pode ser lesado na luxação do ombro e na fratura do colo cirúrgico do úmero.
+c.en It may be injured in dislocation of the shoulder and in fracture of the surgical neck of the humerus.
+r branch-of: brachial-plexus | adjacent: posterior-circumflex-humeral-a, humerus | posterior: subscapularis-m | superior: teres-minor-m | inferior: teres-major-m
+s SP:NBK493212; SP:NBK534821; GR:934
+k quadrangular space; surgical neck
+
+@ musculocutaneous-n
+d.pt Ramo terminal do fascículo lateral do plexo braquial. Perfura o coracobraquial, desce entre o bíceps e o braquial e continua no antebraço como nervo cutâneo lateral do antebraço.
+d.en Terminal branch of the lateral cord of the brachial plexus. It pierces the coracobrachialis, descends between the biceps and the brachialis and continues in the forearm as the lateral antebrachial cutaneous nerve.
+f.pt Inerva o coracobraquial, o bíceps e o braquial e a pele lateral do antebraço.
+f.en Supplies the coracobrachialis, biceps brachii and brachialis and the skin of the lateral forearm.
+c.pt Por nascer à frente da articulação do ombro, pode ser lesado na luxação anterior.
+c.en As it arises in front of the glenohumeral joint, it may be damaged in anterior dislocation.
+r branch-of: brachial-plexus | passes-through: coracobrachialis-m | anterior: biceps-brachii-m | posterior: brachialis-m | continues-as: lateral-antebrachial-cutaneous-n
+s SP:NBK534199; GR:935
+k anterior dislocations
+
+@ median-n
+d.pt Formado pela união de ramos dos fascículos lateral e medial. Desce no braço junto à artéria braquial, passa entre as cabeças do pronador redondo, segue sob o flexor superficial dos dedos e entra na mão pelo túnel do carpo.
+d.en Formed by the union of branches of the lateral and medial cords. It descends in the arm with the brachial artery, passes between the heads of the pronator teres, runs deep to the flexor digitorum superficialis and enters the hand through the carpal tunnel.
+f.pt Inerva quase todos os flexores do antebraço e os músculos da eminência tenar; dá sensibilidade à palma e aos dedos do lado lateral.
+f.en Supplies almost all the forearm flexors and the thenar muscles; gives sensation to the lateral palm and digits.
+c.pt É comprimido na síndrome do túnel do carpo. O ramo recorrente, superficial na eminência tenar, está sujeito a cortes.
+c.en It is compressed in carpal tunnel syndrome. Its recurrent branch, superficial in the thenar eminence, is vulnerable to laceration.
+r branch-of: brachial-plexus | adjacent: brachial-a | anterior: flexor-digitorum-superficialis | posterior: flexor-digitorum-profundus | passes-through: pronator-teres
+s SP:NBK448084; SP:NBK534779; GR:936-938
+k carpal tunnel syndrome; recurrent branch
+
+@ ulnar-n
+d.pt Ramo terminal do fascículo medial do plexo braquial. Passa atrás do epicôndilo medial do úmero, entra no antebraço entre as cabeças do flexor ulnar do carpo e chega à mão pelo canal ulnar (de Guyon), ao lado do pisiforme.
+d.en Terminal branch of the medial cord of the brachial plexus. It passes behind the medial epicondyle of the humerus, enters the forearm between the heads of the flexor carpi ulnaris and reaches the hand through the ulnar (Guyon) canal, beside the pisiform.
+f.pt Inerva o flexor ulnar do carpo, a parte medial do flexor profundo dos dedos e a maioria dos músculos da mão; dá sensibilidade ao lado medial da mão.
+f.en Supplies the flexor carpi ulnaris, the medial part of the flexor digitorum profundus and most muscles of the hand; gives sensation to the medial side of the hand.
+v.pt Na anastomose de Martin-Gruber, há comunicação entre os nervos mediano e ulnar no antebraço.
+v.en In the Martin-Gruber anastomosis, the median and ulnar nerves communicate in the forearm.
+c.pt É lesado com mais frequência no cotovelo.
+c.en It is most commonly injured at the elbow.
+r branch-of: brachial-plexus | adjacent: humerus, pisiform-b, hamate-b, ulnar-a | passes-through: flexor-carpi-ulnaris
+s SP:NBK499892; SP:NBK535382; GR:939-942
+k Guyon canal; Martin Gruber
+
+@ radial-n
+d.pt Continuação do fascículo posterior e maior ramo do plexo braquial (C5 a T1). Contorna o úmero no sulco do nervo radial, sob o tríceps, passa à frente do epicôndilo lateral e se divide em ramos superficial e profundo.
+d.en Continuation of the posterior cord and largest branch of the brachial plexus (C5 to T1). It winds around the humerus in the radial groove, under the triceps, passes in front of the lateral epicondyle and divides into superficial and deep branches.
+f.pt Inerva o tríceps e os extensores do antebraço; dá sensibilidade à parte posterior do braço, do antebraço e da mão.
+f.en Supplies the triceps and the extensors of the forearm; gives sensation to the back of the arm, forearm and hand.
+c.pt A lesão no meio do braço, por exemplo na fratura do úmero, causa a mão caída (perda da extensão do punho).
+c.en Injury in the mid-arm, for example in a humeral fracture, causes wrist drop (loss of wrist extension).
+r branch-of: brachial-plexus | adjacent: humerus | posterior: triceps-brachii-m | medial: brachialis-m | lateral: brachioradialis-m | continues-as: superficial-branch-of-radial-n, deep-branch-of-radial-n
+s SP:NBK534840; SP:NBK534821; GR:943-944
+k wrist drop
+
+@ deep-branch-of-radial-n
+d.pt Ramo motor do nervo radial. Atravessa o supinador, entre suas duas cabeças, e segue pela parte posterior do antebraço como nervo interósseo posterior.
+d.en Motor branch of the radial nerve. It passes between the two heads of the supinator and continues in the back of the forearm as the posterior interosseous nerve.
+f.pt Inerva os músculos posteriores do antebraço.
+f.en Supplies the posterior muscles of the forearm.
+c.pt Pode ser comprimido na arcada de Frohse, na entrada do supinador.
+c.en It may be compressed in the arcade of Frohse, at the supinator.
+r branch-of: radial-n | passes-through: supinator-m | continues-as: posterior-interosseous-n-of-forearm
+s SP:NBK534840; GR:944
+k Frohse
+
+@ superficial-branch-of-radial-n
+d.pt Ramo cutâneo do nervo radial, que desce no antebraço sob o braquiorradial, ao lado da artéria radial.
+d.en Cutaneous branch of the radial nerve that descends in the forearm beneath the brachioradialis, beside the radial artery.
+f.pt Dá sensibilidade ao dorso da mão, do lado do polegar.
+f.en Gives sensation to the back of the hand on the thumb side.
+r branch-of: radial-n | anterior: brachioradialis-m | medial: radial-a
+s SP:NBK534840; GR:944
+k superficial branch
+
+@ medial-antebrachial-cutaneous-n
+d.pt Ramo do fascículo medial do plexo braquial (C8, T1). Desce no braço com a veia basílica e se torna superficial acima do epicôndilo medial.
+d.en Branch of the medial cord of the brachial plexus (C8, T1). It descends in the arm with the basilic vein and becomes superficial above the medial epicondyle.
+f.pt Dá sensibilidade à pele medial do antebraço.
+f.en Gives sensation to the skin of the medial forearm.
+r branch-of: brachial-plexus | adjacent: basilic-v
+s SP:NBK551638; GR:937
+k basilic vein; medial forearm
+
+@ intercostal-ns
+d.pt Ramos anteriores dos onze primeiros nervos torácicos. Correm no sulco da costela, abaixo da veia e da artéria, entre os intercostais internos e íntimos.
+d.en Anterior rami of the upper eleven thoracic nerves. They run in the costal groove, below the vein and the artery, between the internal and innermost intercostals.
+f.pt Inervam os músculos intercostais e, os inferiores, os da parede do abdome; dão sensibilidade à pele do tronco.
+f.en Supply the intercostal muscles and, the lower ones, those of the abdominal wall; give sensation to the skin of the trunk.
+r superior: posterior-intercostal-as | lateral: internal-intercostal-ms | medial: innermost-intercostal-ms | adjacent: ribs
+s SP:NBK538238; SP:NBK535414; SP:NBK551649; GR:945-948
+k costal groove
+
+@ lumbar-plexus
+d.pt Plexo formado pelos ramos anteriores de L1 a L4, com contribuição de T12, dentro da parte posterior do músculo psoas maior.
+d.en Plexus formed by the anterior rami of L1 to L4, with a contribution from T12, within the posterior part of the psoas major.
+f.pt Inerva a parede inferior do abdome e as partes anterior e medial da coxa.
+f.en Supplies the lower abdominal wall and the anterior and medial parts of the thigh.
+c.pt Pode ser lesado nas cirurgias da coluna com acesso lateral através do psoas.
+c.en It may be injured in lateral transpsoas approaches to the spine.
+r contains: iliohypogastric-n, ilio-inguinal-n, genitofemoral-n, lateral-femoral-cutaneous-n, femoral-n, obturator-n | passes-through: psoas-major
+s SP:NBK545137; SP:NBK542218; GR:948-950
+k transpsoas
+
+@ iliohypogastric-n
+d.pt Ramo de L1 que sai pela margem lateral do psoas maior e segue entre o transverso do abdome e o oblíquo interno.
+d.en Branch of L1 that emerges from the lateral border of the psoas major and runs between the transversus abdominis and the internal oblique.
+f.pt Inerva os músculos oblíquo interno e transverso do abdome e a pele acima do púbis e da parte lateral da nádega.
+f.en Supplies the internal oblique and transversus abdominis and the skin above the pubis and of the lateral gluteal region.
+r branch-of: lumbar-plexus | medial: transversus-abdominis-m | lateral: internal-abdominal-oblique-m | adjacent: psoas-major
+s SP:NBK556034; SP:NBK545137; GR:951
+k L1
+
+@ ilio-inguinal-n
+d.pt Ramo de L1 que corre abaixo do ílio-hipogástrico, atravessa o canal inguinal e sai pelo anel inguinal superficial.
+d.en Branch of L1 that runs below the iliohypogastric nerve, crosses the inguinal canal and emerges through the superficial inguinal ring.
+f.pt Inerva os músculos oblíquo interno e transverso e a pele da parte superior e medial da coxa e dos genitais externos.
+f.en Supplies the internal oblique and transversus and the skin of the upper medial thigh and the external genitalia.
+c.pt Pode ser lesado em cirurgias da parede anterior do abdome.
+c.en It may be injured in surgery of the anterior abdominal wall.
+r branch-of: lumbar-plexus | superior: iliohypogastric-n
+s SP:NBK556034; SP:NBK545137; GR:952
+k superficial inguinal ring; iatrogenic
+
+@ genitofemoral-n
+d.pt Ramo de L1 e L2 que atravessa o psoas maior, desce sobre sua face anterior e se divide em ramos genital e femoral.
+d.en Branch of L1 and L2 that passes through the psoas major, descends on its anterior surface and divides into genital and femoral branches.
+f.pt O ramo genital inerva o músculo cremaster; o femoral dá sensibilidade à pele da parte superior e anterior da coxa.
+f.en The genital branch supplies the cremaster; the femoral branch gives sensation to the skin of the upper anterior thigh.
+v.pt O trajeto varia em pelo menos 50% das pessoas.
+v.en Its course varies in at least 50% of individuals.
+c.pt É responsável pelo reflexo cremastérico.
+c.en It mediates the cremasteric reflex.
+r branch-of: lumbar-plexus | passes-through: psoas-major
+s SP:NBK430733; SP:NBK545137; GR:953
+k cremasteric reflex
+
+@ lateral-femoral-cutaneous-n
+d.pt Ramo de L2 e L3 que cruza o ilíaco e passa sob o ligamento inguinal, junto à espinha ilíaca anterossuperior.
+d.en Branch of L2 and L3 that crosses the iliacus and passes beneath the inguinal ligament, near the anterior superior iliac spine.
+f.pt Dá sensibilidade à pele anterolateral e lateral da coxa.
+f.en Gives sensation to the skin of the anterolateral and lateral thigh.
+v.pt Pode passar através do ligamento inguinal ou acima dele; raramente nasce do nervo femoral ou falta.
+v.en It may pass through or above the inguinal ligament; rarely it arises from the femoral nerve or is absent.
+c.pt A compressão do nervo causa a meralgia parestésica. Ele corre risco nos acessos anteriores do quadril.
+c.en Compression of the nerve causes meralgia paraesthetica. It is at risk in anterior approaches to the hip.
+r branch-of: lumbar-plexus | superior: inguinal-ligament | posterior: iliacus-m
+s SP:NBK532301; GR:953
+k meralgia; anterior hip approaches
+
+@ femoral-n
+d.pt O maior ramo do plexo lombar (L2 a L4). Desce entre o psoas maior e o ilíaco, passa sob o ligamento inguinal e entra no trígono femoral, lateral à artéria femoral.
+d.en Largest branch of the lumbar plexus (L2 to L4). It descends between the psoas major and the iliacus, passes beneath the inguinal ligament and enters the femoral triangle, lateral to the femoral artery.
+f.pt Inerva o ilíaco, o sartório e o quadríceps; dá sensibilidade à frente da coxa e, pelo nervo safeno, ao lado medial da perna.
+f.en Supplies the iliacus, sartorius and quadriceps; gives sensation to the front of the thigh and, through the saphenous nerve, to the medial leg.
+c.pt A lesão do nervo diminui ou abole o reflexo patelar.
+c.en Damage to the nerve decreases or abolishes the patellar reflex.
+m.pt No modelo de origem, o nervo passa para o lado medial da artéria femoral cerca de 6 cm abaixo do ligamento inguinal. Na exploração interna da coxa, o atlas o levou para o lado lateral da artéria, como descrevem as fontes. A vista do corpo mostra a posição do modelo. O longo trecho em que o nervo desce como um tronco único, abaixo do ligamento, é do modelo 3D: o nervo se divide logo depois do ligamento inguinal.
+m.en In the source model, the nerve crosses to the medial side of the femoral artery about 6 cm below the inguinal ligament. In the internal exploration of the thigh, the atlas moved it to the lateral side of the artery, as the sources describe. The view of the body shows the position of the model. The long stretch where the nerve runs down as a single trunk below the ligament belongs to the 3D model: the nerve divides soon after the inguinal ligament.
+r branch-of: lumbar-plexus | medial: femoral-a, psoas-major | lateral: iliacus-m | superior: inguinal-ligament | continues-as: saphenous-n
+s SP:NBK556065; SP:NBK482225; GR:955-956
+k patellar tendon reflexes; femoral triangle
+
+@ saphenous-n
+d.pt O ramo cutâneo mais longo do nervo femoral. Percorre o canal dos adutores e desce na perna junto à veia safena magna.
+d.en Longest cutaneous branch of the femoral nerve. It runs in the adductor canal and descends in the leg with the great saphenous vein.
+f.pt Dá sensibilidade ao lado medial da perna.
+f.en Gives sensation to the medial side of the leg.
+c.pt Pode ser lesado na retirada da veia safena magna para enxerto.
+c.en It may be injured when the great saphenous vein is harvested for grafting.
+m.pt No modelo de origem, o nervo já desce do lado medial da artéria femoral no trígono femoral. Na exploração interna da coxa, o atlas o levou para a posição descrita por Gray (1918, p. 956) e pelo StatPearls: lateral à artéria no trígono, à frente dela no canal dos adutores e, depois, do lado medial. Ali aparece só o trecho da coxa. A vista do corpo mostra a posição do modelo.
+m.en In the source model, the nerve already descends on the medial side of the femoral artery in the femoral triangle. In the internal exploration of the thigh, the atlas moved it to the position described by Gray (1918, p. 956) and StatPearls: lateral to the artery in the triangle, in front of it in the adductor canal and then on its medial side. Only its course in the thigh is shown there. The view of the body shows the position of the model.
+r branch-of: femoral-n | adjacent: great-saphenous-v, femoral-a
+s SP:NBK541045; SP:NBK556065; GR:956
+k harvesting
+
+@ obturator-n
+d.pt Ramo de L2 a L4 que desce pela margem medial do psoas maior e sai da pelve pelo canal obturatório. Divide-se em ramos anterior e posterior, separados pelo adutor curto.
+d.en Branch of L2 to L4 that descends along the medial border of the psoas major and leaves the pelvis through the obturator canal. It divides into anterior and posterior branches, separated by the adductor brevis.
+f.pt Inerva os músculos adutores da coxa e parte da pele medial da coxa.
+f.en Supplies the adductor muscles of the thigh and part of the skin of the medial thigh.
+v.pt Em mais de 50% dos casos não há inervação cutânea.
+v.en In more than 50% of cases it gives no cutaneous innervation.
+c.pt Corre risco nas cirurgias da pelve, como a correção de prolapso.
+c.en It is at risk in pelvic surgery, such as prolapse repair.
+r branch-of: lumbar-plexus | lateral: psoas-major | adjacent: adductor-brevis-m, internal-iliac-a, ureter
+s SP:NBK551640; GR:953-954
+k prolapse; obturator canal
+
+@ sacral-plexus
+d.pt Plexo formado pelo tronco lombossacral (L4, L5) e pelos ramos anteriores dos nervos sacrais. Fica na parede posterior da pelve, à frente do piriforme.
+d.en Plexus formed by the lumbosacral trunk (L4, L5) and the anterior rami of the sacral nerves. It lies on the back of the pelvis, in front of the piriformis.
+f.pt Dá origem ao nervo isquiático e aos nervos da região glútea e do períneo.
+f.en Gives rise to the sciatic nerve and to the nerves of the gluteal region and the perineum.
+r contains: sciatic-n, superior-gluteal-n, pudendal-n, posterior-femoral-cutaneous-n | posterior: piriformis-m
+s SP:NBK542218; OS:13.4; GR:957-960
+k lumbosacral trunk
+
+@ superior-gluteal-n
+d.pt Ramo do plexo sacral (L4 a S1). Sai da pelve pelo forame isquiático maior, acima do piriforme, com os vasos glúteos superiores.
+d.en Branch of the sacral plexus (L4 to S1). It leaves the pelvis through the greater sciatic foramen, above the piriformis, with the superior gluteal vessels.
+f.pt Inerva os glúteos médio e mínimo e o tensor da fáscia lata.
+f.en Supplies the gluteus medius, gluteus minimus and tensor fasciae latae.
+c.pt A lesão paralisa o glúteo médio e causa a marcha de Trendelenburg.
+c.en Injury paralyses the gluteus medius and causes a Trendelenburg gait.
+r branch-of: sacral-plexus | inferior: piriformis-m | adjacent: superior-gluteal-a
+s SP:NBK535408; SP:NBK519524; GR:959
+k Trendelenburg gait
+
+@ inferior-gluteal-nerve
+d.pt Ramo do plexo sacral (L5 a S2). Sai da pelve pelo forame isquiático maior, abaixo do piriforme.
+d.en Branch of the sacral plexus (L5 to S2). It leaves the pelvis through the greater sciatic foramen, below the piriformis.
+f.pt Inerva o glúteo máximo.
+f.en Supplies the gluteus maximus.
+r branch-of: sacral-plexus | superior: piriformis-m | posterior: gluteus-maximus-m
+s SP:NBK532884; SP:NBK519524; GR:959
+k greater sciatic foramen
+
+@ posterior-femoral-cutaneous-n
+d.pt Nervo cutâneo formado por fibras de S1 a S3. Sai pelo forame isquiático maior, abaixo do piriforme, junto ao nervo isquiático, e desce pela face posterior da coxa.
+d.en Cutaneous nerve formed by fibres from S1 to S3. It leaves through the greater sciatic foramen, below the piriformis, beside the sciatic nerve, and descends along the back of the thigh.
+f.pt Dá sensibilidade à pele do períneo e da face posterior da coxa e da perna.
+f.en Gives sensation to the skin of the perineum and of the back of the thigh and leg.
+r superior: piriformis-m | adjacent: sciatic-n | posterior: gluteus-maximus-m
+s SP:NBK482431; GR:959-960
+k posterior femoral cutaneous
+
+@ pudendal-n
+d.pt Ramo do plexo sacral (S2 a S4). Sai da pelve pelo forame isquiático maior, contorna a espinha isquiática e o ligamento sacroespinal e entra no períneo pelo forame isquiático menor.
+d.en Branch of the sacral plexus (S2 to S4). It leaves the pelvis through the greater sciatic foramen, bends around the ischial spine and the sacrospinous ligament and enters the perineum through the lesser sciatic foramen.
+f.pt Inerva os esfíncteres externos do ânus e da uretra; dá sensibilidade ao períneo e aos genitais externos.
+f.en Supplies the external anal and external urethral sphincters; gives sensation to the perineum and the external genitalia.
+c.pt O bloqueio do nervo, junto à espinha isquiática, reduz a dor do parto.
+c.en A block of the nerve, near the ischial spine, reduces the pain of labour.
+r branch-of: sacral-plexus | adjacent: sacrospinous-l, internal-pudendal-a, external-anal-sphincter
+s SP:NBK554736; SP:NBK519524; GR:967
+k pudendal nerve block; ischial spine
+
+@ sciatic-n
+d.pt O maior nervo do corpo (L4 a S3). Sai da pelve pelo forame isquiático maior, abaixo do piriforme, e desce na parte posterior da coxa, sob a cabeça longa do bíceps, até se dividir nos nervos tibial e fibular comum.
+d.en Largest nerve in the body (L4 to S3). It leaves the pelvis through the greater sciatic foramen, below the piriformis, and descends in the back of the thigh, beneath the long head of the biceps, until it divides into the tibial and common fibular nerves.
+f.pt Inerva os músculos posteriores da coxa e, por seus ramos, a perna e o pé.
+f.en Supplies the posterior thigh muscles and, through its branches, the leg and the foot.
+v.pt Em 10% dos casos, passa através do piriforme ou acima dele.
+v.en In 10% of cases it passes through or above the piriformis.
+c.pt Na síndrome do piriforme, o músculo comprime o nervo.
+c.en In piriformis syndrome, the muscle compresses the nerve.
+m.pt No modelo de origem, o nervo desce atrás do túber isquiático e, até perto do meio da coxa, por dentro da cabeça longa do bíceps femoral. Na exploração interna da coxa, o atlas o levou para a posição descrita por Gray (1918, p. 960) e pelo StatPearls: entre o trocanter maior e o túber isquiático e, mais abaixo, sobre o adutor magno, à frente da cabeça longa. A vista do corpo mostra a posição do modelo.
+m.en In the source model, the nerve descends behind the ischial tuberosity and, almost to the middle of the thigh, within the long head of the biceps femoris. In the internal exploration of the thigh, the atlas moved it to the position described by Gray (1918, p. 960) and StatPearls: between the greater trochanter and the ischial tuberosity and, further down, on the adductor magnus, in front of the long head. The view of the body shows the position of the model.
+r branch-of: sacral-plexus | continues-as: tibial-n, common-fibular-n | superior: piriformis-m | posterior: gluteus-maximus-m, biceps-femoris-m | anterior: adductor-magnus-m
+s SP:NBK482431; GR:960
+k piriformis syndrome
+
+@ tibial-n
+d.pt Ramo maior do nervo isquiático. Atravessa a fossa poplítea, superficial aos vasos, desce sob o sóleo com a artéria tibial posterior e passa atrás do maléolo medial, no túnel do tarso, onde se divide nos nervos plantares.
+d.en Larger branch of the sciatic nerve. It crosses the popliteal fossa, superficial to the vessels, descends under the soleus with the posterior tibial artery and passes behind the medial malleolus, in the tarsal tunnel, where it divides into the plantar nerves.
+f.pt Inerva os músculos posteriores da perna e, pelos nervos plantares, a planta do pé.
+f.en Supplies the posterior muscles of the leg and, through the plantar nerves, the sole of the foot.
+c.pt Pode ser comprimido no túnel do tarso.
+c.en It may be compressed in the tarsal tunnel.
+r branch-of: sciatic-n | continues-as: medial-plantar-n, lateral-plantar-n | anterior: popliteal-a, popliteal-v | adjacent: posterior-tibial-a | posterior: soleus-m
+s SP:NBK537028; SP:NBK537292; GR:961-962
+k tarsal tunnel
+
+@ common-fibular-n
+d.pt Ramo lateral do nervo isquiático. Segue a margem do bíceps femoral, contorna o colo da fíbula, coberto só por pele e fáscia, e se divide nos nervos fibulares superficial e profundo.
+d.en Lateral branch of the sciatic nerve. It follows the biceps femoris, winds around the neck of the fibula, covered only by skin and fascia, and divides into the superficial and deep fibular nerves.
+f.pt Inerva, por seus ramos, os músculos anteriores e laterais da perna e a pele do dorso do pé.
+f.en Supplies, through its branches, the anterior and lateral muscles of the leg and the skin of the dorsum of the foot.
+c.pt A lesão no colo da fíbula causa perda da flexão dorsal e da eversão do pé.
+c.en Injury at the neck of the fibula causes loss of dorsiflexion and eversion of the foot.
+r branch-of: sciatic-n | adjacent: fibula, biceps-femoris-m | continues-as: superficial-fibular-n, deep-fibular-n
+s SP:NBK532968; SP:NBK470591; GR:964
+k loss of dorsiflexion
+
+@ superficial-fibular-n
+d.pt Ramo do nervo fibular comum que desce no compartimento lateral da perna, entre os fibulares e o extensor longo dos dedos.
+d.en Branch of the common fibular nerve that descends in the lateral compartment of the leg, between the fibular muscles and the extensor digitorum longus.
+f.pt Inerva os fibulares longo e curto; dá sensibilidade ao dorso do pé, menos ao primeiro espaço interdigital.
+f.en Supplies the fibularis longus and brevis; gives sensation to the dorsum of the foot, except the first interdigital space.
+r branch-of: common-fibular-n | adjacent: fibularis-longus-m, fibularis-brevis-m, extensor-digitorum-longus
+s SP:NBK534793; SP:NBK532968; GR:966
+k interdigital space
+
+@ deep-fibular-n
+d.pt Ramo do nervo fibular comum que desce no compartimento anterior da perna com a artéria tibial anterior, entre o tibial anterior e os extensores.
+d.en Branch of the common fibular nerve that descends in the anterior compartment of the leg with the anterior tibial artery, between the tibialis anterior and the extensors.
+f.pt Inerva os músculos do compartimento anterior e o extensor curto dos dedos; dá sensibilidade à pele entre o hálux e o segundo dedo.
+f.en Supplies the muscles of the anterior compartment and the extensor digitorum brevis; gives sensation to the skin between the great toe and the second toe.
+v.pt Um nervo fibular profundo acessório pode nascer do fibular superficial.
+v.en An accessory deep fibular nerve may arise from the superficial fibular nerve.
+c.pt A lesão causa o pé caído.
+c.en Injury causes foot drop.
+r branch-of: common-fibular-n | adjacent: anterior-tibial-a | medial: tibialis-anterior-m | lateral: extensor-digitorum-longus
+s SP:NBK526033; SP:NBK532968; GR:965
+k foot drop; accessory deep fibular
+
+@ sural-n
+d.pt Nervo cutâneo formado por ramos do tibial e do fibular comum. Desce pela panturrilha com a veia safena parva e passa atrás do maléolo lateral.
+d.en Cutaneous nerve formed by branches of the tibial and common fibular nerves. It descends in the calf with the small saphenous vein and passes behind the lateral malleolus.
+f.pt Dá sensibilidade à parte posterolateral da perna e ao lado lateral do pé.
+f.en Gives sensation to the posterolateral leg and the lateral foot.
+c.pt É usado com frequência para biópsia de nervo e como enxerto.
+c.en It is commonly used for nerve biopsy and as a graft.
+r branch-of: tibial-n, common-fibular-n | adjacent: small-saphenous-v, calcaneal-tendon
+s SP:NBK546638; GR:963
+k biopsies; grafting
+
+@ medial-plantar-n
+d.pt Ramo maior do nervo tibial no pé. Passa sob o abdutor do hálux e segue entre ele e o flexor curto dos dedos.
+d.en Larger terminal branch of the tibial nerve in the foot. It passes under the abductor hallucis and runs between it and the flexor digitorum brevis.
+f.pt Inerva o abdutor do hálux, o flexor curto dos dedos, o flexor curto do hálux e o primeiro lumbrical; dá sensibilidade à parte medial da planta e aos dedos mediais.
+f.en Supplies the abductor hallucis, flexor digitorum brevis, flexor hallucis brevis and first lumbrical; gives sensation to the medial part of the sole and the medial toes.
+r branch-of: tibial-n | inferior: abductor-hallucis | adjacent: flexor-digitorum-brevis, medial-plantar-a
+s SP:NBK537292; SP:NBK539705; GR:963
+k larger
+
+@ lateral-plantar-n
+d.pt Ramo menor do nervo tibial no pé. Cruza a planta em direção lateral, entre o flexor curto dos dedos e o quadrado plantar.
+d.en Smaller terminal branch of the tibial nerve in the foot. It crosses the sole laterally between the flexor digitorum brevis and the quadratus plantae.
+f.pt Inerva a maioria dos músculos próprios da planta, entre eles o quadrado plantar, o adutor do hálux e os interósseos; dá sensibilidade ao lado lateral da planta.
+f.en Supplies most of the intrinsic muscles of the sole, among them the quadratus plantae, the adductor hallucis and the interossei; gives sensation to the lateral sole.
+r branch-of: tibial-n | inferior: flexor-digitorum-brevis | superior: quadratus-plantae-m | adjacent: lateral-plantar-a
+s SP:NBK537292; SP:NBK539705; SP:NBK587361; GR:963-964
+k lateral

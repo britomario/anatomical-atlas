@@ -1,0 +1,21 @@
+@ lateral-femoral-intermuscular-septum
+d.pt Lâmina forte que sai da face profunda da fáscia lata, da inserção do glúteo máximo ao côndilo lateral do fêmur, e se prende à linha áspera. É o mais forte dos dois septos da coxa.
+d.en Strong sheet given off from the deep surface of the fascia lata, from the insertion of the gluteus maximus to the lateral condyle of the femur, and attached to the linea aspera. It is the stronger of the two septa of the thigh.
+f.pt Separa o vasto lateral, à frente, da cabeça curta do bíceps femoral, atrás, e dá origem a parte das fibras dos dois.
+f.en Separates the vastus lateralis, in front, from the short head of the biceps femoris, behind, and gives partial origin to both.
+m.pt No modelo de origem, este septo é uma superfície sem espessura que atravessa a cabeça curta do bíceps. Na exploração interna da coxa, o atlas lhe deu 1 mm e o levou, em até 7 mm, para o intervalo entre os dois músculos, descrito por Gray (1918, p. 468) e pelo StatPearls. A vista do corpo mostra a posição do modelo.
+m.en In the source model, this septum is a surface without thickness that runs through the short head of the biceps. In the internal exploration of the thigh, the atlas made it 1 mm thick and moved it, by up to 7 mm, to the interval between the two muscles, described by Gray (1918, p. 468) and StatPearls. The view of the body shows the position of the model.
+r attached-to: fascia-lata, femur | anterior: vastus-lateralis-m | posterior: short-head-of-biceps-femoris
+s SP:NBK557497; GR:468
+k intermuscular septa; stronger; linea aspera
+
+@ medial-femoral-intermuscular-septum
+d.pt Lâmina que sai da face profunda da fáscia lata e se prende à linha áspera do fêmur. É o mais fino dos dois septos da coxa.
+d.en Sheet given off from the deep surface of the fascia lata and attached to the linea aspera of the femur. It is the thinner of the two septa of the thigh.
+f.pt Separa o vasto medial dos músculos adutores e do pectíneo.
+f.en Separates the vastus medialis from the adductor muscles and the pectineus.
+m.pt No modelo de origem, este septo é uma superfície sem espessura que atravessa o adutor longo e o pectíneo. Na exploração interna da coxa, o atlas lhe deu 1 mm e o levou, em até 2 cm, para o intervalo entre o vasto medial e os adutores, descrito por Gray (1918, p. 468–469) e pelo StatPearls. A vista do corpo mostra a posição do modelo.
+m.en In the source model, this septum is a surface without thickness that runs through the adductor longus and the pectineus. In the internal exploration of the thigh, the atlas made it 1 mm thick and moved it, by up to 2 cm, to the interval between the vastus medialis and the adductors, described by Gray (1918, p. 468–469) and StatPearls. The view of the body shows the position of the model.
+r attached-to: fascia-lata, femur | adjacent: vastus-medialis-m, adductor-longus, pectineus-m
+s SP:NBK557497; GR:468-469
+k intermuscular septa; thinner; linea aspera

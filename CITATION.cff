@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "To cite the atlas, use the data below and give the date of access. Para citar o atlas, use os dados abaixo e informe a data de acesso."
+type: software
+title: "Atlas Anatômico"
+abstract: "Open, verifiable 3D atlas of human anatomy in English and Portuguese, with TA2 names, cited sources and a review status on every structure. Code under GPL-3.0-only; 3D model, data and texts under CC BY-SA 4.0."
+authors:
+  - family-names: Brito
+    given-names: Mario
+version: 4.9.0
+date-released: 2026-12-31
+url: "https://anatomicalatlas.app"
+repository-code: "https://github.com/britomario/anatomical-atlas"
+license:
+  - GPL-3.0-only
+  - CC-BY-SA-4.0
+keywords:
+  - anatomy
+  - anatomia
+  - Terminologia Anatomica
+  - medical education

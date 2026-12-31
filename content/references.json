@@ -1,0 +1,2161 @@
+[
+ {
+  "id": "ta2",
+  "title": "Terminologia Anatomica, 2nd ed.",
+  "detail": {
+   "pt": "FIPAT (Federative International Programme for Anatomical Terminology), 2019, versão 2.07 (agosto de 2021), com todas as erratas. Nomenclatura oficial da IFAA, em latim e inglês.",
+   "en": "FIPAT (Federative International Programme for Anatomical Terminology), 2019, version 2.07 (August 2021), with every erratum. The official nomenclature of the IFAA, in Latin and English."
+  },
+  "use": {
+   "pt": "Usada para: nomes em latim e inglês, sinônimos oficiais, numeração e hierarquia.",
+   "en": "Used for: Latin and English names, official synonyms, numbering and hierarchy."
+  },
+  "license": "CC BY-ND 4.0",
+  "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Front-Matter.pdf",
+  "locator": {
+   "pt": "termo {loc} (parte {part}, p. {page} do PDF)",
+   "en": "term {loc} (part {part}, PDF p. {page})"
+  },
+  "link": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-{part}.pdf#page={page}"
+ },
+ {
+  "id": "statpearls",
+  "title": "StatPearls",
+  "detail": {
+   "pt": "StatPearls Publishing, NCBI Bookshelf (NBK430685). Artigos de anatomia escritos e revisados por profissionais de saúde.",
+   "en": "StatPearls Publishing, NCBI Bookshelf (NBK430685). Anatomy articles written and reviewed by health professionals."
+  },
+  "use": {
+   "pt": "Usado para: relações, inervação, irrigação, variações e notas clínicas. Consultado e citado, sem reprodução do texto.",
+   "en": "Used for: relations, innervation, blood supply, variations and clinical notes. Consulted and cited, without reproducing the text."
+  },
+  "license": "CC BY-NC-ND 4.0",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK430685/",
+  "locator": {
+   "pt": "{loc}",
+   "en": "{loc}"
+  },
+  "link": "https://www.ncbi.nlm.nih.gov/books/{loc}/",
+  "documents": {
+   "NBK430711": {
+    "title": "Neuroanatomy, Cranial Nerve 6 (Abducens)"
+   },
+   "NBK430733": {
+    "title": "Anatomy, Abdomen and Pelvis: Genitofemoral Nerve"
+   },
+   "NBK441844": {
+    "title": "Anatomy, Rotator Cuff"
+   },
+   "NBK441907": {
+    "title": "Anatomy, Head and Neck: Orbicularis Oculi Muscle"
+   },
+   "NBK441980": {
+    "title": "Anatomy, Skin (Integument)"
+   },
+   "NBK448070": {
+    "title": "Anatomy, Head and Neck, Trachea"
+   },
+   "NBK448084": {
+    "title": "Anatomy, Shoulder and Upper Limb, Median Nerve"
+   },
+   "NBK448120": {
+    "title": "Anatomy, Back, Latissimus Dorsi"
+   },
+   "NBK448167": {
+    "title": "Neuroanatomy, Anterior Inferior Cerebellar Arteries"
+   },
+   "NBK448209": {
+    "title": "Neuroanatomy, Corpus Callosum"
+   },
+   "NBK459137": {
+    "title": "Anatomy, Head and Neck: Basilar Artery"
+   },
+   "NBK459153": {
+    "title": "Anatomy, Back, Thoracic Vertebrae"
+   },
+   "NBK459158": {
+    "title": "Anatomy, Abdomen and Pelvis, Renal Artery"
+   },
+   "NBK459200": {
+    "title": "Anatomy, Back, Cervical Vertebrae"
+   },
+   "NBK459205": {
+    "title": "Anatomy, Abdomen and Pelvis: Appendix"
+   },
+   "NBK459238": {
+    "title": "Physiology, Sinoatrial Node"
+   },
+   "NBK459241": {
+    "title": "Anatomy, Abdomen and Pelvis: Celiac Trunk"
+   },
+   "NBK459244": {
+    "title": "Neuroanatomy, Cavernous Sinus"
+   },
+   "NBK459246": {
+    "title": "Anatomy, Abdomen and Pelvis: Biliary Ducts"
+   },
+   "NBK459250": {
+    "title": "Anatomy, Shoulder and Upper Limb, Elbow Cubital Fossa"
+   },
+   "NBK459258": {
+    "title": "Anatomy, Airway"
+   },
+   "NBK459278": {
+    "title": "Anatomy, Back, Lumbar Vertebrae"
+   },
+   "NBK459288": {
+    "title": "Anatomy, Abdomen and Pelvis: Gallbladder"
+   },
+   "NBK459339": {
+    "title": "Anatomy, Retroperitoneum: Nerve Supply to the Kidneys"
+   },
+   "NBK459343": {
+    "title": "Anatomy, Shoulder and Upper Limb, Dorsal Scapular Nerve"
+   },
+   "NBK459362": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Calf"
+   },
+   "NBK459366": {
+    "title": "Anatomy, Abdomen and Pelvis, Small Intestine"
+   },
+   "NBK459392": {
+    "title": "Anatomy, Abdomen and Pelvis: Anterolateral Abdominal Wall Fascia"
+   },
+   "NBK470179": {
+    "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve"
+   },
+   "NBK470197": {
+    "title": "Anatomy, Thorax, Lungs"
+   },
+   "NBK470201": {
+    "title": "Anatomy, Abdomen and Pelvis: Testes"
+   },
+   "NBK470204": {
+    "title": "Anatomy, Abdomen and Pelvis: Inguinal Region (Inguinal Canal)"
+   },
+   "NBK470256": {
+    "title": "Anatomy, Thorax, Heart"
+   },
+   "NBK470297": {
+    "title": "Anatomy, Abdomen and Pelvis: Uterus"
+   },
+   "NBK470334": {
+    "title": "Anatomy, Anterolateral Abdominal Wall Muscles"
+   },
+   "NBK470340": {
+    "title": "Anatomy, Head and Neck, Eye Cornea"
+   },
+   "NBK470353": {
+    "title": "Neuroanatomy, Cranial Nerve"
+   },
+   "NBK470452": {
+    "title": "Anatomy, Head and Neck, Thyroid"
+   },
+   "NBK470522": {
+    "title": "Anatomy, Thorax, Heart Arteries"
+   },
+   "NBK470534": {
+    "title": "Anatomy, Head and Neck: Eye Muscles"
+   },
+   "NBK470555": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Hip Joint"
+   },
+   "NBK470577": {
+    "title": "Anatomy, Abdomen and Pelvis: Large Intestine"
+   },
+   "NBK470583": {
+    "title": "Anatomy, Back, Intervertebral Discs"
+   },
+   "NBK470591": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Fibula"
+   },
+   "NBK482132": {
+    "title": "Anatomy, Head and Neck, Eye Ciliary Muscles"
+   },
+   "NBK482156": {
+    "title": "Anatomy, Abdomen and Pelvis: Inferior Mesenteric Artery"
+   },
+   "NBK482171": {
+    "title": "Neuroanatomy, Hippocampus"
+   },
+   "NBK482174": {
+    "title": "Anatomy, Shoulder and Upper Limb, Axillary Artery"
+   },
+   "NBK482200": {
+    "title": "Anatomy, Abdomen and Pelvis: Pelvic Floor"
+   },
+   "NBK482213": {
+    "title": "Anatomy, Head and Neck: Eye Nasolacrimal"
+   },
+   "NBK482225": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Nerves"
+   },
+   "NBK482228": {
+    "title": "Anatomy, Shoulder and Upper Limb: Hand Anatomical Snuff Box"
+   },
+   "NBK482235": {
+    "title": "Anatomy, Abdomen and Pelvis, Spleen"
+   },
+   "NBK482236": {
+    "title": "Anatomy, Abdomen and Pelvis, Penis"
+   },
+   "NBK482256": {
+    "title": "Anatomy, Thorax, Pericardium"
+   },
+   "NBK482257": {
+    "title": "Neuroanatomy, Dural Venous Sinuses"
+   },
+   "NBK482258": {
+    "title": "Anatomy, Abdomen and Pelvis, Pelvis"
+   },
+   "NBK482264": {
+    "title": "Anatomy, Abdomen and Pelvis: Adrenal Glands (Suprarenal Glands)"
+   },
+   "NBK482267": {
+    "title": "Anatomy, Abdomen and Pelvis: Uterine Arteries"
+   },
+   "NBK482283": {
+    "title": "Neuroanatomy, Cranial Nerve 5 (Trigeminal)"
+   },
+   "NBK482304": {
+    "title": "Anatomy, Head and Neck: Eyelid"
+   },
+   "NBK482317": {
+    "title": "Anatomy, Head and Neck, Ophthalmic Arteries"
+   },
+   "NBK482334": {
+    "title": "Anatomy, Abdomen and Pelvis: Stomach"
+   },
+   "NBK482353": {
+    "title": "Anatomy, Abdomen and Pelvis: Inferior Vena Cava"
+   },
+   "NBK482375": {
+    "title": "Anatomy, Thorax, Heart Left Anterior Descending (LAD) Artery"
+   },
+   "NBK482385": {
+    "title": "Anatomy, Abdomen and Pelvis: Kidneys"
+   },
+   "NBK482390": {
+    "title": "Anatomy, Abdomen and Pelvis: Duodenum"
+   },
+   "NBK482410": {
+    "title": "Anatomy, Shoulder and Upper Limb, Muscles"
+   },
+   "NBK482428": {
+    "title": "Anatomy, Head and Neck, Eye"
+   },
+   "NBK482431": {
+    "title": "Anatomy, Sciatic Nerve"
+   },
+   "NBK482445": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Muscles"
+   },
+   "NBK482452": {
+    "title": "Anatomy, Thorax, Heart and Pericardial Cavity"
+   },
+   "NBK482497": {
+    "title": "Anatomy, Head and Neck, Temporal Region"
+   },
+   "NBK482513": {
+    "title": "Anatomy, Thorax, Esophagus"
+   },
+   "NBK493209": {
+    "title": "Anatomy, Head and Neck: Facial Muscles"
+   },
+   "NBK493212": {
+    "title": "Anatomy, Shoulder and Upper Limb, Axillary Nerve"
+   },
+   "NBK499826": {
+    "title": "Anatomy, Head and Neck, Nose Paranasal Sinuses"
+   },
+   "NBK499834": {
+    "title": "Anatomy, Head and Neck, Skull"
+   },
+   "NBK499854": {
+    "title": "Anatomy, Abdomen and Pelvis, Seminal Vesicle"
+   },
+   "NBK499858": {
+    "title": "Anatomy, Shoulder and Upper Limb, Acromioclavicular Joint"
+   },
+   "NBK499870": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Tensor Fasciae Latae Muscle"
+   },
+   "NBK499892": {
+    "title": "Anatomy, Shoulder and Upper Limb, Ulnar Nerve"
+   },
+   "NBK499911": {
+    "title": "Anatomy, Thorax, Aortic Arch"
+   },
+   "NBK499917": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Achilles Tendon"
+   },
+   "NBK500008": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Femoral Muscles"
+   },
+   "NBK500014": {
+    "title": "Anatomy, Abdomen and Pelvis: Liver"
+   },
+   "NBK500016": {
+    "title": "Anatomy, Shoulder and Upper Limb, Brachial Plexus"
+   },
+   "NBK500017": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Knee"
+   },
+   "NBK507722": {
+    "title": "Neuroanatomy, Cranial Nerve 11 (Accessory)"
+   },
+   "NBK507780": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Knee Medial Collateral Ligament"
+   },
+   "NBK507782": {
+    "title": "Anatomy, Head and Neck, Tongue"
+   },
+   "NBK507801": {
+    "title": "Anatomy, Abdomen and Pelvis, Sacroiliac Joint"
+   },
+   "NBK507820": {
+    "title": "Anatomy, Head and Neck, Mandibular Nerve"
+   },
+   "NBK507824": {
+    "title": "Neuroanatomy, Spinothalamic Tract"
+   },
+   "NBK507841": {
+    "title": "Anatomy, Shoulder and Upper Limb, Arm Structure and Function"
+   },
+   "NBK507888": {
+    "title": "Neuroanatomy, Posterior Column (Dorsal Column)"
+   },
+   "NBK507907": {
+    "title": "Neuroanatomy, Cranial Nerve 2 (Optic)"
+   },
+   "NBK513227": {
+    "title": "Anatomy, Thorax, Thoracic Duct"
+   },
+   "NBK513247": {
+    "title": "Anatomy, Lymphatic System"
+   },
+   "NBK513251": {
+    "title": "Anatomy, Back, Cauda Equina"
+   },
+   "NBK513252": {
+    "title": "Anatomy, Head and Neck: Larynx Arytenoid Cartilage"
+   },
+   "NBK513258": {
+    "title": "Anatomy, Head and Neck: Internal Jugular Vein"
+   },
+   "NBK513259": {
+    "title": "Anatomy, Bone Markings"
+   },
+   "NBK513272": {
+    "title": "Anatomy, Head and Neck, Nose Sinuses"
+   },
+   "NBK513304": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Tibialis Anterior Muscles"
+   },
+   "NBK513317": {
+    "title": "Anatomy, Head and Neck, Lymph Nodes"
+   },
+   "NBK513324": {
+    "title": "Anatomy, Shoulder and Upper Limb, Teres Minor Muscle"
+   },
+   "NBK513325": {
+    "title": "Anatomy, Thorax, Phrenic Nerves"
+   },
+   "NBK513334": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Quadriceps Muscle"
+   },
+   "NBK518977": {
+    "title": "Anatomy, Thorax, Lung Azygos Lobe"
+   },
+   "NBK518978": {
+    "title": "Anatomy, Head and Neck: Eye Inferior Rectus Muscle"
+   },
+   "NBK518994": {
+    "title": "Anatomy, Back, Trapezius"
+   },
+   "NBK519014": {
+    "title": "Anatomy, Skin, Superficial Musculoaponeurotic System (SMAS) Fascia"
+   },
+   "NBK519026": {
+    "title": "Anatomy, Head and Neck: Eye Medial Rectus Muscles"
+   },
+   "NBK519058": {
+    "title": "Anatomy, Head and Neck, Scalenus Muscle"
+   },
+   "NBK519494": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Knee Lateral Meniscus"
+   },
+   "NBK519497": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Piriformis Muscle"
+   },
+   "NBK519512": {
+    "title": "Neuroanatomy, Temporal Lobe"
+   },
+   "NBK519516": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Palmaris Tendon"
+   },
+   "NBK519524": {
+    "title": "Anatomy, Abdomen and Pelvis: Bones (Ilium, Ischium, and Pubis)"
+   },
+   "NBK519534": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Knee Patella"
+   },
+   "NBK519538": {
+    "title": "Anatomy, Shoulder and Upper Limb, Biceps Muscle"
+   },
+   "NBK519544": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Calcaneus"
+   },
+   "NBK519545": {
+    "title": "Neuroanatomy, Middle Meningeal Arteries"
+   },
+   "NBK519552": {
+    "title": "Anatomy, Abdomen and Pelvis: External Iliac Arteries"
+   },
+   "NBK519558": {
+    "title": "Anatomy, Thorax: Diaphragm"
+   },
+   "NBK519560": {
+    "title": "Anatomy, Abdomen and Pelvis: Superior Mesenteric Artery"
+   },
+   "NBK519565": {
+    "title": "Anatomy, Head and Neck, Eye Extraocular Muscles"
+   },
+   "NBK519577": {
+    "title": "Anatomy, Head and Neck: Carotid Sheath"
+   },
+   "NBK525959": {
+    "title": "Anatomy, Abdomen and Pelvis: Arteries"
+   },
+   "NBK525964": {
+    "title": "Anatomy, Abdomen and Pelvis: Abdominal Aorta"
+   },
+   "NBK525966": {
+    "title": "Anatomy, Abdomen and Pelvis, Penis Dorsal Nerve"
+   },
+   "NBK525969": {
+    "title": "Anatomy, Back, Vertebral Column"
+   },
+   "NBK525990": {
+    "title": "Anatomy, Shoulder and Upper Limb, Clavicle"
+   },
+   "NBK525991": {
+    "title": "Anatomy, Thorax, Pectoralis Major Major"
+   },
+   "NBK525993": {
+    "title": "Neuroanatomy, Hypothalamus"
+   },
+   "NBK526002": {
+    "title": "Neuroanatomy, Middle Cerebral Artery"
+   },
+   "NBK526019": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Hip"
+   },
+   "NBK526033": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Deep Peroneal Nerve (Deep Fibular Nerve)"
+   },
+   "NBK526040": {
+    "title": "Neuroanatomy, Medial Lemniscus (Reils Band, Reils Ribbon)"
+   },
+   "NBK526041": {
+    "title": "Anatomy, Head and Neck: Foramen Magnum"
+   },
+   "NBK526043": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Fascia"
+   },
+   "NBK526046": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Profundus Muscle"
+   },
+   "NBK526051": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Flexor Carpi Ulnaris Muscle"
+   },
+   "NBK526053": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Tibia"
+   },
+   "NBK526056": {
+    "title": "Anatomy, Shoulder and Upper Limb, Nerves"
+   },
+   "NBK526059": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Adductor Pollicis"
+   },
+   "NBK526067": {
+    "title": "Anatomy, Head and Neck: Eye Superior Rectus Muscle"
+   },
+   "NBK526084": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteus Muscle"
+   },
+   "NBK526096": {
+    "title": "Neuroanatomy, Broca Area"
+   },
+   "NBK526110": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Brachioradialis Muscle"
+   },
+   "NBK531457": {
+    "title": "Anatomy, Thorax, Serratus Anterior Muscles"
+   },
+   "NBK531465": {
+    "title": "Anatomy, Abdomen and Pelvis: Bladder"
+   },
+   "NBK531473": {
+    "title": "Anatomy, Head and Neck: Brachial Plexus"
+   },
+   "NBK531487": {
+    "title": "Anatomy, Head and Neck: Eye Lacrimal Duct"
+   },
+   "NBK531498": {
+    "title": "Physiology, Bundle of His"
+   },
+   "NBK531508": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Iliopsoas Muscle"
+   },
+   "NBK532252": {
+    "title": "Anatomy, Head and Neck: Eye Iris Sphincter Muscle"
+   },
+   "NBK532280": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Anterior Interosseous Nerve"
+   },
+   "NBK532291": {
+    "title": "Neuroanatomy, Dorsal Root Ganglion"
+   },
+   "NBK532292": {
+    "title": "Anatomy, Head and Neck, Mandible"
+   },
+   "NBK532297": {
+    "title": "Neuroanatomy, Cerebral Blood Supply"
+   },
+   "NBK532301": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Lateral Femoral Cutaneous Nerve"
+   },
+   "NBK532304": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Nerves"
+   },
+   "NBK532309": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Vastus Lateralis Muscle"
+   },
+   "NBK532863": {
+    "title": "Anatomy, Thorax, Mediastinal Lymph Nodes"
+   },
+   "NBK532869": {
+    "title": "Neuroanatomy, Cranial Nerve 12 (Hypoglossal)"
+   },
+   "NBK532870": {
+    "title": "Anatomy, Head and Neck, Nose"
+   },
+   "NBK532871": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Tibial Artery"
+   },
+   "NBK532881": {
+    "title": "Anatomy, Head and Neck: Sternocleidomastoid Muscle"
+   },
+   "NBK532884": {
+    "title": "Anatomy, Abdomen and Pelvis: Inferior Gluteal Nerve"
+   },
+   "NBK532885": {
+    "title": "Anatomy, Thorax, Subclavian Veins"
+   },
+   "NBK532889": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Sartorius Muscle"
+   },
+   "NBK532891": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteal Region"
+   },
+   "NBK532912": {
+    "title": "Anatomy, Abdomen and Pelvis, Pancreas"
+   },
+   "NBK532914": {
+    "title": "Anatomy, Head and Neck: Eye Lacrimal Gland"
+   },
+   "NBK532926": {
+    "title": "Anatomy, Head and Neck, Sinus Function and Development"
+   },
+   "NBK532932": {
+    "title": "Neuroanatomy, Ventricular System"
+   },
+   "NBK532942": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Compartments"
+   },
+   "NBK532946": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Gastrocnemius Muscle"
+   },
+   "NBK532948": {
+    "title": "Anatomy, Shoulder and Upper Limb, Elbow Joint"
+   },
+   "NBK532963": {
+    "title": "Anatomy, Anterior Spinal Artery"
+   },
+   "NBK532964": {
+    "title": "Anatomy, Cartilage"
+   },
+   "NBK532968": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve)"
+   },
+   "NBK532980": {
+    "title": "Anatomy, Abdomen and Pelvis Ureter"
+   },
+   "NBK532982": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Femur"
+   },
+   "NBK533001": {
+    "title": "Neuroanatomy, Wernicke Area"
+   },
+   "NBK534199": {
+    "title": "Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve"
+   },
+   "NBK534225": {
+    "title": "Anatomy, Head and Neck, Parotid Gland"
+   },
+   "NBK534769": {
+    "title": "Anatomy, Shoulder and Upper Limb, Nails"
+   },
+   "NBK534772": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Interossei Muscles"
+   },
+   "NBK534775": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Thigh Muscles"
+   },
+   "NBK534779": {
+    "title": "Anatomy, Shoulder and Upper Limb, Wrist Joint"
+   },
+   "NBK534788": {
+    "title": "Anatomy, Abdomen and Pelvis, Peritoneum"
+   },
+   "NBK534793": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Superficial Peroneal Nerve (Superficial Fibular Nerve)"
+   },
+   "NBK534805": {
+    "title": "Anatomy, Shoulder and Upper Limb, Wrist Extensor Muscles"
+   },
+   "NBK534812": {
+    "title": "Anatomy, Thorax, Heart Pulmonary Arteries"
+   },
+   "NBK534814": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Guyon Canal"
+   },
+   "NBK534817": {
+    "title": "Anatomy, Head and Neck, Deep Petrosal Nerve"
+   },
+   "NBK534818": {
+    "title": "Neuroanatomy, Lateral Corticospinal Tract"
+   },
+   "NBK534821": {
+    "title": "Anatomy, Shoulder and Upper Limb, Humerus"
+   },
+   "NBK534833": {
+    "title": "Anatomy, Head and Neck, Submandibular Triangle"
+   },
+   "NBK534836": {
+    "title": "Anatomy, Shoulder and Upper Limb, Shoulder Muscles"
+   },
+   "NBK534840": {
+    "title": "Anatomy, Shoulder and Upper Limb, Radial Nerve"
+   },
+   "NBK534842": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle"
+   },
+   "NBK534856": {
+    "title": "Anatomy, Back, Rhomboid Muscles"
+   },
+   "NBK534861": {
+    "title": "Neuroanatomy, Circle of Willis"
+   },
+   "NBK534876": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Lumbrical Muscles"
+   },
+   "NBK535354": {
+    "title": "Anatomy, Head and Neck: Adam's Apple"
+   },
+   "NBK535355": {
+    "title": "Anatomy, Thorax, Cardiac Muscle"
+   },
+   "NBK535382": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Carpal Bones"
+   },
+   "NBK535396": {
+    "title": "Anatomy, Thorax, Long Thoracic Nerve"
+   },
+   "NBK535397": {
+    "title": "Anatomy, Appendicular Skeleton"
+   },
+   "NBK535407": {
+    "title": "Anatomy, Abdomen and Pelvis, Quadratus Lumborum"
+   },
+   "NBK535408": {
+    "title": "Anatomy, Abdomen and Pelvis: Superior Gluteal Nerve"
+   },
+   "NBK535414": {
+    "title": "Anatomy, Thorax, Wall"
+   },
+   "NBK535416": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Knee Posterior Cruciate Ligament"
+   },
+   "NBK535418": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Psoas Major"
+   },
+   "NBK535424": {
+    "title": "Anatomy, Head and Neck: Frontal Bone"
+   },
+   "NBK535426": {
+    "title": "Anatomy, Head and Neck, Sublingual Gland"
+   },
+   "NBK535427": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Peroneus Brevis Muscle"
+   },
+   "NBK536921": {
+    "title": "Anatomy, Head and Neck: Levator Palpebrae Superioris Muscle"
+   },
+   "NBK536922": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Dorsal Interossei Muscle"
+   },
+   "NBK536932": {
+    "title": "Anatomy, Head and Neck: Facial Artery"
+   },
+   "NBK536941": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Joints"
+   },
+   "NBK536975": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Muscles"
+   },
+   "NBK536981": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Posterior Tibial Artery"
+   },
+   "NBK536996": {
+    "title": "Anatomy, Shoulder and Upper Limb, Triceps Muscle"
+   },
+   "NBK537018": {
+    "title": "Anatomy, Shoulder and Upper Limb, Glenohumeral Joint"
+   },
+   "NBK537024": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Leg Bones"
+   },
+   "NBK537028": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve"
+   },
+   "NBK537044": {
+    "title": "Anatomy, Head and Neck, Retropharyngeal Space"
+   },
+   "NBK537056": {
+    "title": "Anatomy, Shoulder and Upper Limb, Deltoid Muscle"
+   },
+   "NBK537063": {
+    "title": "Anatomy, Head and Neck, Eye Arteries"
+   },
+   "NBK537074": {
+    "title": "Anatomy, Back, Muscles"
+   },
+   "NBK537077": {
+    "title": "Neuroanatomy, Cingulate Cortex"
+   },
+   "NBK537097": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Iliotibial Band (Tract)"
+   },
+   "NBK537102": {
+    "title": "Neuroanatomy, Amygdala"
+   },
+   "NBK537125": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteal Artery"
+   },
+   "NBK537126": {
+    "title": "Neuroanatomy, Cranial Nerve 3 (Oculomotor)"
+   },
+   "NBK537141": {
+    "title": "Neuroanatomy, Basal Ganglia"
+   },
+   "NBK537145": {
+    "title": "Anatomy, Shoulder and Upper Limb, Brachial Artery"
+   },
+   "NBK537148": {
+    "title": "Anatomy, Shoulder and Upper Limb, Arm Abductor Muscles"
+   },
+   "NBK537152": {
+    "title": "Anatomy, Head and Neck: Eye Superior Oblique Muscle"
+   },
+   "NBK537153": {
+    "title": "Anatomy, Abdomen and Pelvis, Rectus Sheath"
+   },
+   "NBK537156": {
+    "title": "Anatomy, Abdomen and Pelvis: Epigastric Artery"
+   },
+   "NBK537165": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Palmar Interosseous Muscle"
+   },
+   "NBK537171": {
+    "title": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve)"
+   },
+   "NBK537199": {
+    "title": "Anatomy, Bones"
+   },
+   "NBK537203": {
+    "title": "Anatomy, Head and Neck, Parathyroid"
+   },
+   "NBK537216": {
+    "title": "Anatomy, Back, Extrinsic Muscles"
+   },
+   "NBK537244": {
+    "title": "Neuroanatomy, Cranial Nerve 4 (Trochlear)"
+   },
+   "NBK537245": {
+    "title": "Anatomy, Abdomen and Pelvis, Rectum"
+   },
+   "NBK537247": {
+    "title": "Neuroanatomy, Cerebral Cortex"
+   },
+   "NBK537258": {
+    "title": "Anatomy, Shoulder and Upper Limb, Sternoclavicular Joint"
+   },
+   "NBK537276": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Meniscus"
+   },
+   "NBK537278": {
+    "title": "Anatomy, Head and Neck: Eyelash"
+   },
+   "NBK537289": {
+    "title": "Anatomy, Head and Neck, Posterior Neck Triangle"
+   },
+   "NBK537292": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Nerves"
+   },
+   "NBK537311": {
+    "title": "Anatomy, Abdomen and Pelvis: Internal Iliac Arteries"
+   },
+   "NBK537324": {
+    "title": "Anatomy, Shoulder and Upper Limb, Arm Quadrangular Space"
+   },
+   "NBK537337": {
+    "title": "Anatomy, Thorax, Internal Mammary (Internal Thoracic) Arteries"
+   },
+   "NBK537340": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Leg Posterior Compartment"
+   },
+   "NBK537353": {
+    "title": "Anatomy, Thorax, Bronchial"
+   },
+   "NBK537359": {
+    "title": "Neuroanatomy, Cranial Nerve 8 (Vestibulocochlear)"
+   },
+   "NBK538136": {
+    "title": "Anatomy, Head and Neck: Cervical Nerves"
+   },
+   "NBK538137": {
+    "title": "Anatomy, Head and Neck: Adenoids"
+   },
+   "NBK538140": {
+    "title": "Anatomy, Thorax, Heart Aorta"
+   },
+   "NBK538156": {
+    "title": "Neuroanatomy, Choroid Plexus"
+   },
+   "NBK538167": {
+    "title": "Neuroanatomy, Cerebellum"
+   },
+   "NBK538189": {
+    "title": "Neuroanatomy, Anterior Choroidal Arteries"
+   },
+   "NBK538193": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Gluteus Maximus Muscle"
+   },
+   "NBK538202": {
+    "title": "Anatomy, Head and Neck: Larynx"
+   },
+   "NBK538222": {
+    "title": "Anatomy, Head and Neck, External Jugular Veins"
+   },
+   "NBK538229": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Gracilis Muscle"
+   },
+   "NBK538238": {
+    "title": "Anatomy, Thorax, Intercostal Nerves"
+   },
+   "NBK538262": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Femoral Artery"
+   },
+   "NBK538272": {
+    "title": "Anatomy, Abdomen and Pelvis: Deep Perineal Space"
+   },
+   "NBK538280": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Peroneal Artery"
+   },
+   "NBK538296": {
+    "title": "Anatomy, Head and Neck, Palatine Tonsil (Faucial Tonsils)"
+   },
+   "NBK538298": {
+    "title": "Anatomy, Abdomen and Pelvis, Renal Veins"
+   },
+   "NBK538307": {
+    "title": "Anatomy, Head and Neck: Cervical, Respiratory, Larynx, and Cricoarytenoid"
+   },
+   "NBK538319": {
+    "title": "Anatomy, Thorax, Scapula"
+   },
+   "NBK538321": {
+    "title": "Anatomy, Thorax, Muscles"
+   },
+   "NBK538325": {
+    "title": "Anatomy, Head and Neck, Salivary Glands"
+   },
+   "NBK538328": {
+    "title": "Anatomy, Thorax, Ribs"
+   },
+   "NBK538343": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Metacarpal Phalangeal Joint"
+   },
+   "NBK538422": {
+    "title": "Anatomy, Head and Neck, Nasopalatine Nerve"
+   },
+   "NBK538425": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Anterior Thigh Muscles"
+   },
+   "NBK538428": {
+    "title": "Anatomy, Shoulder and Upper Limb, Metacarpophalangeal Joints"
+   },
+   "NBK538432": {
+    "title": "Anatomy, Thorax, Heart Fossa Ovalis"
+   },
+   "NBK538435": {
+    "title": "Anatomy, Abdomen and Pelvis: Female Pelvic Cavity"
+   },
+   "NBK538474": {
+    "title": "Neuroanatomy, Posterior Cerebral Arteries"
+   },
+   "NBK538486": {
+    "title": "Anatomy, Head and Neck, Temporomandibular Joint"
+   },
+   "NBK538490": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Pollicis Longus Muscle"
+   },
+   "NBK538491": {
+    "title": "Neuroanatomy, Limbic System"
+   },
+   "NBK538494": {
+    "title": "Anatomy, Shoulder and Upper Limb, Elbow Annular Ligament"
+   },
+   "NBK538501": {
+    "title": "Anatomy, Abdomen and Pelvis: Femoral Region"
+   },
+   "NBK538507": {
+    "title": "Anatomy, Head and Neck: Jugular Foramen"
+   },
+   "NBK538523": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Pelvic Joints"
+   },
+   "NBK538527": {
+    "title": "Anatomy, Head and Neck, Maxilla"
+   },
+   "NBK539705": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Muscles"
+   },
+   "NBK539719": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Radialis Brevis Muscle"
+   },
+   "NBK539721": {
+    "title": "Anatomy, Head and Neck: Eye Lateral Rectus Muscle"
+   },
+   "NBK539723": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Superficialis Muscle"
+   },
+   "NBK539725": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Leg Anterior Compartment"
+   },
+   "NBK539726": {
+    "title": "Anatomy, Head and Neck: Hyoid Bone"
+   },
+   "NBK539736": {
+    "title": "Anatomy, Thorax, Subclavian Arteries"
+   },
+   "NBK539744": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Radiocarpal Joint"
+   },
+   "NBK539746": {
+    "title": "Anatomy, Back"
+   },
+   "NBK539748": {
+    "title": "Anatomy, Head and Neck, Thymus"
+   },
+   "NBK539760": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Ulnaris Muscle"
+   },
+   "NBK539761": {
+    "title": "Anatomy, Thorax, Thoracodorsal Nerves"
+   },
+   "NBK539776": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Flexor Hallucis Longus Muscle"
+   },
+   "NBK539807": {
+    "title": "Neuroanatomy, Stellate Ganglion"
+   },
+   "NBK539810": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Intrinsic Muscles"
+   },
+   "NBK539819": {
+    "title": "Anatomy, Thorax, Mediastinum"
+   },
+   "NBK539821": {
+    "title": "Anatomy, Head and Neck, Cricoid Cartilage"
+   },
+   "NBK539829": {
+    "title": "Anatomy, Shoulder and Upper Limb, Medial Brachial Cutaneous Nerve"
+   },
+   "NBK539834": {
+    "title": "Anatomy, Thorax, Triangle of Auscultation"
+   },
+   "NBK539843": {
+    "title": "Anatomy, Head and Neck, Orbit"
+   },
+   "NBK539858": {
+    "title": "Anatomy, Abdomen and Pelvis: Falciform Ligament"
+   },
+   "NBK539862": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Semitendinosus Muscle"
+   },
+   "NBK539869": {
+    "title": "Anatomy, Head and Neck, Masseter Muscle"
+   },
+   "NBK539875": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Extensor Hallucis Longus Muscle"
+   },
+   "NBK539877": {
+    "title": "Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal)"
+   },
+   "NBK539878": {
+    "title": "Anatomy, Back, Lumbosacral Trunk"
+   },
+   "NBK539882": {
+    "title": "Neuroanatomy, Cranial Meninges"
+   },
+   "NBK539897": {
+    "title": "Anatomy, Abdomen and Pelvis, Rectus Femoris Muscle"
+   },
+   "NBK539913": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Tibialis Posterior Muscle"
+   },
+   "NBK540961": {
+    "title": "Anatomy, Head and Neck, Scalp Veins"
+   },
+   "NBK540964": {
+    "title": "Anatomy, Head and Neck: Eye, Superior Tarsal Muscle (Müller Muscle)"
+   },
+   "NBK540972": {
+    "title": "Anatomy, Head and Neck, Parathyroid, Ectopic Glands"
+   },
+   "NBK540975": {
+    "title": "Anatomy, Head and Neck, Styloid Process"
+   },
+   "NBK540976": {
+    "title": "Neuroanatomy, Pyramidal Tract Lesions"
+   },
+   "NBK540987": {
+    "title": "Anatomy, Abdomen and Pelvis, Prostate"
+   },
+   "NBK540988": {
+    "title": "Neuroanatomy, Cerebral Aqueduct (Sylvian)"
+   },
+   "NBK540995": {
+    "title": "Neuroanatomy, Vertebrobasilar System"
+   },
+   "NBK540999": {
+    "title": "Anatomy, Head and Neck, Risorius Muscle"
+   },
+   "NBK541008": {
+    "title": "Anatomy, Thorax, Sinoatrial Nodal Artery"
+   },
+   "NBK541027": {
+    "title": "Anatomy, Head and Neck, Mastication Muscles"
+   },
+   "NBK541031": {
+    "title": "Anatomy, Head and Neck: Levator Labii Superioris Muscle"
+   },
+   "NBK541045": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Saphenous Nerve, Artery, and Vein"
+   },
+   "NBK541060": {
+    "title": "Anatomy, Head and Neck, Striate Arteries"
+   },
+   "NBK541063": {
+    "title": "Anatomy, Head and Neck, Thyroid Muscles"
+   },
+   "NBK541078": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteal Vein"
+   },
+   "NBK541079": {
+    "title": "Anatomy, Thorax, Pleurae"
+   },
+   "NBK541086": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Talus"
+   },
+   "NBK541093": {
+    "title": "Anatomy, Head and Neck, Occipital Bone, Artery, Vein, and Nerve"
+   },
+   "NBK541117": {
+    "title": "Anatomy, Head and Neck, Nose Bones"
+   },
+   "NBK541137": {
+    "title": "Neuroanatomy, Nucleus Lateral Geniculate"
+   },
+   "NBK541140": {
+    "title": "Anatomy, Abdomen and Pelvis: Femoral Triangle"
+   },
+   "NBK541141": {
+    "title": "Anatomy, Thorax, Sternum"
+   },
+   "NBK542170": {
+    "title": "Neuroanatomy, Putamen"
+   },
+   "NBK542174": {
+    "title": "Anatomy, Abdomen and Pelvis: Hip Arteries"
+   },
+   "NBK542179": {
+    "title": "Anatomy, Central Nervous System"
+   },
+   "NBK542181": {
+    "title": "Neuroanatomy, Internal Capsule"
+   },
+   "NBK542184": {
+    "title": "Neuroanatomy, Thalamus"
+   },
+   "NBK542213": {
+    "title": "Anatomy, Head and Neck, Occipital Nerves"
+   },
+   "NBK542215": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Posterior Thigh Muscles"
+   },
+   "NBK542218": {
+    "title": "Neuroanatomy, Spinal Nerves"
+   },
+   "NBK542225": {
+    "title": "Anatomy, Shoulder and Upper Limb, Profunda Brachii Artery"
+   },
+   "NBK542242": {
+    "title": "Neuroanatomy, Superior and Inferior Olivary Nucleus (Superior and Inferior Olivary Complex)"
+   },
+   "NBK542272": {
+    "title": "Anatomy, Head and Neck, Submandibular Gland"
+   },
+   "NBK542277": {
+    "title": "Anatomy, Head and Neck, Maxillary Nerve"
+   },
+   "NBK542287": {
+    "title": "Neuroanatomy, Optic Chiasm"
+   },
+   "NBK542289": {
+    "title": "Anatomy, Abdomen and Pelvis: Superficial Perineal Space"
+   },
+   "NBK542295": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Veins"
+   },
+   "NBK542301": {
+    "title": "Anatomy, Head and Neck, Maxillary Artery"
+   },
+   "NBK542321": {
+    "title": "Anatomy, Abdomen and Pelvis: Inguinal Ligament (Crural Ligament. Poupart Ligament)"
+   },
+   "NBK542332": {
+    "title": "Anatomy, Head and Neck: Retina"
+   },
+   "NBK544218": {
+    "title": "Neuroanatomy, Precentral Gyrus"
+   },
+   "NBK544222": {
+    "title": "Anatomy, Head and Neck: Interscalene Triangle"
+   },
+   "NBK544232": {
+    "title": "Anatomy, Head and Neck, Nasal Cavity"
+   },
+   "NBK544247": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Cutaneous Innervation"
+   },
+   "NBK544257": {
+    "title": "Anatomy, Head and Neck, Zygomatic"
+   },
+   "NBK544262": {
+    "title": "Anatomy, Abdomen and Pelvis: Ileocolic Artery"
+   },
+   "NBK544265": {
+    "title": "Neuroanatomy, Abducens Nucleus"
+   },
+   "NBK544271": {
+    "title": "Anatomy, Head and Neck, Pharynx"
+   },
+   "NBK544294": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Extensor Pollicis Longus Muscle"
+   },
+   "NBK544297": {
+    "title": "Neuroanatomy, Brainstem"
+   },
+   "NBK544300": {
+    "title": "Anatomy, Head and Neck, Supraclavicular Lymph Node"
+   },
+   "NBK544308": {
+    "title": "Anatomy, Sphenoid Bone"
+   },
+   "NBK544319": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Arteries"
+   },
+   "NBK544320": {
+    "title": "Neuroanatomy, Occipital Lobe"
+   },
+   "NBK544328": {
+    "title": "Anatomy, Head and Neck, Ethmoid Bone"
+   },
+   "NBK544339": {
+    "title": "Anatomy, Thorax, Brachiocephalic (Innominate) Veins"
+   },
+   "NBK544352": {
+    "title": "Anatomy, Head and Neck, Digastric Muscle"
+   },
+   "NBK544512": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Radius"
+   },
+   "NBK545137": {
+    "title": "Anatomy, Back, Lumbar Plexus"
+   },
+   "NBK545141": {
+    "title": "Anatomy, Head and Neck: Genioglossus Muscle"
+   },
+   "NBK545158": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Ankle Joint"
+   },
+   "NBK545162": {
+    "title": "Anatomy, Abdomen and Pelvis: Superior Mesenteric Vein"
+   },
+   "NBK545167": {
+    "title": "Anatomy, Head and Neck, Optic Canal"
+   },
+   "NBK545169": {
+    "title": "Anatomy, Head and Neck, Orbicularis Oris Muscle"
+   },
+   "NBK545187": {
+    "title": "Anatomy, Abdomen and Pelvis, Ovary"
+   },
+   "NBK545198": {
+    "title": "Anatomy, Shoulder and Upper Limb, Wrist Flexor Retinaculum"
+   },
+   "NBK545203": {
+    "title": "Anatomy, Thorax, Heart Foramen Ovale"
+   },
+   "NBK545204": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Pelvis Bones"
+   },
+   "NBK545205": {
+    "title": "Anatomy, Thorax, Lung Veins"
+   },
+   "NBK545206": {
+    "title": "Neuroanatomy, Spinal Cord Morphology"
+   },
+   "NBK545209": {
+    "title": "Neuroanatomy, Vagal Nerve Nuclei"
+   },
+   "NBK545213": {
+    "title": "Neuroanatomy, Bitemporal Hemianopsia"
+   },
+   "NBK545214": {
+    "title": "Neuroanatomy, Prefrontal Association Cortex"
+   },
+   "NBK545222": {
+    "title": "Neuroanatomy, Recurrent Artery of Heubner"
+   },
+   "NBK545231": {
+    "title": "Anatomy, Head and Neck: Larynx Muscles"
+   },
+   "NBK545236": {
+    "title": "Neuroanatomy, Neural Taste Pathway"
+   },
+   "NBK545238": {
+    "title": "Anatomy, Head and Neck: Carotid Arteries"
+   },
+   "NBK545241": {
+    "title": "Anatomy, Shoulder and Upper Limb, Pectoral Muscles"
+   },
+   "NBK545249": {
+    "title": "Anatomy, Shoulder and Upper Limb, Cutaneous Innervation"
+   },
+   "NBK545251": {
+    "title": "Neuroanatomy, Cerebellar Dysfunction"
+   },
+   "NBK545253": {
+    "title": "Anatomy, Head and Neck: Inferior Oblique Muscle"
+   },
+   "NBK545255": {
+    "title": "Anatomy, Thorax, Superior Vena Cava"
+   },
+   "NBK545265": {
+    "title": "Anatomy, Head and Neck: Laryngeal Muscles"
+   },
+   "NBK545293": {
+    "title": "Anatomy, Head and Neck, Mylohyoid Muscle"
+   },
+   "NBK545294": {
+    "title": "Anatomy, Head and Neck, Platysma"
+   },
+   "NBK545296": {
+    "title": "Anatomy, Head and Neck, Submental Triangle"
+   },
+   "NBK545304": {
+    "title": "Neuroanatomy, Falx Cerebri"
+   },
+   "NBK545310": {
+    "title": "Neuroanatomy, Retina"
+   },
+   "NBK545377": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Volar Arch Arteries"
+   },
+   "NBK546577": {
+    "title": "Neuroanatomy, Fourth Ventricle"
+   },
+   "NBK546583": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Arteries"
+   },
+   "NBK546586": {
+    "title": "Anatomy, Head and Neck, Chorda Tympani"
+   },
+   "NBK546588": {
+    "title": "Anatomy, Head and Neck, Medial Pterygoid Muscle"
+   },
+   "NBK546603": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Opponens Pollicis Muscle"
+   },
+   "NBK546605": {
+    "title": "Neuroanatomy, Brain Veins"
+   },
+   "NBK546613": {
+    "title": "Anatomy, Head and Neck, Anterior: Common Carotid Arteries"
+   },
+   "NBK546614": {
+    "title": "Neuroanatomy, Anterior White Commissure"
+   },
+   "NBK546615": {
+    "title": "Neuroanatomy, Superior Sagittal Sinus"
+   },
+   "NBK546619": {
+    "title": "Anatomy, Shoulder and Upper Limb, Ulnar Artery"
+   },
+   "NBK546621": {
+    "title": "Anatomy, Head and Neck, Skull Foramen"
+   },
+   "NBK546622": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Hypothenar Eminence"
+   },
+   "NBK546626": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Radial Artery"
+   },
+   "NBK546630": {
+    "title": "Anatomy, Head and Neck, Mental Nerve"
+   },
+   "NBK546631": {
+    "title": "Anatomy, Head and Neck: Labial Artery"
+   },
+   "NBK546636": {
+    "title": "Anatomy, Head and Neck, Nasal Concha"
+   },
+   "NBK546638": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Sural Nerve"
+   },
+   "NBK546650": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Peroneus Longus Muscle"
+   },
+   "NBK546652": {
+    "title": "Anatomy, Head and Neck, Lingual Nerve"
+   },
+   "NBK546659": {
+    "title": "Anatomy, Head and Neck, Cheeks"
+   },
+   "NBK546676": {
+    "title": "Anatomy, Shoulder and Upper Limb, Veins"
+   },
+   "NBK546678": {
+    "title": "Anatomy, Head and Neck: Buccinator Muscle"
+   },
+   "NBK546681": {
+    "title": "Anatomy, Head and Neck, Lateral Nasal Artery"
+   },
+   "NBK546684": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Lateral Circumflex Femoral Artery"
+   },
+   "NBK546687": {
+    "title": "Anatomy, Head and Neck, Posterior Auricular Artery"
+   },
+   "NBK546688": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Hamstring Muscle"
+   },
+   "NBK546698": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Foot and Ankle"
+   },
+   "NBK546710": {
+    "title": "Anatomy, Head and Neck: Suprahyoid Muscle"
+   },
+   "NBK546712": {
+    "title": "Anatomy, Head and Neck: Alveolar Nerve"
+   },
+   "NBK547653": {
+    "title": "Anatomy, Head and Neck, Stylohyoid Muscle"
+   },
+   "NBK547655": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Distal Tibiofibular Joint (Tibiofibular Syndesmosis)"
+   },
+   "NBK547660": {
+    "title": "Anatomy, Abdomen and Pelvis: Fallopian Tube"
+   },
+   "NBK547666": {
+    "title": "Anatomy, Thorax: Mammary Gland"
+   },
+   "NBK547675": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Navicular Bone"
+   },
+   "NBK547681": {
+    "title": "Neuroanatomy, Superior Petrosal Sinus"
+   },
+   "NBK547693": {
+    "title": "Anatomy, Head and Neck, Sternohyoid Muscle"
+   },
+   "NBK547703": {
+    "title": "Anatomy, Abdomen and Pelvis: Female External Genitalia"
+   },
+   "NBK547706": {
+    "title": "Anatomy, Thorax, Heart Pulmonic Valve"
+   },
+   "NBK547712": {
+    "title": "Anatomy, Head and Neck, Medial (Internal) Pterygoid Nerve"
+   },
+   "NBK547719": {
+    "title": "Anatomy, Head and Neck, Stylopharyngeus Muscles"
+   },
+   "NBK547720": {
+    "title": "Anatomy, Shoulder and Upper Limb, Distal Radio-Ulnar Joint"
+   },
+   "NBK547723": {
+    "title": "Anatomy, Shoulder and Upper Limb, Axilla"
+   },
+   "NBK547735": {
+    "title": "Anatomy, Shoulder and Upper Limb, Arm Nerves"
+   },
+   "NBK547744": {
+    "title": "Neuroanatomy, Nucleus Ambiguus"
+   },
+   "NBK547749": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Ulna"
+   },
+   "NBK549772": {
+    "title": "Anatomy, Abdomen and Pelvis: Conjoint Tendon (Inguinal Aponeurotic Falx)"
+   },
+   "NBK549786": {
+    "title": "Anatomy, Thorax, Heart Veins"
+   },
+   "NBK549789": {
+    "title": "Neuroanatomy, Cerebral Hemisphere"
+   },
+   "NBK549799": {
+    "title": "Anatomy, Head and Neck, Lateral Pterygoid Muscle"
+   },
+   "NBK549824": {
+    "title": "Anatomy, Abdomen and Pelvis: Sigmoid Colon"
+   },
+   "NBK549825": {
+    "title": "Neuroanatomy, Postcentral Gyrus"
+   },
+   "NBK549831": {
+    "title": "Neuroanatomy, Nucleus Solitarius"
+   },
+   "NBK549870": {
+    "title": "Anatomy, Back, Coccygeal Vertebrae"
+   },
+   "NBK549872": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Metatarsal Bones"
+   },
+   "NBK549884": {
+    "title": "Anatomy, Thorax, Mitral Valve"
+   },
+   "NBK549894": {
+    "title": "Neuroanatomy, Brain Arteries"
+   },
+   "NBK549908": {
+    "title": "Neuroanatomy, Thalamic Nuclei"
+   },
+   "NBK549913": {
+    "title": "Anatomy, Head and Neck: Laryngopharynx"
+   },
+   "NBK549916": {
+    "title": "Neuroanatomy, Tectospinal Tract"
+   },
+   "NBK549919": {
+    "title": "Anatomy, Head and Neck: Eye Nerves"
+   },
+   "NBK551509": {
+    "title": "Neuroanatomy, Mesencephalon Midbrain"
+   },
+   "NBK551521": {
+    "title": "Anatomy, Head and Neck, Posterior Cervical Region"
+   },
+   "NBK551522": {
+    "title": "Neuroanatomy, Substantia Gelatinosa"
+   },
+   "NBK551529": {
+    "title": "Anatomy, Head and Neck, Pituitary Gland"
+   },
+   "NBK551565": {
+    "title": "Anatomy, Head and Neck, Scalp"
+   },
+   "NBK551589": {
+    "title": "Neuroanatomy, Medulla Oblongata"
+   },
+   "NBK551614": {
+    "title": "Anatomy, Shoulder and Upper Limb, Proximal Radio-Ulnar Joint"
+   },
+   "NBK551628": {
+    "title": "Neuroanatomy, Red Nucleus"
+   },
+   "NBK551630": {
+    "title": "Anatomy, Shoulder and Upper Limb, Brachialis Muscle"
+   },
+   "NBK551638": {
+    "title": "Anatomy, Medial Antebrachial Cutaneous Nerve"
+   },
+   "NBK551640": {
+    "title": "Anatomy, Abdomen and Pelvis, Obturator Nerve"
+   },
+   "NBK551649": {
+    "title": "Anatomy, Abdomen and Pelvis: Abdominal Wall"
+   },
+   "NBK551653": {
+    "title": "Anatomy, Back, Sacral Vertebrae"
+   },
+   "NBK551674": {
+    "title": "Anatomy, Shoulder and Upper Limb, Cubital Fossa"
+   },
+   "NBK551696": {
+    "title": "Neuroanatomy, Infratrochlear Nerve"
+   },
+   "NBK553104": {
+    "title": "Anatomy, Abdomen and Pelvis: Abdomen"
+   },
+   "NBK553120": {
+    "title": "Anatomy, Head and Neck, Levator Scapulae Muscles"
+   },
+   "NBK553185": {
+    "title": "Anatomy, Head and Neck: Larynx Cartilage"
+   },
+   "NBK553189": {
+    "title": "Neuroanatomy, Visual Pathway"
+   },
+   "NBK554381": {
+    "title": "Neuroanatomy, Dentate Nucleus"
+   },
+   "NBK554398": {
+    "title": "Anatomy, Head and Neck, Neck Triangle"
+   },
+   "NBK554420": {
+    "title": "Anatomy, Shoulder and Upper Limb, Arm Muscles"
+   },
+   "NBK554430": {
+    "title": "Anatomy, Thorax, Azygos Veins"
+   },
+   "NBK554438": {
+    "title": "Anatomy, Skin Bursa"
+   },
+   "NBK554483": {
+    "title": "Neuroanatomy, Frontal Cortex"
+   },
+   "NBK554488": {
+    "title": "Anatomy, Abdomen and Pelvis: Hepatoduodenal Ligament"
+   },
+   "NBK554513": {
+    "title": "Anatomy, Head and Neck, Lingual Artery"
+   },
+   "NBK554514": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Nerves"
+   },
+   "NBK554531": {
+    "title": "Anatomy, Abdomen and Pelvis: Anal Canal"
+   },
+   "NBK554542": {
+    "title": "Neuroanatomy, Extrapyramidal System"
+   },
+   "NBK554555": {
+    "title": "Neuroanatomy, Edinger–Westphal Nucleus (Accessory Oculomotor Nucleus)"
+   },
+   "NBK554564": {
+    "title": "Anatomy, Shoulder and Upper Limb, Forearm Triangular Fibrocartilage Complex"
+   },
+   "NBK554574": {
+    "title": "Anatomy, Abdomen and Pelvis: Veins"
+   },
+   "NBK554589": {
+    "title": "Anatomy, Abdomen and Pelvis, Portal Venous System (Hepatic Portal System)"
+   },
+   "NBK554601": {
+    "title": "Anatomy, Abdomen and Pelvis: Female Internal Genitals"
+   },
+   "NBK554616": {
+    "title": "Neuroanatomy, Motor Neuron"
+   },
+   "NBK554736": {
+    "title": "Anatomy, Abdomen and Pelvis, Pudendal Nerve"
+   },
+   "NBK555891": {
+    "title": "Neuroanatomy, Corticobulbar Tract"
+   },
+   "NBK555896": {
+    "title": "Neuroanatomy, Pterygoid Plexus"
+   },
+   "NBK555915": {
+    "title": "Neuroanatomy, Somatosensory Cortex"
+   },
+   "NBK555996": {
+    "title": "Anatomy, Thorax, Thyrocervical Arteries"
+   },
+   "NBK556013": {
+    "title": "Neuroanatomy, Spinocerebellar Dorsal Tract"
+   },
+   "NBK556014": {
+    "title": "Ear, Hearing, and Facial Nerve Evaluation"
+   },
+   "NBK556020": {
+    "title": "Anatomy, Head and Neck, Costocervical Trunk Arteries"
+   },
+   "NBK556034": {
+    "title": "Anatomy, Anterolateral Abdominal Wall Nerves"
+   },
+   "NBK556044": {
+    "title": "Anatomy, Thorax, Tracheobronchial Tree"
+   },
+   "NBK556051": {
+    "title": "Neuroanatomy, Cranial Nerve 1 (Olfactory)"
+   },
+   "NBK556059": {
+    "title": "Anatomy, Thorax, Medial Pectoral Nerves"
+   },
+   "NBK556061": {
+    "title": "Anatomy, Head and Neck: Internal Carotid Arteries"
+   },
+   "NBK556065": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Femoral Nerve"
+   },
+   "NBK556078": {
+    "title": "Anatomy, Abdomen and Pelvis: Levator Ani Muscle"
+   },
+   "NBK556144": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Gluteus Minimus Muscle"
+   },
+   "NBK557407": {
+    "title": "Neuroanatomy, Nucleus Caudate"
+   },
+   "NBK557420": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Gemelli Muscles"
+   },
+   "NBK557475": {
+    "title": "Anatomy, Head and Neck: Anterior Cervical Region"
+   },
+   "NBK557497": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Fascia Lata"
+   },
+   "NBK557509": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Gluteus Medius Muscle"
+   },
+   "NBK557516": {
+    "title": "Anatomy, Head and Neck: Cervical Spine"
+   },
+   "NBK557543": {
+    "title": "Anatomy, Head and Neck, Teeth"
+   },
+   "NBK557549": {
+    "title": "Anatomy, Head and Neck, Supratrochlear"
+   },
+   "NBK557566": {
+    "title": "Anatomy, Thorax, Coronary Sinus"
+   },
+   "NBK557605": {
+    "title": "Anatomy, Abdomen and Pelvis, Posterior Abdominal Wall Nerves"
+   },
+   "NBK557616": {
+    "title": "Anatomy, Back, Lumbar Spine"
+   },
+   "NBK557639": {
+    "title": "Anatomy, Abdomen and Pelvis: Inguinal Lymph Node"
+   },
+   "NBK557678": {
+    "title": "Anatomy, Thorax, Brachiocephalic (Right Innominate) Arteries"
+   },
+   "NBK557701": {
+    "title": "Anatomy, Hand Positioning"
+   },
+   "NBK557717": {
+    "title": "Anatomy, Lymph Nodes"
+   },
+   "NBK557720": {
+    "title": "Anatomy, Abdomen and Pelvis: Lymphatic Drainage"
+   },
+   "NBK557742": {
+    "title": "Anatomy, Head and Neck: Laryngeal Nerves"
+   },
+   "NBK557752": {
+    "title": "Anatomy, Head and Neck; Frontalis Muscle"
+   },
+   "NBK557755": {
+    "title": "Neuroanatomy, Globus Pallidus"
+   },
+   "NBK557802": {
+    "title": "Anatomy, Thorax, Heart Papillary Muscles"
+   },
+   "NBK557817": {
+    "title": "Anatomy, Head and Neck, Palate"
+   },
+   "NBK557840": {
+    "title": "Neuroanatomy, Tentorium Cerebelli"
+   },
+   "NBK557880": {
+    "title": "Anatomy, Shoulder and Upper Limb, Suprascapular Nerve"
+   },
+   "NBK557892": {
+    "title": "Anatomy, Shoulder and Upper Limb, Anterior Humeral Circumflex Artery"
+   },
+   "NBK559002": {
+    "title": "Neuroanatomy, Subthalamic Nucleus"
+   },
+   "NBK559056": {
+    "title": "Neuroanatomy, Spinal Cord"
+   },
+   "NBK559188": {
+    "title": "Anatomy, Shoulder and Upper Limb, Axillary Lymph Nodes"
+   },
+   "NBK559233": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb, Knee Anterior Cruciate Ligament"
+   },
+   "NBK559384": {
+    "title": "Anatomy, Thorax, Aortic Valve"
+   },
+   "NBK560486": {
+    "title": "Anatomy, Abdomen and Pelvis: Arteries and Veins"
+   },
+   "NBK560569": {
+    "title": "Anatomy, Head and Neck, Prevertebral Muscles"
+   },
+   "NBK560589": {
+    "title": "Neuroanatomy, Pons"
+   },
+   "NBK560666": {
+    "title": "Anatomy, Head and Neck, Thyroid Arteries"
+   },
+   "NBK560691": {
+    "title": "Anatomy, Back, Posterior Longitudinal Ligament"
+   },
+   "NBK560907": {
+    "title": "Anatomy, Shoulder and Upper Limb, Elbow Collateral Ligaments"
+   },
+   "NBK560912": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Foot Arteries"
+   },
+   "NBK562261": {
+    "title": "Neuroanatomy, Nucleus Vestibular"
+   },
+   "NBK562289": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Longitudinal Arch of the Foot"
+   },
+   "NBK562291": {
+    "title": "Anatomy, Abdomen and Pelvis, Male Genitourinary Tract"
+   },
+   "NBK563189": {
+    "title": "Osteopathic Manipulative Treatment: Muscle Energy and Counterstrain Procedure - Piriformis Muscle"
+   },
+   "NBK563206": {
+    "title": "Anatomy, Head and Neck, Sympathetic Chain"
+   },
+   "NBK563271": {
+    "title": "Anatomy, Head and Neck: Atlantoaxial Joint"
+   },
+   "NBK567762": {
+    "title": "Anatomy, Head and Neck, Suboccipital Muscles"
+   },
+   "NBK570590": {
+    "title": "Anatomy, Permanent Dentition"
+   },
+   "NBK570607": {
+    "title": "Osteopathic Manipulative Treatment: Muscle Energy and HVLA Procedures - Fibular Head Dysfunction"
+   },
+   "NBK570625": {
+    "title": "Anatomy, Occlusal Contact Relations And Mandibular Movements"
+   },
+   "NBK573074": {
+    "title": "Anatomy, Head and Neck, Primary Dentition"
+   },
+   "NBK574498": {
+    "title": "Anatomy, Head and Neck, Styloglossus"
+   },
+   "NBK574552": {
+    "title": "Neuroanatomy, Sylvian Fissure"
+   },
+   "NBK574565": {
+    "title": "Anatomy, Head and Neck: Hyoglossus Muscle"
+   },
+   "NBK578171": {
+    "title": "Anatomy, Sesamoid Bones"
+   },
+   "NBK580477": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Patellofemoral Ligament"
+   },
+   "NBK580487": {
+    "title": "Anatomy, Shoulder and Upper Limb, Teres Major Muscle"
+   },
+   "NBK580533": {
+    "title": "Anatomy, Shoulder and Upper Limb, Hand Thenar Eminence"
+   },
+   "NBK580564": {
+    "title": "Anatomy, Shoulder and Upper Limb, Pronator Teres"
+   },
+   "NBK587361": {
+    "title": "Anatomy, Bony Pelvis and Lower Limb: Arches of the Foot"
+   },
+   "NBK589636": {
+    "title": "Anatomy, Abdomen and Pelvis, Obturator Muscles"
+   }
+  }
+ },
+ {
+  "id": "openstax",
+  "title": "OpenStax Anatomy and Physiology 2e",
+  "detail": {
+   "pt": "Betts JG e colaboradores. OpenStax, Rice University, 2022. Livro-texto de graduação.",
+   "en": "Betts JG and co-authors. OpenStax, Rice University, 2022. Undergraduate textbook."
+  },
+  "use": {
+   "pt": "Usado para: descrições, funções, origens e inserções. Consultado e citado, sem reprodução do texto.",
+   "en": "Used for: descriptions, functions, origins and insertions. Consulted and cited, without reproducing the text."
+  },
+  "license": "CC BY-NC-SA 4.0",
+  "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+  "locator": {
+   "pt": "seção {loc}",
+   "en": "section {loc}"
+  },
+  "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/{slug}",
+  "documents": {
+   "4.6": {
+    "title": "Tissue Injury and Aging",
+    "slug": "4-6-tissue-injury-and-aging"
+   },
+   "5.1": {
+    "title": "Layers of the Skin",
+    "slug": "5-1-layers-of-the-skin"
+   },
+   "5.2": {
+    "title": "Accessory Structures of the Skin",
+    "slug": "5-2-accessory-structures-of-the-skin"
+   },
+   "5.3": {
+    "title": "Functions of the Integumentary System",
+    "slug": "5-3-functions-of-the-integumentary-system"
+   },
+   "6.1": {
+    "title": "The Functions of the Skeletal System",
+    "slug": "6-1-the-functions-of-the-skeletal-system"
+   },
+   "6.3": {
+    "title": "Bone Structure",
+    "slug": "6-3-bone-structure"
+   },
+   "6.4": {
+    "title": "Bone Formation and Development",
+    "slug": "6-4-bone-formation-and-development"
+   },
+   "7.1": {
+    "title": "Divisions of the Skeletal System",
+    "slug": "7-1-divisions-of-the-skeletal-system"
+   },
+   "7.2": {
+    "title": "The Skull",
+    "slug": "7-2-the-skull"
+   },
+   "7.3": {
+    "title": "The Vertebral Column",
+    "slug": "7-3-the-vertebral-column"
+   },
+   "7.4": {
+    "title": "The Thoracic Cage",
+    "slug": "7-4-the-thoracic-cage"
+   },
+   "8.1": {
+    "title": "The Pectoral Girdle",
+    "slug": "8-1-the-pectoral-girdle"
+   },
+   "8.2": {
+    "title": "Bones of the Upper Limb",
+    "slug": "8-2-bones-of-the-upper-limb"
+   },
+   "8.3": {
+    "title": "The Pelvic Girdle and Pelvis",
+    "slug": "8-3-the-pelvic-girdle-and-pelvis"
+   },
+   "8.4": {
+    "title": "Bones of the Lower Limb",
+    "slug": "8-4-bones-of-the-lower-limb"
+   },
+   "9.1": {
+    "title": "Classification of Joints",
+    "slug": "9-1-classification-of-joints"
+   },
+   "9.2": {
+    "title": "Fibrous Joints",
+    "slug": "9-2-fibrous-joints"
+   },
+   "9.4": {
+    "title": "Synovial Joints",
+    "slug": "9-4-synovial-joints"
+   },
+   "9.6": {
+    "title": "Anatomy of Selected Synovial Joints",
+    "slug": "9-6-anatomy-of-selected-synovial-joints"
+   },
+   "10.1": {
+    "title": "Overview of Muscle Tissues",
+    "slug": "10-1-overview-of-muscle-tissues"
+   },
+   "10.2": {
+    "title": "Skeletal Muscle",
+    "slug": "10-2-skeletal-muscle"
+   },
+   "11.1": {
+    "title": "Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems",
+    "slug": "11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems"
+   },
+   "11.3": {
+    "title": "Axial Muscles of the Head, Neck, and Back",
+    "slug": "11-3-axial-muscles-of-the-head-neck-and-back"
+   },
+   "11.4": {
+    "title": "Axial Muscles of the Abdominal Wall, and Thorax",
+    "slug": "11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+   },
+   "11.5": {
+    "title": "Muscles of the Pectoral Girdle and Upper Limbs",
+    "slug": "11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   },
+   "11.6": {
+    "title": "Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "slug": "11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+   },
+   "12.1": {
+    "title": "Basic Structure and Function of the Nervous System",
+    "slug": "12-1-basic-structure-and-function-of-the-nervous-system"
+   },
+   "13.1": {
+    "title": "The Embryologic Perspective",
+    "slug": "13-1-the-embryologic-perspective"
+   },
+   "13.2": {
+    "title": "The Central Nervous System",
+    "slug": "13-2-the-central-nervous-system"
+   },
+   "13.3": {
+    "title": "Circulation and the Central Nervous System",
+    "slug": "13-3-circulation-and-the-central-nervous-system"
+   },
+   "13.4": {
+    "title": "The Peripheral Nervous System",
+    "slug": "13-4-the-peripheral-nervous-system"
+   },
+   "14.1": {
+    "title": "Sensory Perception",
+    "slug": "14-1-sensory-perception"
+   },
+   "14.2": {
+    "title": "Central Processing",
+    "slug": "14-2-central-processing"
+   },
+   "14.3": {
+    "title": "Motor Responses",
+    "slug": "14-3-motor-responses"
+   },
+   "15.1": {
+    "title": "Divisions of the Autonomic Nervous System",
+    "slug": "15-1-divisions-of-the-autonomic-nervous-system"
+   },
+   "16.3": {
+    "title": "The Cranial Nerve Exam",
+    "slug": "16-3-the-cranial-nerve-exam"
+   },
+   "17.1": {
+    "title": "An Overview of the Endocrine System",
+    "slug": "17-1-an-overview-of-the-endocrine-system"
+   },
+   "17.2": {
+    "title": "Hormones",
+    "slug": "17-2-hormones"
+   },
+   "17.3": {
+    "title": "The Pituitary Gland and Hypothalamus",
+    "slug": "17-3-the-pituitary-gland-and-hypothalamus"
+   },
+   "17.4": {
+    "title": "The Thyroid Gland",
+    "slug": "17-4-the-thyroid-gland"
+   },
+   "17.5": {
+    "title": "The Parathyroid Glands",
+    "slug": "17-5-the-parathyroid-glands"
+   },
+   "17.6": {
+    "title": "The Adrenal Glands",
+    "slug": "17-6-the-adrenal-glands"
+   },
+   "17.7": {
+    "title": "The Pineal Gland",
+    "slug": "17-7-the-pineal-gland"
+   },
+   "17.9": {
+    "title": "The Endocrine Pancreas",
+    "slug": "17-9-the-endocrine-pancreas"
+   },
+   "19.1": {
+    "title": "Heart Anatomy",
+    "slug": "19-1-heart-anatomy"
+   },
+   "19.2": {
+    "title": "Cardiac Muscle and Electrical Activity",
+    "slug": "19-2-cardiac-muscle-and-electrical-activity"
+   },
+   "19.4": {
+    "title": "Cardiac Physiology",
+    "slug": "19-4-cardiac-physiology"
+   },
+   "20.1": {
+    "title": "Structure and Function of Blood Vessels",
+    "slug": "20-1-structure-and-function-of-blood-vessels"
+   },
+   "20.2": {
+    "title": "Blood Flow, Blood Pressure, and Resistance",
+    "slug": "20-2-blood-flow-blood-pressure-and-resistance"
+   },
+   "20.5": {
+    "title": "Circulatory Pathways",
+    "slug": "20-5-circulatory-pathways"
+   },
+   "21.1": {
+    "title": "Anatomy of the Lymphatic and Immune Systems",
+    "slug": "21-1-anatomy-of-the-lymphatic-and-immune-systems"
+   },
+   "22.1": {
+    "title": "Organs and Structures of the Respiratory System",
+    "slug": "22-1-organs-and-structures-of-the-respiratory-system"
+   },
+   "22.2": {
+    "title": "The Lungs",
+    "slug": "22-2-the-lungs"
+   },
+   "22.4": {
+    "title": "Gas Exchange",
+    "slug": "22-4-gas-exchange"
+   },
+   "23.1": {
+    "title": "Overview of the Digestive System",
+    "slug": "23-1-overview-of-the-digestive-system"
+   },
+   "23.3": {
+    "title": "The Mouth, Pharynx, and Esophagus",
+    "slug": "23-3-the-mouth-pharynx-and-esophagus"
+   },
+   "23.4": {
+    "title": "The Stomach",
+    "slug": "23-4-the-stomach"
+   },
+   "23.5": {
+    "title": "The Small and Large Intestines",
+    "slug": "23-5-the-small-and-large-intestines"
+   },
+   "23.6": {
+    "title": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+    "slug": "23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+   },
+   "25.0": {
+    "title": "Introduction",
+    "slug": "25-introduction"
+   },
+   "25.2": {
+    "title": "Gross Anatomy of Urine Transport",
+    "slug": "25-2-gross-anatomy-of-urine-transport"
+   },
+   "25.3": {
+    "title": "Gross Anatomy of the Kidney",
+    "slug": "25-3-gross-anatomy-of-the-kidney"
+   },
+   "27.1": {
+    "title": "Anatomy and Physiology of the Testicular Reproductive System",
+    "slug": "27-1-anatomy-and-physiology-of-the-testicular-reproductive-system"
+   },
+   "27.2": {
+    "title": "Anatomy and Physiology of the Ovarian Reproductive System",
+    "slug": "27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system"
+   }
+  }
+ },
+ {
+  "id": "gray1918",
+  "title": "Gray's Anatomy of the Human Body, 20th ed.",
+  "detail": {
+   "pt": "Henry Gray, revisão de Warren H. Lewis. Lea & Febiger, 1918. Texto clássico de anatomia descritiva.",
+   "en": "Henry Gray, revised by Warren H. Lewis. Lea & Febiger, 1918. The classic text of descriptive anatomy."
+  },
+  "use": {
+   "pt": "Usado para: relações topográficas e trajetos. Termos antigos foram convertidos para os atuais.",
+   "en": "Used for: topographic relations and courses. Older terms were converted to current ones."
+  },
+  "license": "Domínio público / Public domain",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "locator": {
+   "pt": "p. {loc}",
+   "en": "p. {loc}"
+  },
+  "link": "https://archive.org/details/anatomyofhumanbo1918gray/page/{start}/mode/1up"
+ },
+ {
+  "id": "zanatomy",
+  "title": "Z-Anatomy",
+  "detail": {
+   "pt": "Gauthier Kervyn e colaboradores. Aplicativo de Lluís Vinent. Tradução para o português de Ana Teresa Bigio.",
+   "en": "Gauthier Kervyn and contributors. App by Lluís Vinent. Portuguese translation by Ana Teresa Bigio."
+  },
+  "use": {
+   "pt": "Usado para: quase toda a geometria 3D e a base dos nomes em português.",
+   "en": "Used for: almost all of the 3D geometry and the basis of the Portuguese names."
+  },
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+ },
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D",
+  "detail": {
+   "pt": "BodyParts3D, © The Database Center for Life Science, licenciado sob CC Atribuição 4.0 Internacional. Kousaku Okubo e colaboradores.",
+   "en": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Kousaku Okubo and co-authors."
+  },
+  "use": {
+   "pt": "Origem da maior parte das formas usadas pelo Z-Anatomy.",
+   "en": "Origin of most of the shapes used by Z-Anatomy."
+  },
+  "license": "CC BY 4.0",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+ },
+ {
+  "id": "hra",
+  "title": "Human Reference Atlas, 3D Reference Object Library",
+  "detail": {
+   "pt": "HuBMAP. Kristen Browne e Heidi Schlehlein. Útero v1.2, tubas uterinas v1.2 e ovários v1.3.",
+   "en": "HuBMAP. Kristen Browne and Heidi Schlehlein. Uterus v1.2, uterine tubes v1.2 and ovaries v1.3."
+  },
+  "use": {
+   "pt": "Usado para: a geometria do útero, das tubas uterinas e dos ovários.",
+   "en": "Used for: the geometry of the uterus, uterine tubes and ovaries."
+  },
+  "license": "CC BY 4.0",
+  "url": "https://humanatlas.io/3d-reference-library"
+ },
+ {
+  "id": "reference-models",
+  "title": "Brainder, University of Dundee (CAHID), Lissie Cowley, cgmac",
+  "detail": {
+   "pt": "Modelos de referência citados pelo Z-Anatomy: córtex (Brainder) e substância branca, de Anderson Winkler; nervos cranianos e forames, e orelha interna (Universidade de Dundee); rim (Lissie Cowley e cgmac).",
+   "en": "Reference models credited by Z-Anatomy: cortex (Brainder) and white matter, by Anderson Winkler; cranial nerves and foramina, and inner ear (University of Dundee); kidney (Lissie Cowley and cgmac)."
+  },
+  "use": {
+   "pt": "Base de algumas formas do Z-Anatomy.",
+   "en": "Basis for some of the Z-Anatomy shapes."
+  },
+  "license": "CC BY-SA 3.0; CC BY 4.0; CC BY-NC-SA 4.0; CC BY-NC 4.0; CC BY",
+  "url": "https://github.com/LluisV/Z-Anatomy"
+ }
+]

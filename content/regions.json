@@ -1,0 +1,265 @@
+[
+ {
+  "id": "head",
+  "ta2": 98,
+  "latin": "Caput",
+  "name": {
+   "pt": "Cabeça",
+   "en": "Head"
+  },
+  "parts": [
+   {
+    "id": "skull",
+    "name": {
+     "pt": "Crânio e face",
+     "en": "Skull and face"
+    }
+   },
+   {
+    "id": "brain",
+    "ta2": 5415,
+    "latin": "Encephalon",
+    "name": {
+     "pt": "Encéfalo",
+     "en": "Brain"
+    }
+   },
+   {
+    "id": "eye",
+    "ta2": 113,
+    "latin": "Oculus",
+    "name": {
+     "pt": "Olho e órbita",
+     "en": "Eye and orbit"
+    }
+   },
+   {
+    "id": "ear",
+    "ta2": 6861,
+    "latin": "Auris",
+    "name": {
+     "pt": "Orelha",
+     "en": "Ear"
+    }
+   },
+   {
+    "id": "nose",
+    "ta2": 3134,
+    "latin": "Nasus",
+    "name": {
+     "pt": "Nariz",
+     "en": "Nose"
+    }
+   },
+   {
+    "id": "mouth",
+    "ta2": 2774,
+    "latin": "Stoma",
+    "name": {
+     "pt": "Boca",
+     "en": "Mouth"
+    }
+   }
+  ]
+ },
+ {
+  "id": "neck",
+  "ta2": 123,
+  "latin": "Collum",
+  "name": {
+   "pt": "Pescoço",
+   "en": "Neck"
+  }
+ },
+ {
+  "id": "thorax",
+  "ta2": 125,
+  "latin": "Thorax",
+  "name": {
+   "pt": "Tórax",
+   "en": "Thorax"
+  },
+  "parts": [
+   {
+    "id": "chest",
+    "name": {
+     "pt": "Parede torácica",
+     "en": "Thoracic wall"
+    }
+   },
+   {
+    "id": "mediast",
+    "name": {
+     "pt": "Mediastino e coração",
+     "en": "Mediastinum and heart"
+    }
+   },
+   {
+    "id": "lungs",
+    "ta2": 3265,
+    "latin": "Pulmones",
+    "name": {
+     "pt": "Pulmões",
+     "en": "Lungs"
+    }
+   }
+  ]
+ },
+ {
+  "id": "abdomen-region",
+  "ta2": 127,
+  "latin": "Abdomen",
+  "name": {
+   "pt": "Abdome",
+   "en": "Abdomen"
+  },
+  "parts": [
+   {
+    "id": "abwall",
+    "name": {
+     "pt": "Parede abdominal",
+     "en": "Abdominal wall"
+    }
+   },
+   {
+    "id": "abdomen",
+    "ta2": 128,
+    "latin": "Cavitas abdominis",
+    "name": {
+     "pt": "Cavidade abdominal",
+     "en": "Abdominal cavity"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pelvis",
+  "ta2": 129,
+  "latin": "Pelvis; Perineum",
+  "name": {
+   "pt": "Pelve e períneo",
+   "en": "Pelvis and perineum"
+  }
+ },
+ {
+  "id": "back",
+  "ta2": 135,
+  "latin": "Dorsum",
+  "name": {
+   "pt": "Dorso",
+   "en": "Back"
+  }
+ },
+ {
+  "id": "upper-limb",
+  "ta2": 138,
+  "latin": "Membrum superius",
+  "name": {
+   "pt": "Membro superior",
+   "en": "Upper limb"
+  },
+  "parts": [
+   {
+    "id": "shoulder",
+    "ta2": 139,
+    "latin": "Omos",
+    "name": {
+     "pt": "Ombro",
+     "en": "Shoulder"
+    }
+   },
+   {
+    "id": "arm",
+    "ta2": 144,
+    "latin": "Brachium",
+    "name": {
+     "pt": "Braço",
+     "en": "Arm"
+    }
+   },
+   {
+    "id": "elbow",
+    "ta2": 145,
+    "latin": "Cubitus",
+    "name": {
+     "pt": "Cotovelo",
+     "en": "Elbow"
+    }
+   },
+   {
+    "id": "forearm",
+    "ta2": 146,
+    "latin": "Antebrachium",
+    "name": {
+     "pt": "Antebraço",
+     "en": "Forearm"
+    }
+   },
+   {
+    "id": "hand",
+    "ta2": 148,
+    "latin": "Manus",
+    "name": {
+     "pt": "Mão e punho",
+     "en": "Hand and wrist"
+    }
+   }
+  ]
+ },
+ {
+  "id": "lower-limb",
+  "ta2": 156,
+  "latin": "Membrum inferius",
+  "name": {
+   "pt": "Membro inferior",
+   "en": "Lower limb"
+  },
+  "parts": [
+   {
+    "id": "hip",
+    "ta2": 158,
+    "latin": "Coxa",
+    "name": {
+     "pt": "Quadril e região glútea",
+     "en": "Hip and gluteal region"
+    }
+   },
+   {
+    "id": "thigh",
+    "ta2": 160,
+    "latin": "Femur",
+    "name": {
+     "pt": "Coxa",
+     "en": "Thigh"
+    }
+   },
+   {
+    "id": "knee",
+    "ta2": 161,
+    "latin": "Genu",
+    "name": {
+     "pt": "Joelho",
+     "en": "Knee"
+    }
+   },
+   {
+    "id": "leg",
+    "ta2": 163,
+    "latin": "Crus",
+    "name": {
+     "pt": "Perna",
+     "en": "Leg"
+    }
+   },
+   {
+    "id": "foot",
+    "ta2": 166,
+    "latin": "Pes",
+    "name": {
+     "pt": "Pé e tornozelo",
+     "en": "Foot and ankle"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,460 @@
+@ brain
+q.pt cérebro
+q.en cerebrum
+d.pt Parte do sistema nervoso central dentro do crânio, envolta pelas meninges. Tem quatro regiões principais: cérebro (telencéfalo), diencéfalo, tronco encefálico e cerebelo.
+d.en Part of the central nervous system within the skull, covered by the meninges. It has four major regions: the cerebrum, the diencephalon, the brainstem and the cerebellum.
+f.pt Processa as informações sensitivas, comanda os movimentos, regula o meio interno e sustenta a memória, a linguagem e a consciência.
+f.en Processes sensory information, commands movement, regulates homeostasis and underlies memory, language and consciousness.
+r contains: telencephalon, diencephalon, brainstem, cerebellum | continues-as: spinal-cord | supplied-by: internal-carotid-a, vertebral-a
+s OS:13.2; OS:13.3; OS:12.1; SP:NBK539882
+k four major regions
+
+@ telencephalon
+d.pt A maior parte do encéfalo, formada por dois hemisférios separados pela fissura longitudinal e unidos pelo corpo caloso. A superfície, o córtex cerebral, dobra-se em giros e sulcos.
+d.en The largest part of the brain, formed by two hemispheres separated by the longitudinal fissure and joined by the corpus callosum. Its surface, the cerebral cortex, is folded into gyri and sulci.
+f.pt O córtex responde pelas funções superiores, como memória, emoção e consciência.
+f.en The cortex is responsible for higher functions, such as memory, emotion and consciousness.
+r contains: frontal-lobe, parietal-lobe, temporal-lobe, occipital-lobe, corpus-callosum
+s OS:13.2; SP:NBK537247
+k longitudinal fissure
+
+@ frontal-lobe
+d.pt Lobo mais anterior do hemisfério cerebral. O sulco central o separa do lobo parietal, e o sulco lateral, do lobo temporal.
+d.en Most anterior lobe of the cerebral hemisphere. The central sulcus separates it from the parietal lobe, and the lateral sulcus from the temporal lobe.
+f.pt Contém o córtex motor primário, a área de Broca e o córtex pré-frontal, ligado ao planejamento e ao comportamento.
+f.en Contains the primary motor cortex, the Broca area and the prefrontal cortex, linked to planning and behaviour.
+c.pt As demências frontotemporais alteram o comportamento e a linguagem.
+c.en The frontotemporal dementias affect behaviour and language.
+r contains: precentral-gyrus | posterior: parietal-lobe | inferior: temporal-lobe | supplied-by: anterior-cerebral-a, middle-cerebral-a
+s SP:NBK554483; SP:NBK537247; OS:13.2
+k frontotemporal dementia; prefrontal
+
+@ parietal-lobe
+d.pt Lobo situado atrás do sulco central, entre os lobos frontal e occipital e acima do temporal.
+d.en Lobe behind the central sulcus, between the frontal and occipital lobes and above the temporal lobe.
+f.pt Contém o córtex somatossensitivo primário, que recebe o tato e outras sensações do corpo.
+f.en Contains the primary somatosensory cortex, which receives touch and other sensations from the body.
+r contains: postcentral-gyrus | anterior: frontal-lobe | posterior: occipital-lobe | inferior: temporal-lobe
+s OS:13.2; SP:NBK537247; SP:NBK549825
+k somatosensory
+
+@ temporal-lobe
+d.pt Lobo lateral do hemisfério cerebral, abaixo do sulco lateral. Na face medial ficam o hipocampo e o corpo amigdaloide.
+d.en Lateral lobe of the cerebral hemisphere, below the lateral sulcus. The hippocampus and the amygdaloid body lie on its medial side.
+f.pt Contém o córtex auditivo primário e participa da memória, da linguagem e do reconhecimento de faces.
+f.en Contains the primary auditory cortex and takes part in memory, language and facial recognition.
+c.pt A cirurgia do lobo temporal é feita com frequência para tratar epilepsia.
+c.en Temporal lobe surgery is often performed to treat epilepsy.
+r contains: hippocampus, amygdaloid-body, superior-temporal-gyrus | superior: frontal-lobe, parietal-lobe | posterior: occipital-lobe
+s SP:NBK519512; SP:NBK537247; OS:13.2; SP:NBK482171; SP:NBK537102
+k epilepsy; auditory
+
+@ occipital-lobe
+d.pt Lobo mais posterior do hemisfério cerebral, atrás do sulco parieto-occipital e sobre o tentório do cerebelo.
+d.en Most posterior lobe of the cerebral hemisphere, behind the parieto-occipital sulcus and above the tentorium cerebelli.
+f.pt Contém o córtex visual primário, nas margens do sulco calcarino, e processa a visão.
+f.en Contains the primary visual cortex, on the banks of the calcarine sulcus, and processes vision.
+c.pt A lesão unilateral causa hemianopsia homônima do lado oposto.
+c.en A unilateral lesion causes contralateral homonymous hemianopia.
+r contains: calcarine-sulcus | anterior: parietal-lobe, temporal-lobe | inferior: tentorium-cerebelli | supplied-by: posterior-cerebral-a
+s SP:NBK544320; SP:NBK537247; OS:13.2
+k homonymous hemianopia
+
+@ precentral-gyrus
+d.pt Giro da face lateral do lobo frontal, logo à frente do sulco central.
+d.en Gyrus on the lateral surface of the frontal lobe, immediately in front of the central sulcus.
+f.pt É o córtex motor primário: comanda os movimentos voluntários do lado oposto do corpo.
+f.en It is the primary motor cortex: it commands voluntary movement of the opposite side of the body.
+c.pt O corpo está representado em ordem: a mão fica mais lateral, e a face, logo acima do sulco lateral.
+c.en The body is represented in order: the hand lies laterally and the face just above the lateral sulcus.
+r posterior: central-sulcus, postcentral-gyrus | anterior: precentral-sulcus
+s SP:NBK544218; SP:NBK554483; SP:NBK549825
+k motor homunculus; contralateral
+
+@ postcentral-gyrus
+d.pt Giro da face lateral do lobo parietal, entre o sulco central e o sulco pós-central.
+d.en Gyrus on the lateral surface of the parietal lobe, between the central sulcus and the postcentral sulcus.
+f.pt É o córtex somatossensitivo primário, que percebe as sensações do lado oposto do corpo.
+f.en It is the primary somatosensory cortex, which perceives sensations from the opposite side of the body.
+c.pt O acidente vascular da artéria cerebral anterior atinge a parte medial do giro e pode causar perda sensitiva na perna oposta.
+c.en A stroke in the anterior cerebral artery affects the medial part of the gyrus and may cause sensory loss in the opposite leg.
+r anterior: central-sulcus, precentral-gyrus | posterior: postcentral-sulcus | supplied-by: anterior-cerebral-a, middle-cerebral-a
+s SP:NBK549825; OS:13.2
+k contralateral leg; sensory homunculus
+
+@ triangular-part-of-inferior-frontal-gyrus
+d.pt Parte do giro frontal inferior correspondente à área 45 de Brodmann, à frente da parte opercular.
+d.en Part of the inferior frontal gyrus corresponding to Brodmann area 45, in front of the opercular part.
+f.pt No hemisfério dominante, forma com a parte opercular a área de Broca, essencial para a linguagem.
+f.en In the dominant hemisphere, it forms the Broca area with the opercular part, vital for language.
+c.pt A lesão da área de Broca pode causar afasia de Broca.
+c.en Injury to the Broca area may lead to Broca's aphasia.
+r posterior: opercular-part-of-inferior-frontal-gyrus
+s SP:NBK526096
+k aphasia; dominant hemisphere
+
+@ opercular-part-of-inferior-frontal-gyrus
+d.pt Parte posterior do giro frontal inferior, correspondente à área 44 de Brodmann.
+d.en Posterior part of the inferior frontal gyrus, corresponding to Brodmann area 44.
+f.pt No hemisfério dominante, forma com a parte triangular a área de Broca, ligada à produção da fala.
+f.en In the dominant hemisphere, it forms the Broca area with the triangular part, linked to speech production.
+c.pt A lesão da área de Broca pode causar afasia de Broca.
+c.en Injury to the Broca area may lead to Broca's aphasia.
+r anterior: triangular-part-of-inferior-frontal-gyrus
+s SP:NBK526096
+k aphasia; speech production
+
+@ superior-temporal-gyrus
+d.pt Giro mais alto da face lateral do lobo temporal, logo abaixo do sulco lateral.
+d.en Uppermost gyrus of the lateral surface of the temporal lobe, just below the lateral sulcus.
+f.pt Contém o córtex auditivo; no hemisfério dominante, sua parte posterior corresponde à área de Wernicke, da compreensão da linguagem.
+f.en Contains the auditory cortex; in the dominant hemisphere, its posterior part corresponds to Wernicke's area, for language comprehension.
+r inferior: middle-temporal-gyrus
+s SP:NBK519512; SP:NBK526096; SP:NBK533001; SP:NBK537247; GR:823
+k Wernicke; language comprehension
+
+@ cingulate-gyrus
+d.pt Giro da face medial do hemisfério, acima do corpo caloso. O sulco do cíngulo o separa do giro frontal superior.
+d.en Gyrus on the medial surface of the hemisphere, above the corpus callosum. The cingulate sulcus separates it from the superior frontal gyrus.
+f.pt Faz parte do circuito de Papez, ligado à emoção.
+f.en Forms part of the Papez circuit, which governs emotional function.
+c.pt Na herniação subfalcina, o giro passa por baixo da foice do cérebro.
+c.en In subfalcine herniation, the gyrus is forced beneath the falx cerebri.
+r inferior: corpus-callosum | superior: superior-frontal-gyrus
+s SP:NBK537077; GR:825-826
+k Papez; herniation; upper surface
+
+@ corpus-callosum
+d.pt Grande feixe de substância branca que une os dois hemisférios. De frente para trás, tem rostro, joelho, tronco e esplênio.
+d.en Large bundle of white matter that joins the two hemispheres. From front to back it has a rostrum, genu, body and splenium.
+f.pt Transfere informações entre os dois hemisférios.
+f.en Transfers information between the two hemispheres.
+v.pt Pode faltar no todo ou em parte (agenesia).
+v.en It may be totally or partially absent (agenesis).
+r superior: cingulate-gyrus, falx-cerebri | inferior: lateral-ventricle, fornix
+s SP:NBK448209; GR:828-829; OS:13.2
+k agenesis; splenium; lower border of the falx cerebri
+
+@ hippocampus
+d.pt Elevação curva de substância cinzenta no assoalho do corno inferior do ventrículo lateral, no lobo temporal, junto ao giro para-hipocampal.
+d.en Curved elevation of grey matter in the inferior horn of the lateral ventricle, within the parahippocampal gyrus of the temporal lobe.
+f.pt Participa da formação e da consolidação da memória.
+f.en Takes part in forming and consolidating memory.
+c.pt A lesão bilateral impede a formação de novas memórias.
+c.en Bilateral damage leads to an inability to form new memories.
+r continues-as: fornix | anterior: amygdaloid-body | superior: lateral-ventricle
+s SP:NBK482171; GR:832-833
+k inability to form new memories
+
+@ amygdaloid-body
+y.pt amígdala
+y.en amygdala
+d.pt Conjunto de núcleos em forma de amêndoa no lobo temporal, à frente do hipocampo e do corno inferior do ventrículo lateral.
+d.en Almond-shaped group of nuclei in the temporal lobe, in front of the hippocampus and of the inferior horn of the lateral ventricle.
+f.pt Processa emoções, em especial o medo, e se liga ao hipotálamo.
+f.en Processes emotions, especially fear, and connects with the hypothalamus.
+r posterior: hippocampus, lateral-ventricle | adjacent: hypothalamus
+s SP:NBK537102
+k fear; almond
+
+@ caudate-nucleus
+d.pt Núcleo em forma de C, com cabeça, corpo e cauda, situado ao lado do ventrículo lateral. A cápsula interna o separa do núcleo lentiforme.
+d.en C-shaped nucleus with a head, body and tail, lying lateral to the lateral ventricle. The internal capsule separates it from the lentiform nucleus.
+f.pt Com o putame, forma o estriado; participa do controle do movimento, da memória de trabalho e do comportamento dirigido a metas.
+f.en Together with the putamen, it forms the striatum; it takes part in movement, working memory and goal-directed behaviour.
+c.pt Na doença de Huntington, o núcleo se atrofia.
+c.en The nucleus undergoes atrophy in Huntington disease.
+r medial: lateral-ventricle | adjacent: thalamus
+s SP:NBK557407; SP:NBK537141; GR:833-834
+k Huntington; C-shaped; internal capsule; working memory
+
+@ putamen
+d.pt Parte lateral do núcleo lentiforme, ao lado do globo pálido e coberta pela cápsula externa.
+d.en Lateral part of the lentiform nucleus, beside the globus pallidus and bounded by the external capsule.
+f.pt Faz parte dos núcleos da base; participa do aprendizado e do controle motor.
+f.en Belongs to the basal nuclei; takes part in learning and motor control.
+c.pt É local frequente de hemorragia cerebral por hipertensão.
+c.en It is a common site of hypertensive haemorrhage.
+r medial: globus-pallidus | lateral: external-capsule
+s SP:NBK542170; SP:NBK537141; GR:834
+k hypertensive; learning; external capsule
+
+@ globus-pallidus
+d.pt Parte medial do núcleo lentiforme, dividida em segmentos externo e interno, entre o putame e a cápsula interna.
+d.en Medial part of the lentiform nucleus, divided into external and internal segments, between the putamen and the internal capsule.
+f.pt O segmento interno é uma das saídas dos núcleos da base para o tálamo, na regulação do movimento.
+f.en Its internal segment is an output of the basal nuclei to the thalamus, in the regulation of movement.
+c.pt É um dos alvos da estimulação cerebral profunda na doença de Parkinson.
+c.en It is a target of deep brain stimulation in Parkinson disease.
+r lateral: putamen
+s SP:NBK557755; SP:NBK537141
+k deep brain stimulation; Parkinson
+
+@ lentiform-nucleus
+d.pt Núcleo em forma de lente, formado pelo putame e pelo globo pálido. Fica lateral ao núcleo caudado e ao tálamo. A cápsula interna o separa do caudado, e a cápsula externa o limita por fora.
+d.en Lens-shaped nucleus formed by the putamen and the globus pallidus. It lies lateral to the caudate nucleus and the thalamus. The internal capsule separates it from the caudate nucleus, and the external capsule bounds it laterally.
+f.pt Participa, com os outros núcleos da base, do controle do movimento.
+f.en Takes part, with the other basal nuclei, in the control of movement.
+m.pt O atlas mostra este núcleo pelas suas duas partes, o putame e o globo pálido. A malha que o modelo de origem chama de “Lentiform nucleus” é a cápsula interna.
+m.en The atlas shows this nucleus by its two parts, the putamen and the globus pallidus. The mesh that the source model calls “Lentiform nucleus” is the internal capsule.
+r contains: putamen, globus-pallidus | medial: internal-capsule, caudate-nucleus, thalamus | lateral: external-capsule
+s SP:NBK537141; GR:834-835
+k biconvex lens; lateral to the caudate nucleus and thalamus; bounded laterally by a lamina of white substance; internal capsule
+
+@ thalamus
+d.pt Massa de núcleos do diencéfalo, uma de cada lado do terceiro ventrículo. A cápsula interna fica no seu lado lateral.
+d.en Mass of nuclei of the diencephalon, one on each side of the third ventricle. The internal capsule lies on its lateral side.
+f.pt Retransmite ao córtex os sinais sensitivos e motores e participa da consciência e do estado de alerta.
+f.en Relays sensory and motor signals to the cortex and takes part in consciousness and alertness.
+c.pt O acometimento do ramo talamogeniculado pode causar dor intensa (síndrome talâmica).
+c.en Involvement of the thalamogeniculate branch may cause excruciating pain (thalamic syndrome).
+r medial: third-ventricle | superior: lateral-ventricle | anterior: caudate-nucleus
+s SP:NBK542184; GR:808-810; OS:13.2
+k relay; excruciating; internal capsule
+
+@ hypothalamus
+d.pt Conjunto de núcleos do diencéfalo em torno do terceiro ventrículo, abaixo do tálamo e acima da hipófise.
+d.en Group of nuclei of the diencephalon around the third ventricle, below the thalamus and above the pituitary gland.
+f.pt Regula a temperatura, a alimentação, o sistema autônomo e a hipófise.
+f.en Regulates temperature, feeding, the autonomic system and the pituitary gland.
+c.pt Lesões podem causar secreção inadequada do hormônio antidiurético ou diabetes insípido central.
+c.en Injury may cause inappropriate secretion of antidiuretic hormone or central diabetes insipidus.
+r superior: thalamus | medial: third-ventricle | inferior: hypophysis | contains: mamillary-body
+s SP:NBK525993; OS:13.2; OS:17.3
+k diabetes insipidus
+
+@ mamillary-body
+d.pt Par de pequenas elevações arredondadas na face inferior do hipotálamo, atrás do túber cinéreo.
+d.en Pair of small round elevations on the underside of the hypothalamus, behind the tuber cinereum.
+f.pt Recebe fibras do hipocampo pelo fórnice e as envia ao tálamo.
+f.en Receives fibres from the hippocampus through the fornix and sends them to the thalamus.
+r adjacent: hypothalamus, fornix
+s SP:NBK525993; GR:813; GR:869
+k fornix; tuber cinereum
+
+@ fornix
+d.pt Feixe de fibras arqueado que sai do hipocampo, sobe sob o corpo caloso e desce até os corpos mamilares.
+d.en Arched bundle of fibres that leaves the hippocampus, passes beneath the corpus callosum and descends to the mammillary bodies.
+f.pt É a principal via de saída do hipocampo e participa da memória.
+f.en It is the major output tract of the hippocampus and takes part in memory.
+r superior: corpus-callosum | adjacent: hippocampus, mamillary-body, dentate-gyrus
+s GR:838-840; SP:NBK538491
+k major output tract; recall memory; concavity of the hippocampus; overlaps the fascia dentata
+
+@ optic-chiasm
+d.pt Cruzamento dos nervos ópticos na fossa média do crânio, acima da hipófise.
+d.en Crossing of the optic nerves in the middle cranial fossa, above the pituitary gland.
+f.pt As fibras da metade nasal de cada retina cruzam para o lado oposto e seguem pelo trato óptico.
+f.en Fibres from the nasal half of each retina cross to the opposite side and continue in the optic tract.
+v.pt Pode ficar mais à frente ou mais atrás em relação à sela turca (quiasma pré-fixado ou pós-fixado).
+v.en It may lie further forward or further back (prefixed or postfixed chiasm).
+c.pt Um tumor da hipófise pode comprimi-lo e causar hemianopsia bitemporal.
+c.en A pituitary tumour may compress it and cause bitemporal hemianopia.
+r inferior: hypophysis | continues-as: optic-tract | attached-to: optic-n
+s SP:NBK542287; SP:NBK551529; SP:NBK507907; OS:14.2
+k bitemporal hemianopsia; pituitary
+
+@ optic-tract
+d.pt Feixe que vai do quiasma óptico ao corpo geniculado lateral, contornando o mesencéfalo.
+d.en Bundle that runs from the optic chiasm to the lateral geniculate body, winding around the midbrain.
+f.pt Leva ao tálamo as fibras visuais da metade oposta do campo de visão.
+f.en Carries to the thalamus the visual fibres for the opposite half of the visual field.
+c.pt A lesão causa hemianopsia homônima do lado oposto.
+c.en A lesion causes contralateral homonymous hemianopia.
+r adjacent: optic-chiasm, lateral-geniculate-body, midbrain
+s SP:NBK542287; SP:NBK507907; OS:14.2; GR:814-815
+k contralateral homonymous hemianopia
+
+@ brainstem
+d.pt Parte do encéfalo que liga o cérebro à medula espinal, formada pelo mesencéfalo, pela ponte e pelo bulbo. O cerebelo fica atrás dela.
+d.en Part of the brain that connects the cerebrum with the spinal cord, formed by the midbrain, the pons and the medulla. The cerebellum lies behind it.
+f.pt Conduz as vias motoras e sensitivas, contém os núcleos dos nervos cranianos III a XII e regula a respiração e a circulação.
+f.en Carries the motor and sensory pathways, holds the nuclei of cranial nerves III to XII and regulates breathing and circulation.
+r contains: midbrain, pons, medulla-oblongata | posterior: cerebellum | continues-as: spinal-cord
+s SP:NBK544297; OS:13.2; SP:NBK551589
+k cranial nerves
+
+@ midbrain
+d.pt Parte mais alta do tronco encefálico, entre o diencéfalo e a ponte. O aqueduto do mesencéfalo o atravessa, e atrás dele ficam os colículos superiores e inferiores.
+d.en Uppermost part of the brainstem, between the diencephalon and the pons. The aqueduct runs through it, and the superior and inferior colliculi lie at its back.
+f.pt Contém os núcleos dos nervos oculomotor e troclear, o núcleo rubro e a substância negra.
+f.en Contains the nuclei of the oculomotor and trochlear nerves, the red nucleus and the substantia nigra.
+c.pt Na síndrome de Weber, a isquemia da parte anterior causa paralisia do nervo oculomotor e hemiplegia do lado oposto.
+c.en In Weber syndrome, ischaemia of its anterior part causes oculomotor palsy and contralateral hemiplegia.
+r inferior: pons | contains: aqueduct-of-midbrain, red-nucleus, superior-colliculus, inferior-colliculus, nucleus-of-oculomotor-n, nucleus-of-trochlear-n
+s SP:NBK551509; SP:NBK544297; OS:13.2
+k Weber; substantia nigra
+
+@ superior-colliculus
+d.pt Uma das duas elevações arredondadas superiores da face posterior do mesencéfalo, abaixo do tálamo e junto à glândula pineal.
+d.en One of the two upper colliculi, rounded eminences on the back of the midbrain, below the thalamus and near the pineal gland.
+f.pt Processa a informação visual e orienta os movimentos dos olhos.
+f.en Processes visual information and directs eye movements.
+r inferior: inferior-colliculus | adjacent: pineal-gland
+s SP:NBK551509; SP:NBK544297; OS:13.2; GR:805-806
+k visual information
+
+@ inferior-colliculus
+d.pt Uma das duas elevações arredondadas inferiores da face posterior do mesencéfalo.
+d.en One of the two lower colliculi, rounded eminences on the back of the midbrain.
+f.pt É uma estação da via auditiva, que projeta para o corpo geniculado medial.
+f.en It is a station of the auditory pathway that projects to the medial geniculate body.
+r superior: superior-colliculus | adjacent: medial-geniculate-body
+s SP:NBK551509; SP:NBK542184; OS:13.2; GR:805-806
+k auditory
+
+@ red-nucleus
+y.pt núcleo rubro
+y.en nucleus ruber
+d.pt Núcleo arredondado do mesencéfalo, na parte anterior do tegmento, ao nível do colículo superior, atravessado por fibras do nervo oculomotor.
+d.en Rounded nucleus of the midbrain, in the anterior part of the tegmentum, at the level of the superior colliculus, crossed by fibres of the oculomotor nerve.
+f.pt Recebe fibras do cerebelo e é um elo do circuito motor.
+f.en Receives fibres from the cerebellum and is a link in the motor circuit.
+r adjacent: oculomotor-n, superior-colliculus | continues-as: rubrospinal-tract
+s SP:NBK551628; GR:802
+k superior cerebellar peduncle; rubrospinal; motor circuit; tegmentum
+
+@ aqueduct-of-midbrain
+y.pt aqueduto cerebral; aqueduto de Sylvius
+y.en aqueduct of Sylvius
+d.pt Canal estreito que atravessa o mesencéfalo e liga o terceiro ao quarto ventrículo.
+d.en Narrow channel that runs through the midbrain and connects the third and fourth ventricles.
+f.pt Conduz o líquido cerebrospinal.
+f.en Conducts the cerebrospinal fluid.
+c.pt A estenose do aqueduto causa hidrocefalia obstrutiva.
+c.en Stenosis of the aqueduct causes obstructive hydrocephalus.
+r superior: third-ventricle | inferior: fourth-ventricle | passes-through: midbrain
+s SP:NBK540988; SP:NBK532932; GR:806; OS:13.3
+k stenosis; hydrocephalus
+
+@ pons
+d.pt Parte média do tronco encefálico, entre o mesencéfalo e o bulbo, à frente do cerebelo e do quarto ventrículo. A artéria basilar corre na sua face anterior.
+d.en Middle part of the brainstem, between the midbrain and the medulla, in front of the cerebellum and the fourth ventricle. The basilar artery runs on its anterior surface.
+f.pt Liga o cérebro ao cerebelo e contém núcleos dos nervos cranianos V a VIII.
+f.en Connects the cerebrum with the cerebellum and holds nuclei of cranial nerves V to VIII.
+c.pt A lesão da sua parte anterior pode causar a síndrome do encarceramento.
+c.en Damage to its anterior part may cause locked-in syndrome.
+r superior: midbrain | inferior: medulla-oblongata | posterior: cerebellum, fourth-ventricle | anterior: basilar-a
+s SP:NBK560589; SP:NBK544297; OS:13.2; SP:NBK546577
+k locked-in; basilar
+
+@ medulla-oblongata
+d.pt Parte mais baixa do tronco encefálico, entre a ponte e a medula espinal. Na face anterior ficam as pirâmides, onde as fibras motoras cruzam de lado.
+d.en Lowest part of the brainstem, between the pons and the spinal cord. On its anterior surface are the pyramids, where the motor fibres cross.
+f.pt Controla a respiração e a circulação e contém núcleos dos nervos IX, X, XI e XII.
+f.en Controls breathing and circulation and holds nuclei of cranial nerves IX, X, XI and XII.
+c.pt A oclusão da artéria cerebelar inferior posterior causa a síndrome bulbar lateral (de Wallenberg).
+c.en Occlusion of the posterior inferior cerebellar artery causes lateral medullary (Wallenberg) syndrome.
+r superior: pons | continues-as: spinal-cord | contains: pyramid-of-medulla-oblongata, olive | posterior: fourth-ventricle | supplied-by: posterior-inferior-cerebellar-a
+s SP:NBK551589; SP:NBK544297; SP:NBK538167; SP:NBK546577; GR:776
+k Wallenberg; pyramid; inferior olivary
+
+@ cerebellum
+d.pt Parte do encéfalo atrás da ponte e do bulbo, separada do cérebro pelo tentório do cerebelo. Tem dois hemisférios unidos pelo verme.
+d.en Part of the brain behind the pons and the medulla, separated from the cerebrum by the tentorium cerebelli. It has two hemispheres joined by the vermis.
+f.pt Coordena a marcha e os movimentos voluntários, mantém a postura e o equilíbrio e regula o tônus muscular.
+f.en Coordinates gait and voluntary movement, maintains posture and balance and controls muscle tone.
+c.pt A lesão de um hemisfério causa sinais no mesmo lado do corpo.
+c.en Damage to one hemisphere causes signs on the same side of the body.
+r superior: tentorium-cerebelli | anterior: pons, medulla-oblongata, fourth-ventricle | attached-to: brainstem | supplied-by: superior-cerebellar-a, anterior-inferior-cerebellar-a, posterior-inferior-cerebellar-a
+s SP:NBK538167; OS:13.2; SP:NBK546577
+k ipsilateral; vermis
+
+@ lateral-ventricle
+d.pt Cavidade em forma de C dentro de cada hemisfério cerebral, com corpo e cornos anterior, posterior e inferior. Abre-se no terceiro ventrículo pelo forame interventricular.
+d.en C-shaped cavity within each cerebral hemisphere, with a body and anterior, posterior and inferior horns. It opens into the third ventricle through the interventricular foramen.
+f.pt Contém plexo corioide, que produz o líquido cerebrospinal.
+f.en Contains choroid plexus, which produces cerebrospinal fluid.
+v.pt Os dois ventrículos laterais são assimétricos em 5% a 12% das pessoas.
+v.en The two lateral ventricles are asymmetrical in 5% to 12% of people.
+c.pt A obstrução do forame interventricular pode dilatar um ou os dois ventrículos laterais.
+c.en Obstruction of the interventricular foramen may dilate one or both lateral ventricles.
+r superior: corpus-callosum | lateral: caudate-nucleus | inferior: thalamus | continues-as: third-ventricle | contains: choroid-plexus
+s SP:NBK532932; GR:829-832; OS:13.3
+k asymmetry; interventricular foramen; head of the caudate nucleus; colloid cyst
+
+@ third-ventricle
+d.pt Cavidade mediana estreita entre os dois tálamos e o hipotálamo. Comunica-se com os ventrículos laterais e, pelo aqueduto, com o quarto ventrículo.
+d.en Narrow median cavity between the two thalami and the hypothalamus. It communicates with the lateral ventricles and, through the aqueduct, with the fourth ventricle.
+f.pt Conduz o líquido cerebrospinal.
+f.en Conducts the cerebrospinal fluid.
+c.pt Na terceiro-ventriculostomia endoscópica, abre-se o assoalho do ventrículo para drenar o líquido.
+c.en In endoscopic third ventriculostomy, its floor is opened to drain the fluid.
+r lateral: thalamus, hypothalamus | continues-as: aqueduct-of-midbrain
+s SP:NBK532932; GR:815-816; OS:13.3
+k ventriculostomy; median cleft between the two thalami
+
+@ fourth-ventricle
+d.pt Cavidade entre a ponte e o bulbo, à frente, e o cerebelo, atrás. Continua-se com o canal central da medula espinal.
+d.en Cavity between the pons and the medulla, in front, and the cerebellum, behind. It is continuous with the central canal of the spinal cord.
+f.pt Recebe o líquido cerebrospinal do aqueduto e o libera no espaço subaracnóideo pelas aberturas mediana e laterais.
+f.en Receives cerebrospinal fluid from the aqueduct and releases it into the subarachnoid space through the median and lateral apertures.
+r anterior: pons, medulla-oblongata | posterior: cerebellum | superior: aqueduct-of-midbrain | continues-as: central-canal
+s SP:NBK546577; SP:NBK532932; OS:13.3
+k median and lateral apertures
+
+@ choroid-plexus
+y.pt plexo coroide
+y.en plexus choroideus
+d.pt Tufos de capilares revestidos por células ependimárias, dentro dos quatro ventrículos do encéfalo.
+d.en Tufts of capillaries covered by ependymal cells, within the four ventricles of the brain.
+f.pt Produz o líquido cerebrospinal, até 500 ml por dia no adulto.
+f.en Produces the cerebrospinal fluid, up to 500 ml per day in the adult.
+r adjacent: lateral-ventricle, third-ventricle, fourth-ventricle
+s SP:NBK538156; OS:13.3; SP:NBK532932
+k ependymal
+
+@ spinal-cord
+d.pt Parte do sistema nervoso central dentro do canal vertebral. Começa abaixo do bulbo, ao nível da primeira vértebra cervical, e termina no adulto no cone medular, na altura da primeira vértebra lombar. A substância cinzenta, central, é envolta pela branca.
+d.en Part of the central nervous system within the vertebral canal. It begins below the medulla, at the level of the first cervical vertebra, and ends in the adult at the conus medullaris, at the first lumbar vertebra. The central grey matter is surrounded by white matter.
+f.pt Conduz os impulsos entre o encéfalo e o corpo e integra reflexos.
+f.en Conducts impulses between the brain and the body and integrates reflexes.
+c.pt A oclusão da artéria espinal anterior causa isquemia dos dois terços anteriores da medula.
+c.en Blockage of the anterior spinal artery causes ischaemia of the anterior two-thirds of the cord.
+r contains: grey-matter-of-spinal-cord, white-matter-of-spinal-cord | superior: medulla-oblongata | adjacent: spinal-dura, spinal-ns | continues-as: cauda-equina | supplied-by: anterior-spinal-a
+s SP:NBK559056; SP:NBK513251; SP:NBK551589; OS:13.2; GR:749-753
+k anterior spinal artery; reflex; conus medullaris
+
+@ cauda-equina
+d.pt Feixe de raízes lombares, sacrais e coccígeas que desce no canal vertebral abaixo do cone medular.
+d.en Bundle of lumbar, sacral and coccygeal roots that descends in the vertebral canal below the conus medullaris.
+f.pt Leva fibras motoras e sensitivas dos membros inferiores, da bexiga e do intestino.
+f.en Carries motor and sensory fibres of the lower limbs, the bladder and the bowel.
+c.pt A compressão causa a síndrome da cauda equina, com dor, fraqueza, anestesia em sela e retenção de urina.
+c.en Compression causes cauda equina syndrome, with pain, weakness, saddle anaesthesia and urinary retention.
+r superior: spinal-cord
+s SP:NBK513251; SP:NBK559056; OS:13.2; OS:13.4
+k saddle; urinary retention
+
+@ spinal-ganglion
+d.pt Dilatação da raiz posterior do nervo espinal, situada em geral no forame intervertebral.
+d.en Swelling of the posterior (dorsal) root of the spinal nerve, usually located in the intervertebral foramen.
+f.pt Contém os corpos dos neurônios sensitivos.
+f.en Contains the cell bodies of the sensory neurons.
+c.pt A estimulação elétrica do gânglio é uma das opções no tratamento da dor crônica.
+c.en Electrical stimulation of the ganglion is one of the options in the treatment of chronic pain.
+r adjacent: posterior-root-of-spinal-n, spinal-cord
+s SP:NBK532291; OS:13.4; OS:12.1
+k chronic pain; cell bodies
+
+@ falx-cerebri
+d.pt Prega vertical da dura-máter entre os dois hemisférios cerebrais. Prende-se à crista etmoidal, à frente, e ao tentório e à protuberância occipital interna, atrás; a margem inferior é livre, acima do corpo caloso.
+d.en Vertical fold of the dura mater between the two cerebral hemispheres. It is attached to the crista galli in front and to the tentorium cerebelli and the internal occipital protuberance behind; its lower margin is free, above the corpus callosum.
+f.pt Separa os hemisférios e contém os seios sagitais superior e inferior.
+f.en Separates the hemispheres and contains the superior and inferior sagittal sinuses.
+c.pt O giro do cíngulo pode se herniar por baixo da foice.
+c.en The cingulate gyrus may herniate beneath the falx.
+r contains: superior-sagittal-sinus, inferior-sagittal-sinus | attached-to: ethmoid-b, occipital-b, tentorium-cerebelli | inferior: corpus-callosum
+s SP:NBK545304; SP:NBK557840; SP:NBK537077; SP:NBK482257
+k crista galli; herniation
+
+@ tentorium-cerebelli
+d.pt Prega da dura-máter que cobre o cerebelo e o separa dos lobos occipitais. Prende-se à parte petrosa do temporal, ao occipital e aos processos clinoides; na frente, a incisura do tentório envolve o mesencéfalo.
+d.en Fold of the dura mater that covers the cerebellum and separates it from the occipital lobes. It is attached to the petrous temporal bone, the occipital bone and the clinoid processes; in front, the tentorial notch surrounds the midbrain.
+f.pt Sustenta os lobos occipitais; contém os seios transverso e reto.
+f.en Supports the occipital lobes; contains the transverse and straight sinuses.
+c.pt A pressão alta em um lado pode empurrar a parte medial do lobo temporal pela incisura do tentório.
+c.en Unilateral mass effect may push the medial temporal lobe through the tentorial notch.
+r inferior: cerebellum | superior: occipital-lobe, falx-cerebri | contains: transverse-sinus, straight-sinus | attached-to: temporal-b, occipital-b, sphenoid-b
+s SP:NBK557840; SP:NBK538167; SP:NBK544320; GR:873
+k herniation; notch

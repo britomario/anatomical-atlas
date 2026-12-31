@@ -1,0 +1,227 @@
+@ sternocleidomastoid-m
+d.pt Músculo que cruza obliquamente o lado do pescoço, com uma cabeça esternal e uma clavicular. Separa os trígonos cervicais anterior e posterior. Os ramos cutâneos do plexo cervical emergem em sua margem posterior.
+d.en Muscle that passes obliquely across the side of the neck, with a sternal and a clavicular head. It separates the anterior and posterior triangles of the neck. The cutaneous branches of the cervical plexus emerge at its posterior edge.
+f.pt De um lado, inclina a cabeça para o mesmo lado e a roda para o lado oposto. Dos dois lados, flete o pescoço. Auxilia a inspiração.
+f.en Acting on one side, bends the head to the same side and rotates it to the opposite side. Acting on both sides, flexes the neck. Assists inspiration.
+o.pt Manúbrio do esterno e parte medial da clavícula.
+o.en Manubrium of the sternum and medial part of the clavicle.
+i.pt Processo mastoide e linha nucal superior.
+i.en Mastoid process and superior nuchal line.
+n.pt Nervo acessório.
+n.en Accessory nerve.
+v.pt O número de cabeças, as origens e as inserções variam. Há relato de inervação aberrante pelo nervo facial.
+v.en The number of heads, the origins and the insertions vary. Aberrant innervation by the facial nerve has been documented.
+c.pt No torcicolo muscular, o encurtamento e a fibrose do músculo inclinam a cabeça para o mesmo lado e rodam a face para o lado oposto.
+c.en In muscular torticollis, shortening and fibrosis of the muscle bend the head to the same side and rotate the face to the opposite side.
+r innervated-by: accessory-n | attached-to: sternum, clavicle, temporal-bone, occipital-bone | posterior: trapezius-m | medial: scalenus-anterior-m, internal-jugular-v
+s SP:NBK532881; SP:NBK518994; GR:390-391
+k torticollis; posterior edge
+
+@ platysma
+d.pt Lâmina muscular larga e fina que cobre as partes anterior e lateral do pescoço. As fibras cruzam a clavícula e sobem até a mandíbula.
+d.en Broad, thin muscular sheet that covers the anterior and lateral parts of the neck. Its fibres cross the clavicle and ascend to the mandible.
+f.pt Tensiona a pele do pescoço e abaixa a mandíbula e os cantos da boca.
+f.en Tenses the skin of the neck and depresses the mandible and the corners of the mouth.
+o.pt Fáscia sobre o peitoral maior e o deltoide.
+o.en Fascia over the pectoralis major and the deltoid.
+i.pt Mandíbula e tecido subcutâneo da parte inferior da face.
+i.en Mandible and subcutaneous tissue of the lower face.
+n.pt Ramo cervical do nervo facial.
+n.en Cervical branch of the facial nerve.
+c.pt O nervo auricular magno corre logo abaixo do platisma, e o ramo marginal da mandíbula do nervo facial passa sob a sua parte superior.
+c.en The great auricular nerve runs immediately deep to the platysma, and the marginal mandibular branch of the facial nerve passes beneath its upper part.
+r innervated-by: facial-n | attached-to: mandible | posterior: sternocleidomastoid-m, great-auricular-nerve
+s SP:NBK545294; SP:NBK541027; GR:388
+k cervical branch
+
+@ digastric-m
+d.pt Músculo com dois ventres unidos por um tendão intermédio, abaixo da mandíbula. Os dois ventres e a margem da mandíbula delimitam o trígono submandibular.
+d.en Muscle with two bellies joined by an intermediate tendon, below the mandible. The two bellies and the margin of the mandible bound the submandibular triangle.
+f.pt Abaixa a mandíbula e eleva o hioide.
+f.en Depresses the mandible and raises the hyoid bone.
+o.pt Ventre posterior: incisura mastóidea do temporal. Ventre anterior: fossa digástrica da mandíbula.
+o.en Posterior belly: mastoid notch of the temporal bone. Anterior belly: digastric fossa of the mandible.
+i.pt Tendão intermédio, preso ao hioide.
+i.en Intermediate tendon, held to the hyoid bone.
+n.pt Ventre anterior: nervo para o músculo milo-hióideo. Ventre posterior: nervo facial.
+n.en Anterior belly: nerve to the mylohyoid. Posterior belly: facial nerve.
+v.pt Ventres acessórios são a variação mais relatada, mais vezes de um só lado.
+v.en Accessory bellies are the variation most often reported, usually on one side.
+r innervated-by: nerve-to-mylohyoid-muscle, facial-n | attached-to: temporal-bone, mandible, hyoid-bone | superior: mylohyoid-m, submandibular-gland
+s SP:NBK544352; SP:NBK541027; GR:391-392
+k submandibular triangle
+
+@ stylohyoid-m
+d.pt Músculo delgado situado à frente e acima do ventre posterior do digástrico, cujo tendão o perfura perto da inserção.
+d.en Slender muscle in front of and above the posterior belly of the digastric, whose tendon pierces it near its insertion.
+f.pt Eleva e retrai o hioide na deglutição.
+f.en Raises and draws back the hyoid bone in swallowing.
+o.pt Processo estiloide do temporal.
+o.en Styloid process of the temporal bone.
+i.pt Hioide, na junção do corpo com o corno maior.
+i.en Hyoid bone, at the junction of the body with the greater horn.
+n.pt Nervo facial.
+n.en Facial nerve.
+v.pt Em um estudo, a inserção na junção do corpo com o corno maior ocorreu em 60,7% dos casos.
+v.en In one study, insertion at the junction of the body with the greater horn occurred in 60.7% of cases.
+r innervated-by: facial-n | attached-to: temporal-bone, hyoid-bone | inferior: posterior-belly-of-digastric-m | adjacent: external-carotid-a
+s SP:NBK547653; GR:392
+k greater horn
+
+@ mylohyoid-m
+d.pt Músculo plano e triangular que forma, com o do outro lado, o assoalho muscular da boca. Separa os espaços sublingual e submandibular, que se comunicam por trás dele.
+d.en Flat, triangular muscle that forms, with its fellow of the opposite side, the muscular floor of the mouth. It separates the sublingual and submandibular spaces, which communicate behind it.
+f.pt Eleva o assoalho da boca e o hioide na deglutição; auxilia a abertura da boca.
+f.en Raises the floor of the mouth and the hyoid bone in swallowing; assists opening of the mouth.
+o.pt Linha milo-hióidea da mandíbula.
+o.en Mylohyoid line of the mandible.
+i.pt Rafe mediana e corpo do hioide.
+i.en Median raphe and body of the hyoid bone.
+n.pt Nervo para o músculo milo-hióideo, ramo do alveolar inferior.
+n.en Nerve to the mylohyoid, a branch of the inferior alveolar nerve.
+v.pt A rafe mediana pode faltar.
+v.en The median raphe may be absent.
+r innervated-by: nerve-to-mylohyoid-muscle | attached-to: mandible, hyoid-bone | inferior: anterior-belly-of-digastric-m, submandibular-gland | superior: geniohyoid-m, sublingual-gland
+s SP:NBK545293; SP:NBK544352; GR:393
+k floor
+
+@ geniohyoid-m
+d.pt Músculo estreito situado acima da margem medial do milo-hióideo, em contato com o do outro lado.
+d.en Narrow muscle above the medial border of the mylohyoid, in contact with its fellow of the opposite side.
+f.pt Puxa o hioide para cima e para a frente; abaixa a mandíbula.
+f.en Draws the hyoid bone upwards and forwards; depresses the mandible.
+o.pt Espinha geniana inferior da mandíbula.
+o.en Inferior mental spine of the mandible.
+i.pt Face anterior do corpo do hioide.
+i.en Anterior surface of the body of the hyoid bone.
+n.pt Fibras de C1, que acompanham o nervo hipoglosso.
+n.en Fibres of C1, which travel with the hypoglossal nerve.
+r attached-to: mandible, hyoid-bone | inferior: mylohyoid-m | superior: genioglossus-m
+s SP:NBK546710; OS:11.3; GR:393
+k geniohyoid
+
+@ sternohyoid-m
+d.pt Músculo fino e estreito da frente do pescoço, do manúbrio do esterno ao hioide. Cobre o esternotireóideo.
+d.en Thin, narrow muscle of the front of the neck, from the manubrium of the sternum to the hyoid bone. It covers the sternothyroid.
+f.pt Abaixa o hioide.
+f.en Depresses the hyoid bone.
+o.pt Extremidade medial da clavícula, ligamento esternoclavicular posterior e face posterior do manúbrio.
+o.en Medial end of the clavicle, posterior sternoclavicular ligament and back of the manubrium.
+i.pt Margem inferior do corpo do hioide.
+i.en Lower border of the body of the hyoid bone.
+n.pt Alça cervical (C1, C2, C3).
+n.en Ansa cervicalis (C1, C2, C3).
+v.pt A origem pode variar; há relatos de origem no tendão do omo-hióideo.
+v.en The origin may vary; origin from the tendon of the omohyoid has been reported.
+r innervated-by: ansa-cervicalis | attached-to: clavicle, sternum, hyoid-bone | posterior: sternothyroid-m | lateral: omohyoid-m
+s SP:NBK547693; GR:393
+k depress the hyoid
+
+@ sternothyroid-m
+d.pt Músculo mais curto e mais largo que o esterno-hióideo, sob o qual se situa. Cobre a glândula tireoide.
+d.en Muscle shorter and wider than the sternohyoid, beneath which it lies. It covers the thyroid gland.
+f.pt Abaixa a laringe.
+f.en Depresses the larynx.
+o.pt Face posterior do manúbrio e primeira cartilagem costal.
+o.en Back of the manubrium and cartilage of the first rib.
+i.pt Linha oblíqua da cartilagem tireóidea.
+i.en Oblique line of the thyroid cartilage.
+n.pt Alça cervical.
+n.en Ansa cervicalis.
+r innervated-by: ansa-cervicalis | attached-to: sternum, thyroid-cartilage | anterior: sternohyoid-m | posterior: thyroid-gland
+s SP:NBK557475; OS:11.3; GR:393-394
+k ansa cervicalis
+
+@ thyrohyoid-m
+d.pt Pequeno músculo quadrilátero que parece continuar o esternotireóideo para cima.
+d.en Small, quadrilateral muscle that appears to be an upward continuation of the sternothyroid.
+f.pt Aproxima o hioide e a laringe: abaixa o hioide ou eleva a laringe.
+f.en Brings the hyoid bone and the larynx together: depresses the hyoid bone or raises the larynx.
+o.pt Linha oblíqua da cartilagem tireóidea.
+o.en Oblique line of the thyroid cartilage.
+i.pt Margem inferior do corno maior do hioide.
+i.en Lower border of the greater horn of the hyoid bone.
+n.pt Fibras de C1, que acompanham o nervo hipoglosso.
+n.en Fibres of C1, which travel with the hypoglossal nerve.
+r attached-to: thyroid-cartilage, hyoid-bone | inferior: sternothyroid-m
+s SP:NBK557475; OS:11.3; GR:394-395
+k thyrohyoid
+
+@ omohyoid-m
+d.pt Músculo com dois ventres unidos por um tendão, da escápula ao hioide. O tendão fica sob o esternocleidomastóideo.
+d.en Muscle with two bellies joined by a tendon, from the scapula to the hyoid bone. The tendon lies beneath the sternocleidomastoid.
+f.pt Abaixa o hioide.
+f.en Depresses the hyoid bone.
+o.pt Margem superior da escápula, perto da incisura.
+o.en Upper border of the scapula, near the scapular notch.
+i.pt Margem inferior do corpo do hioide.
+i.en Lower border of the body of the hyoid bone.
+n.pt Alça cervical.
+n.en Ansa cervicalis.
+r innervated-by: ansa-cervicalis | attached-to: scapula, hyoid-bone | medial: sternohyoid-m | anterior: sternocleidomastoid-m
+s SP:NBK557475; GR:394
+k central tendon
+
+@ longus-colli-m
+d.pt Músculo da face anterior da coluna, entre o atlas e a terceira vértebra torácica, com partes oblíqua superior, oblíqua inferior e vertical.
+d.en Muscle of the anterior surface of the vertebral column, between the atlas and the third thoracic vertebra, with superior oblique, inferior oblique and vertical parts.
+f.pt Flete o pescoço e auxilia sua rotação.
+f.en Flexes the neck and assists its rotation.
+n.pt Ramos anteriores de C2 a C6.
+n.en Anterior rami of C2 to C6.
+r attached-to: atlas | adjacent: longus-capitis-m, vertebral-a | lateral: scalenus-anterior-m
+s SP:NBK560569; GR:394-396
+k prevertebral
+
+@ scalenus-anterior-m
+d.pt Músculo profundo do lado do pescoço, atrás do esternocleidomastóideo. É a grande referência da região: o nervo frênico desce sobre sua face anterior, a veia subclávia passa à frente e a artéria subclávia, com o plexo braquial, atrás.
+d.en Deep muscle at the side of the neck, behind the sternocleidomastoid. It is the key landmark of the region: the phrenic nerve descends on its anterior surface, the subclavian vein passes in front and the subclavian artery, with the brachial plexus, behind.
+f.pt Eleva a primeira costela na inspiração; flete e inclina o pescoço.
+f.en Raises the first rib in inspiration; flexes and bends the neck laterally.
+o.pt Processos transversos de C3 a C6.
+o.en Transverse processes of C3 to C6.
+i.pt Tubérculo do músculo escaleno anterior, na primeira costela.
+i.en Scalene tubercle of the first rib.
+n.pt Ramos anteriores dos nervos cervicais.
+n.en Anterior branches of the cervical nerves.
+v.pt O músculo pode passar atrás da artéria subclávia, de um ou dos dois lados.
+v.en The muscle may pass behind the subclavian artery, on one or both sides.
+c.pt O plexo braquial passa entre os escalenos anterior e médio; é nesse intervalo que se faz o bloqueio interescalênico.
+c.en The brachial plexus passes between the anterior and middle scalenes; the interscalene block is performed in this interval.
+r attached-to: first-rib | anterior: phrenic-nerve, subclavian-v, sternocleidomastoid-m | posterior: subclavian-a, brachial-plexus, scalenus-medius-m
+s SP:NBK519058; SP:NBK544222; GR:395-396
+k interscalene block; phrenic nerve
+
+@ scalenus-medius-m
+d.pt O maior e mais longo dos três escalenos, atrás do plexo braquial.
+d.en Largest and longest of the three scalene muscles, behind the brachial plexus.
+f.pt Eleva a primeira costela na inspiração; inclina o pescoço lateralmente.
+f.en Raises the first rib in inspiration; bends the neck laterally.
+o.pt Processos transversos das seis últimas vértebras cervicais.
+o.en Transverse processes of the lower six cervical vertebrae.
+i.pt Face superior da primeira costela, atrás do sulco da artéria subclávia.
+i.en Upper surface of the first rib, behind the subclavian groove.
+n.pt Ramos anteriores dos nervos cervicais.
+n.en Anterior branches of the cervical nerves.
+v.pt Um escaleno médio acessório pode formar uma ponte com o escaleno anterior e foi associado a sintomas semelhantes aos da síndrome do desfiladeiro torácico.
+v.en An accessory middle scalene may form a bridge with the anterior scalene and has been linked to symptoms resembling thoracic outlet syndrome.
+r attached-to: first-rib | anterior: brachial-plexus, subclavian-a | posterior: scalenus-posterior-m
+s SP:NBK519058; GR:395-396
+k middle scalene
+
+@ scalenus-posterior-m
+d.pt O menor e mais profundo dos três escalenos; às vezes se funde ao escaleno médio.
+d.en Smallest and most deeply seated of the three scalene muscles; occasionally blended with the middle scalene.
+f.pt Eleva a segunda costela na inspiração; inclina o pescoço lateralmente.
+f.en Raises the second rib in inspiration; bends the neck laterally.
+o.pt Processos transversos das duas ou três últimas vértebras cervicais.
+o.en Transverse processes of the lower two or three cervical vertebrae.
+i.pt Face externa da segunda costela.
+i.en Outer surface of the second rib.
+n.pt Ramos anteriores dos nervos cervicais.
+n.en Anterior branches of the cervical nerves.
+c.pt O aumento de espessura do escaleno posterior pode desviar os nervos torácico longo e dorsal da escápula e causar dor ou fraqueza nos músculos que eles suprem.
+c.en Increased thickness of the posterior scalene may alter the course of the long thoracic and dorsal scapular nerves and cause pain or weakness in the muscles they supply.
+r attached-to: second-rib | anterior: scalenus-medius-m
+s SP:NBK519058; GR:395-396
+k posterior scalene

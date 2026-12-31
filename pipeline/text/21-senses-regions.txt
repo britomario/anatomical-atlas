@@ -1,0 +1,272 @@
+@ eyeball
+d.pt Órgão esférico da visão, dentro da órbita, cercado de gordura e movido pelos músculos extrínsecos. A parede tem três camadas: fibrosa (córnea e esclera), vascular (corioide, corpo ciliar e íris) e nervosa (retina).
+d.en Spherical organ of sight, inside the orbit, surrounded by fat and moved by the extrinsic muscles. Its wall has three layers: fibrous (cornea and sclera), vascular (choroid, ciliary body and iris) and neural (retina).
+f.pt Capta a luz e a transforma em sinais nervosos.
+f.en Captures light and turns it into nerve signals.
+r contains: lens, vitreous-body, retina, iris | posterior: optic-n | adjacent: lacrimal-gland, superior-rectus-m, inferior-rectus-m
+s SP:NBK482428; OS:14.1; GR:1000-1001
+k fibrous tunic; vascular tunic; choroid
+
+@ cornea
+d.pt Parte anterior e transparente da camada fibrosa do olho, contínua com a esclera no limbo. Tem cinco camadas e não tem vasos sanguíneos.
+d.en Transparent anterior part of the fibrous layer of the eye, continuous with the sclera at the limbus. It has five layers and no blood vessels.
+f.pt Protege o olho e faz de 65% a 75% da refração da luz.
+f.en Protects the eye and provides 65% to 75% of the refraction of light.
+r posterior: anterior-chamber-of-eyeball, iris | adjacent: sclera | innervated-by: ophthalmic-n
+s SP:NBK470340; OS:14.1; SP:NBK482428; GR:1006-1008
+k limbus; five; blood vessels
+
+@ sclera
+d.pt Camada externa, branca e resistente do olho, que cobre cinco sextos da sua superfície. Nela se inserem os músculos extrínsecos.
+d.en Tough, white outer layer of the eye, which covers five sixths of its surface. The extrinsic muscles are inserted into it.
+f.pt Mantém a forma do olho.
+f.en Maintains the shape of the eye.
+r anterior: cornea | adjacent: retina | attached-to: superior-rectus-m, inferior-rectus-m, lateral-rectus-m, medial-rectus-m, superior-oblique-m, inferior-oblique-m
+s OS:14.1; SP:NBK482428; SP:NBK470534; GR:1005-1006
+k white; five sixths
+
+@ iris
+d.pt Disco contrátil e colorido à frente da lente, com uma abertura central, a pupila. Separa as câmaras anterior e posterior do olho.
+d.en Coloured, contractile disc in front of the lens, with a central opening, the pupil. It separates the anterior and posterior chambers of the eye.
+f.pt Regula a entrada de luz: contrai a pupila na luz forte e a dilata na luz fraca.
+f.en Regulates the light that enters: it constricts the pupil in bright light and dilates it in dim light.
+r posterior: lens | anterior: anterior-chamber-of-eyeball, cornea | innervated-by: oculomotor-n
+s OS:14.1; SP:NBK532252; SP:NBK482428; GR:1012-1013
+k pupil; dim light; bright light
+
+@ lens
+d.pt Corpo transparente e biconvexo atrás da íris e à frente do corpo vítreo, suspenso pelas fibras zonulares ao corpo ciliar.
+d.en Transparent, biconvex body behind the iris and in front of the vitreous body, suspended from the ciliary body by the zonular fibres.
+f.pt Focaliza a luz na retina e muda de forma para a visão de perto (acomodação).
+f.en Focuses light on the retina and changes shape for near vision (accommodation).
+c.pt Na cirurgia de catarata, a lente é retirada e se implanta uma lente intraocular.
+c.en In cataract surgery, the lens is extracted and an intraocular lens is implanted.
+r anterior: iris | posterior: vitreous-body | attached-to: zonular-fibres
+s OS:14.1; SP:NBK482132; SP:NBK482428; GR:1019-1020
+k accommodation; cataract; biconvex
+
+@ retina
+d.pt Camada nervosa interna do olho, com dez camadas de células. Reveste a parte posterior até a ora serrata e é mais sensível na fóvea central, onde se concentram os cones.
+d.en Inner neural layer of the eye, with ten layers of cells. It lines the posterior part as far as the ora serrata and is most sensitive at the fovea, where the cones are concentrated.
+f.pt Transforma a luz em sinais que o nervo óptico leva ao encéfalo.
+f.en Turns light into signals that the optic nerve carries to the brain.
+c.pt O descolamento da retina ocorre quando ela se separa do epitélio pigmentar.
+c.en Retinal detachment occurs when it separates from the pigment epithelium.
+r anterior: vitreous-body | continues-as: optic-n | adjacent: sclera
+s SP:NBK545310; SP:NBK542332; OS:14.1; GR:1014-1016
+k ora serrata; fovea; cones; detachment
+
+@ vitreous-body
+d.pt Massa transparente e gelatinosa que ocupa cerca de quatro quintos do olho, entre a lente e a retina.
+d.en Transparent, jelly-like mass that fills about four-fifths of the eye, between the lens and the retina.
+f.pt Preenche o olho e dá passagem à luz.
+f.en Fills the eye and lets light through.
+r anterior: lens | posterior: retina
+s GR:1018; OS:14.1; SP:NBK482428; SP:NBK542332
+k transparent; four-fifths
+
+@ anterior-chamber-of-eyeball
+d.pt Espaço entre a córnea, à frente, e a íris, atrás, cheio de humor aquoso.
+d.en Space between the cornea, in front, and the iris, behind, filled with aqueous humour.
+f.pt Contém o humor aquoso, que nutre a córnea.
+f.en Contains the aqueous humour, which nourishes the cornea.
+c.pt No glaucoma de ângulo fechado, a íris obstrui a drenagem do humor aquoso e a pressão no olho sobe.
+c.en In closed-angle glaucoma, the iris obstructs the outflow of aqueous humour and the pressure in the eye rises.
+r anterior: cornea | posterior: iris
+s SP:NBK482132; SP:NBK542332; SP:NBK470340; OS:14.1; GR:1012
+k aqueous; glaucoma
+
+@ lacrimal-gland
+d.pt Glândula na parte superior e lateral da órbita, na fossa da glândula lacrimal do osso frontal. O tendão do levantador da pálpebra superior a divide em parte orbital e parte palpebral.
+d.en Gland in the upper lateral part of the orbit, in the lacrimal fossa of the frontal bone. The tendon of the levator palpebrae superioris divides it into an orbital part and a palpebral part.
+f.pt Produz a parte aquosa da lágrima.
+f.en Produces the aqueous part of the tears.
+r superior: frontal-b | adjacent: levator-palpebrae-superioris-m, eyeball | innervated-by: facial-n
+s SP:NBK532914; SP:NBK482428; GR:1028
+k aqueous; palpebral
+
+@ lacrimal-sac
+d.pt Extremidade superior dilatada do ducto lacrimonasal, no ângulo medial do olho. Recebe os canalículos lacrimais.
+d.en Dilated upper end of the nasolacrimal duct, at the medial side of the eye. It receives the lacrimal canaliculi.
+f.pt Recolhe a lágrima e a conduz ao ducto lacrimonasal.
+f.en Collects the tears and conveys them to the nasolacrimal duct.
+r continues-as: nasolacrimal-duct | lateral: lacrimal-canaliculus | adjacent: lacrimal-b
+s SP:NBK482213; SP:NBK531487; SP:NBK482428; GR:1029
+k canaliculi
+
+@ nasolacrimal-duct
+d.pt Canal de 12 a 18 mm que desce do saco lacrimal e se abre no meato nasal inferior, sob a concha nasal inferior.
+d.en Canal, 12 to 18 mm long, that descends from the lacrimal sac and opens into the inferior nasal meatus, beneath the inferior nasal concha.
+f.pt Leva a lágrima ao nariz.
+f.en Carries the tears to the nose.
+c.pt Sua obstrução causa lacrimejamento (epífora).
+c.en Its obstruction causes excessive tearing (epiphora).
+r superior: lacrimal-sac | lateral: maxilla | medial: inferior-nasal-concha-b
+s SP:NBK482213; SP:NBK531487; SP:NBK482428; GR:1029
+k epiphora
+
+@ tympanic-membrane
+d.pt Membrana fina e oblíqua no fundo do meato acústico externo, que separa a orelha externa da orelha média. O martelo se prende à sua face interna.
+d.en Thin, oblique membrane at the inner end of the external acoustic meatus, which separates the external ear from the middle ear. The malleus is attached to its inner surface.
+f.pt Vibra com as ondas sonoras e passa a vibração aos ossículos.
+f.en Vibrates with sound waves and passes the vibration to the ossicles.
+r attached-to: malleus | adjacent: chorda-tympani, temporal-b
+s OS:14.1; SP:NBK556014; SP:NBK537359; SP:NBK546586; GR:1039-1040
+k ossicles; vibrates
+
+@ auditory-tube
+d.pt Canal que liga a orelha média à parte nasal da faringe. A parte posterior é óssea, no temporal; a anterior é cartilagínea.
+d.en Canal that connects the middle ear with the nasopharynx. Its posterior part is bony, in the temporal bone; its anterior part is cartilaginous.
+f.pt Iguala a pressão do ar dos dois lados da membrana timpânica.
+f.en Equalises the air pressure on the two sides of the tympanic membrane.
+r medial: nasopharynx | lateral: tympanic-membrane | adjacent: temporal-b
+s OS:14.1; SP:NBK538137; SP:NBK556014; GR:1042-1043
+k pressure; middle ear
+
+@ cochlea
+d.pt Parte em espiral da orelha interna, na parte petrosa do temporal, à frente do vestíbulo. Contém o órgão espiral, com as células sensoriais da audição.
+d.en Spiral part of the internal ear, in the petrous part of the temporal bone, in front of the vestibule. It contains the spiral organ, with the sensory cells of hearing.
+f.pt Transforma as vibrações sonoras em sinais nervosos.
+f.en Turns sound vibrations into nerve signals.
+r posterior: vestibule | innervated-by: vestibulocochlear-n | adjacent: stapes, internal-carotid-a
+s OS:14.1; SP:NBK537359; GR:1050-1051; SP:NBK556014
+k hair cells; spiral
+
+@ vestibule
+d.pt Parte central da orelha interna, entre a cóclea, à frente, e os canais semicirculares, atrás. Aloja o utrículo e o sáculo.
+d.en Central part of the internal ear, between the cochlea, in front, and the semicircular canals, behind. It houses the utricle and the saccule.
+f.pt Detecta a posição e a aceleração da cabeça.
+f.en Senses the position and acceleration of the head.
+r anterior: cochlea | lateral: stapes | innervated-by: vestibulocochlear-n
+s OS:14.1; SP:NBK537359; GR:1047-1049
+k utricle; saccule
+
+@ sympathetic-trunk
+d.pt Cadeia de gânglios ligados por fibras nervosas, de cada lado da coluna vertebral, da base do crânio ao cóccix. No pescoço fica atrás das artérias carótidas; no tórax, à frente das cabeças das costelas.
+d.en Chain of ganglia joined by nerve fibres, on each side of the vertebral column, from the base of the skull to the coccyx. In the neck it lies behind the carotid arteries; in the thorax, in front of the heads of the ribs.
+f.pt Distribui as fibras simpáticas aos vasos, às glândulas e aos órgãos.
+f.en Distributes sympathetic fibres to the vessels, glands and organs.
+c.pt A lesão da parte cervical causa a síndrome de Horner: ptose, miose e anidrose.
+c.en Injury to its cervical part causes Horner syndrome: ptosis, miosis and anhidrosis.
+r contains: ganglia-of-sympathetic-trunk | anterior: left-common-carotid-a, right-common-carotid-a, internal-carotid-a | medial: vertebral-column | adjacent: spinal-ns
+s SP:NBK563206; OS:15.1; GR:968-977; SP:NBK538136
+k Horner; ptosis; coccyx
+
+@ nail-plate
+d.pt Placa dura de queratina no dorso da falange distal, formada pela matriz ungueal.
+d.en Hard plate of keratin on the back of the distal phalanx, formed by the nail matrix.
+f.pt Protege a ponta do dedo e contribui para o tato.
+f.en Protects the tip of the digit and contributes to touch.
+s SP:NBK534769; OS:5.2
+k matrix; keratin
+
+@ cubital-fossa
+d.pt Depressão triangular à frente do cotovelo, entre o braquiorradial, lateral, e o pronador redondo, medial. O assoalho é formado pelo braquial e pelo supinador. De lateral para medial, contém o nervo radial, o tendão do bíceps, a artéria braquial e o nervo mediano.
+d.en Triangular depression in front of the elbow, between the brachioradialis, laterally, and the pronator teres, medially. The brachialis and the supinator form its floor. From lateral to medial, it contains the radial nerve, the biceps tendon, the brachial artery and the median nerve.
+f.pt Passagem da artéria braquial e de nervos do braço para o antebraço.
+f.en Passage for the brachial artery and nerves from the arm to the forearm.
+c.pt As veias superficiais desta região são usadas para punção.
+c.en The superficial veins of this region are used for venepuncture.
+r lateral: brachioradialis-m | medial: pronator-teres-m | contains: radial-n, biceps-brachii-m, brachial-a, median-n | posterior: brachialis-m, supinator-m | adjacent: median-cubital-v
+s SP:NBK459250; SP:NBK551674
+k venipuncture
+
+@ radial-foveola
+d.pt Depressão triangular no lado radial do dorso do punho (tabaqueira anatômica), entre os tendões do extensor longo do polegar, medial, e do extensor curto e abdutor longo do polegar, laterais. O escafoide e o trapézio formam o assoalho.
+d.en Triangular depression on the radial side of the back of the wrist (anatomical snuffbox), between the tendons of the extensor pollicis longus, medially, and of the extensor pollicis brevis and abductor pollicis longus, laterally. The scaphoid and the trapezium form its floor.
+f.pt Dá passagem à artéria radial, ao ramo superficial do nervo radial e à veia cefálica.
+f.en Gives passage to the radial artery, the superficial branch of the radial nerve and the cephalic vein.
+c.pt A dor à palpação neste ponto, depois de um trauma, pode indicar fratura do escafoide.
+c.en Tenderness here after trauma may indicate a scaphoid fracture.
+r contains: radial-a, superficial-branch-of-radial-n, cephalic-v | adjacent: extensor-pollicis-longus-m, extensor-pollicis-brevis-m, abductor-pollicis-longus-m, scaphoid-b, trapezium-b
+s SP:NBK482228
+k snuffbox; scaphoid fracture
+
+@ femoral-triangle
+d.pt Depressão na parte superior e anterior da coxa, limitada pelo ligamento inguinal, acima, pelo sartório, lateral, e pelo adutor longo, medial. De lateral para medial, contém o nervo, a artéria e a veia femorais.
+d.en Depression in the upper anterior part of the thigh, bounded by the inguinal ligament, above, the sartorius, laterally, and the adductor longus, medially. From lateral to medial, it contains the femoral nerve, artery and vein.
+f.pt Passagem dos vasos e do nervo femorais do abdome para a coxa.
+f.en Passage for the femoral vessels and nerve from the abdomen to the thigh.
+c.pt O pulso femoral é palpado aqui, e a artéria e a veia são puncionadas neste ponto.
+c.en The femoral pulse is felt here, and the artery and vein are accessed at this point.
+r superior: inguinal-l | lateral: sartorius-m | medial: adductor-longus-m | posterior: iliopsoas-m, pectineus-m | contains: femoral-n, femoral-a, femoral-v, inguinal-nodes
+s SP:NBK541140; GR:626
+k pulse; from lateral to medial
+
+@ popliteal-fossa
+d.pt Espaço em losango atrás do joelho, limitado acima pelo bíceps femoral e pelos músculos semitendíneo e semimembranáceo, e abaixo pelas duas cabeças do gastrocnêmio. O nervo tibial é superficial à veia poplítea, e a artéria é a mais profunda.
+d.en Lozenge-shaped space behind the knee, bounded above by the biceps femoris and by the semitendinosus and semimembranosus, and below by the two heads of the gastrocnemius. The tibial nerve is superficial to the popliteal vein, and the artery is the deepest.
+f.pt Passagem de vasos e nervos da coxa para a perna.
+f.en Passage for vessels and nerves from the thigh to the leg.
+r lateral: biceps-femoris-m | medial: semitendinosus-m, semimembranosus-m | inferior: gastrocnemius-m | contains: popliteal-a, popliteal-v, tibial-n, common-fibular-n | anterior: femur, popliteus-m
+s GR:631-633; SP:NBK557717; SP:NBK532891
+k lozenge-shaped
+
+@ carotid-triangle
+d.pt Área do pescoço limitada pelo esternocleidomastóideo, atrás, pelo ventre superior do omo-hióideo, abaixo, e pelo ventre posterior do digástrico, acima. Contém a bifurcação da artéria carótida comum, a veia jugular interna e os nervos vago e hipoglosso.
+d.en Area of the neck bounded by the sternocleidomastoid, behind, the superior belly of the omohyoid, below, and the posterior belly of the digastric, above. It contains the bifurcation of the common carotid artery, the internal jugular vein and the vagus and hypoglossal nerves.
+f.pt Dá acesso às artérias carótidas.
+f.en Gives access to the carotid arteries.
+r posterior: sternocleidomastoid-m | inferior: omohyoid-m | superior: digastric-m, stylohyoid-m | contains: left-common-carotid-a, right-common-carotid-a, external-carotid-a, internal-carotid-a, internal-jugular-v, vagus-n, hypoglossal-n
+s SP:NBK554398; GR:563-564
+k bifurcation
+
+@ submandibular-triangle
+d.pt Área sob a mandíbula, limitada por sua margem inferior e pelos ventres anterior e posterior do digástrico. O milo-hióideo forma o assoalho.
+d.en Area beneath the mandible, bounded by its lower border and by the anterior and posterior bellies of the digastric. The mylohyoid forms its floor.
+f.pt Contém a glândula submandibular, linfonodos e a artéria e a veia faciais.
+f.en Contains the submandibular gland, lymph nodes and the facial artery and vein.
+r superior: mandible | adjacent: digastric-m, mylohyoid-m | contains: submandibular-gland, facial-a, facial-v
+s SP:NBK534833; SP:NBK554398; GR:564
+k lymph nodes
+
+@ triangle-of-auscultation
+d.pt Área do dorso limitada pelo latíssimo do dorso, abaixo, pelo trapézio, medial, e pela margem medial da escápula, lateral. O romboide maior e as costelas 6 e 7 formam o assoalho.
+d.en Area of the back bounded by the latissimus dorsi, below, the trapezius, medially, and the medial border of the scapula, laterally. The rhomboid major and ribs 6 and 7 form its floor.
+f.pt Por ter pouca musculatura, nela se ouvem bem os sons do pulmão.
+f.en As it is thinly covered by muscle, lung sounds are heard well here.
+r inferior: latissimus-dorsi-m | medial: trapezius-m | lateral: scapula | anterior: rhomboid-major-m
+s SP:NBK539834
+k sounds
+
+@ inguinal-region
+d.pt Parte inferior e lateral da parede anterior do abdome, acima do ligamento inguinal. Contém o canal inguinal, com 4 a 6 cm, que dá passagem ao funículo espermático no homem e ao ligamento redondo do útero na mulher.
+d.en Lower lateral part of the anterior abdominal wall, above the inguinal ligament. It contains the inguinal canal, 4 to 6 cm long, which transmits the spermatic cord in the male and the round ligament of the uterus in the female.
+f.pt Passagem de estruturas entre o abdome e o escroto ou os lábios maiores.
+f.en Passage for structures between the abdomen and the scrotum or the labia majora.
+c.pt É um local comum de hérnias. As indiretas saem pelo anel inguinal profundo, laterais aos vasos epigástricos inferiores; as diretas saem mediais a eles.
+c.en It is a common site of hernias. Indirect hernias leave through the deep inguinal ring, lateral to the inferior epigastric vessels; direct hernias leave medial to them.
+r inferior: inguinal-l | contains: ilio-inguinal-n | adjacent: inferior-epigastric-a, external-abdominal-oblique-m, internal-abdominal-oblique-m, transversus-abdominis-m
+s SP:NBK470204; SP:NBK542321; SP:NBK553104; GR:418-419
+k indirect; round ligament; spermatic cord
+
+@ flexor-retinaculum-of-wrist
+d.pt Faixa fibrosa à frente do punho que fecha o túnel do carpo. Vai do escafoide e do trapézio, no lado radial, ao pisiforme e ao hâmulo do hamato, no lado ulnar.
+d.en Fibrous band at the front of the wrist that roofs the carpal tunnel. It runs from the scaphoid and trapezium, on the radial side, to the pisiform and the hook of the hamate, on the ulnar side.
+f.pt Contém nove tendões flexores e o nervo mediano no túnel do carpo.
+f.en Holds nine flexor tendons and the median nerve in the carpal tunnel.
+c.pt É seccionado para aliviar a pressão sobre o nervo mediano na síndrome do túnel do carpo.
+c.en It is cut to ease the pressure on the median nerve in carpal tunnel syndrome.
+r attached-to: scaphoid-b, trapezium-b, pisiform-b, hamate-b | posterior: median-n, flexor-digitorum-superficialis-m, flexor-digitorum-profundus-m, flexor-pollicis-longus-m
+s SP:NBK545198; OS:11.5; GR:456
+k carpal tunnel syndrome; pressure
+
+@ extensor-retinaculum-of-wrist
+d.pt Faixa fibrosa no dorso do punho, sob a qual os tendões extensores passam em seis compartimentos.
+d.en Fibrous band on the back of the wrist, beneath which the extensor tendons pass in six compartments.
+f.pt Mantém os tendões extensores no lugar.
+f.en Holds the extensor tendons in place.
+r anterior: extensor-carpi-ulnaris-m, extensor-digitorum-m, extensor-pollicis-longus-m | attached-to: radius
+s SP:NBK534805; SP:NBK544294; OS:11.5; GR:458-460
+k extensor compartments
+
+@ patellar-ligament
+d.pt Continuação do tendão do quadríceps, da patela à tuberosidade da tíbia.
+d.en Continuation of the quadriceps tendon, from the patella to the tibial tuberosity.
+f.pt Transmite à tíbia a força do quadríceps na extensão do joelho.
+f.en Transmits the force of the quadriceps to the tibia in knee extension.
+c.pt A percussão deste ligamento testa o reflexo patelar.
+c.en Tapping this ligament tests the knee-jerk reflex.
+r attached-to: patella, tibia | superior: quadriceps-femoris-m
+s OS:9.6; OS:11.6; OS:14.3; GR:340; SP:NBK500017
+k knee jerk

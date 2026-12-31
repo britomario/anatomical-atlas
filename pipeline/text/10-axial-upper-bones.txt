@@ -1,0 +1,276 @@
+@ cervical-vertebrae
+d.pt As sete vértebras do pescoço, as menores da coluna móvel. Os corpos são pequenos, os processos espinhosos costumam ser bífidos e os processos transversos têm um forame transversário.
+d.en The seven vertebrae of the neck, the smallest of the movable column. Their bodies are small, the spinous processes are usually bifid and the transverse processes have a transverse foramen.
+f.pt Sustentam a cabeça e permitem seus movimentos.
+f.en Support the head and allow its movements.
+c.pt A artéria vertebral sobe pelos forames transversários; seu trajeto varia e é avaliado por imagem antes de fixações cirúrgicas.
+c.en The vertebral artery ascends through the transverse foramina; its course varies and is assessed on imaging before surgical instrumentation.
+r contains: vertebral-a
+s OS:7.3; SP:NBK459200; GR:97-98
+k bifid; instrumentation
+
+@ atlas
+d.pt Primeira vértebra cervical, em forma de anel, com um arco anterior e um posterior. Não tem corpo nem processo espinhoso.
+d.en First cervical vertebra, ring-shaped, with an anterior and a posterior arch. It has neither a body nor a spinous process.
+f.pt Sustenta o crânio; com o occipital, permite o movimento de "sim" da cabeça.
+f.en Supports the skull; with the occipital bone it allows the head to nod.
+c.pt Não há disco intervertebral entre o atlas e o áxis.
+c.en There is no intervertebral disc between the atlas and the axis.
+r articulates-with: occipital-b, axis
+s OS:7.3; SP:NBK459200; SP:NBK563271; GR:99-100
+k supports the skull; intervertebral disc
+
+@ axis
+d.pt Segunda vértebra cervical. Distingue-se pelo dente, projeção que sobe do corpo e se articula com o arco anterior do atlas.
+d.en Second cervical vertebra. It is distinguished by the dens, a projection that ascends from its body and articulates with the anterior arch of the atlas.
+f.pt Serve de eixo para a rotação da cabeça.
+f.en Serves as the axis for rotation of the head.
+r articulates-with: atlas
+s OS:7.3; SP:NBK563271; GR:100-101
+k dens; rotation
+
+@ vertebra-prominens
+d.pt Sétima vértebra cervical. O processo espinhoso é longo, quase horizontal e não bifurcado, e é palpável na base do pescoço.
+d.en Seventh cervical vertebra. Its spinous process is long, nearly horizontal and not bifid, and can be felt at the base of the neck.
+f.pt Fixa a extremidade inferior do ligamento nucal.
+f.en Gives attachment to the lower end of the nuchal ligament.
+c.pt É uma referência de superfície para contar as vértebras.
+c.en It is a surface landmark for identifying the vertebrae.
+s OS:7.3; GR:101
+k base of the neck; ligamentum nuchae
+
+@ thoracic-vertebrae
+d.pt As doze vértebras do tórax, de tamanho intermediário entre as cervicais e as lombares. Têm faces articulares para as costelas nos lados do corpo.
+d.en The twelve vertebrae of the thorax, intermediate in size between the cervical and the lumbar. They have facets for the ribs on the sides of their bodies.
+f.pt Sustentam a caixa torácica ao se articular com as costelas.
+f.en Support the thoracic cage by articulating with the ribs.
+v.pt Um estudo radiográfico de adultos jovens sem sintomas encontrou costelas cervicais em 4,2% e vértebras de transição toracolombar em 15,3%.
+v.en A radiographic study of asymptomatic young adults found cervical ribs in 4.2% and thoracolumbar transitional vertebrae in 15.3%.
+r articulates-with: ribs
+s OS:7.3; SP:NBK459153; GR:102-104
+k demifacet
+
+@ lumbar-vertebrae
+d.pt As cinco vértebras da região lombar, as maiores da coluna móvel. Não têm forame no processo transverso nem faces articulares para costelas.
+d.en The five vertebrae of the lower back, the largest of the movable column. They have neither a foramen in the transverse process nor facets for ribs.
+f.pt Suportam o peso da parte superior do corpo.
+f.en Carry the weight of the upper body.
+c.pt A punção lombar é feita abaixo de L2, onde já não há medula espinal, só as raízes da cauda equina.
+c.en Lumbar puncture is performed below L2, where there is no spinal cord, only the roots of the cauda equina.
+r articulates-with: sacrum
+s OS:7.3; SP:NBK459278; GR:104-106
+k lumbar punctures; cauda equina
+
+@ sacrum
+d.pt Osso triangular formado pela fusão de cinco vértebras, encaixado como uma cunha entre os dois ossos do quadril. O promontório se projeta para a frente, na abertura superior da pelve.
+d.en Triangular bone formed by the fusion of five vertebrae, inserted like a wedge between the two hip bones. The promontory projects forwards at the pelvic inlet.
+f.pt Transmite o peso da coluna aos ossos do quadril e fecha a pelve por trás.
+f.en Transfers the weight of the vertebral column to the hip bones and closes the pelvis behind.
+v.pt Na vértebra de transição lombossacral, L5 se funde ao sacro (sacralização) ou S1 fica livre (lombarização).
+v.en In a lumbosacral transitional vertebra, L5 fuses with the sacrum (sacralisation) or S1 remains free (lumbarisation).
+c.pt Os nervos S1 a S4 saem pelos forames sacrais; o canal sacral termina no hiato sacral.
+c.en Nerves S1 to S4 exit through the sacral foramina; the sacral canal ends at the sacral hiatus.
+r articulates-with: hip-bone, coccyx, lumbar-vertebrae
+s SP:NBK551653; OS:7.3; GR:106-111
+k sacral hiatus; sacralization
+
+@ coccyx
+d.pt Pequeno osso da extremidade inferior da coluna, formado pela fusão de três a cinco vértebras coccígeas.
+d.en Small bone at the lower end of the vertebral column, formed by the fusion of three to five coccygeal vertebrae.
+f.pt Fixa o glúteo máximo, o coccígeo e o levantador do ânus.
+f.en Gives attachment to the gluteus maximus, the coccygeus and the levator ani.
+c.pt A coccidínia é a dor localizada na região do cóccix, muitas vezes sentida ao sentar.
+c.en Coccydynia is pain localised to the coccygeal region, often felt on sitting.
+r articulates-with: sacrum
+s SP:NBK549870; SP:NBK551653; OS:7.3; GR:111
+k coccydynia
+
+@ sternum
+d.pt Osso plano e alongado na linha mediana da parede anterior do tórax, com manúbrio, corpo e processo xifoide. O ângulo do esterno marca a união do manúbrio com o corpo.
+d.en Flat, elongated bone in the midline of the anterior wall of the thorax, with a manubrium, a body and a xiphoid process. The sternal angle marks the junction of the manubrium with the body.
+f.pt Fecha a caixa torácica à frente e protege o coração.
+f.en Closes the thoracic cage in front and protects the heart.
+v.pt O forame esternal, falha de fusão, ocorre em 2,5% a 13,8% da população.
+v.en A sternal foramen, due to incomplete fusion, occurs in 2.5% to 13.8% of the population.
+c.pt O ângulo do esterno corresponde ao disco entre T4 e T5.
+c.en The sternal angle corresponds to the disc between T4 and T5.
+r articulates-with: clavicle, costal-cartilages | posterior: heart
+s SP:NBK541141; OS:7.4; GR:119-122; GR:526
+k sternal foramen; between the 4th and 5th thoracic
+
+@ ribs
+d.pt Doze pares de arcos ósseos. As sete primeiras costelas, verdadeiras, chegam ao esterno pelas próprias cartilagens. As demais são falsas; a 11ª e a 12ª, flutuantes, não chegam ao esterno.
+d.en Twelve pairs of arches of bone. The first seven ribs, the true ribs, reach the sternum through their own cartilages. The others are false; the 11th and 12th, floating, do not reach it.
+f.pt Protegem o coração e os pulmões e se movem na respiração.
+f.en Protect the heart and lungs and move in breathing.
+v.pt A 10ª costela muitas vezes não se une à nona e também pode ser classificada como flutuante. Pode haver uma costela cervical ou lombar a mais.
+v.en The 10th rib frequently lacks attachment to the ninth and may also be classified as floating. An additional cervical or lumbar rib may be present.
+c.pt O feixe vasculonervoso intercostal corre no sulco da costela, junto à margem inferior.
+c.en The intercostal vessels and nerve run in the costal groove, by the lower border.
+r articulates-with: thoracic-vertebrae, costal-cartilages | contains: intercostal-ns
+s SP:NBK538328; OS:7.4; GR:123-127
+k costal groove; floating rib
+
+@ costal-cartilages
+d.pt Barras de cartilagem hialina que prolongam as costelas para a frente.
+d.en Bars of hyaline cartilage that prolong the ribs forwards.
+f.pt Dão elasticidade à parede do tórax.
+f.en Give elasticity to the walls of the thorax.
+v.pt A oitava cartilagem pode chegar diretamente ao esterno; em um estudo isso ocorreu em 42% das peças.
+v.en The eighth rib may attach directly to the sternum; in one study this occurred in 42% of specimens.
+r articulates-with: ribs, sternum
+s SP:NBK538328; OS:7.4; GR:127-128
+k elasticity
+
+@ clavicle
+d.pt Osso longo em forma de S, quase horizontal, logo acima da primeira costela. A extremidade medial se articula com o manúbrio do esterno e a lateral, com o acrômio.
+d.en S-shaped long bone, nearly horizontal, immediately above the first rib. Its medial end articulates with the manubrium of the sternum and its lateral end with the acromion.
+f.pt Mantém o ombro afastado do tronco e transmite a ele a força do membro superior.
+f.en Holds the shoulder away from the trunk and transmits the forces of the upper limb to it.
+v.pt Um ramo do nervo supraclavicular pode perfurar o osso.
+v.en A branch of the supraclavicular nerve may perforate the bone.
+c.pt É um dos ossos mais fraturados. Protege o plexo braquial e os vasos subclávios.
+c.en It is one of the most commonly fractured bones. It protects the brachial plexus and the subclavian vessels.
+r articulates-with: sternum, scapula | inferior: first-rib, brachial-plexus | posterior: subclavian-a, subclavian-v
+s SP:NBK525990; OS:8.1; GR:200-201
+k most commonly fractured
+
+@ scapula
+d.pt Osso plano e triangular na parte posterior do cíngulo do membro superior. A espinha separa as fossas supraespinal e infraespinal e termina no acrômio; a cavidade glenoidal recebe a cabeça do úmero.
+d.en Flat, triangular bone in the posterior part of the shoulder girdle. Its spine separates the supraspinous and infraspinous fossae and ends as the acromion; the glenoid cavity receives the head of the humerus.
+f.pt Une o braço à clavícula e serve de fixação a 17 músculos.
+f.en Connects the arm with the clavicle and gives attachment to 17 muscles.
+v.pt O osso acromial (centro de ossificação não fundido do acrômio) pode causar dor.
+v.en An os acromiale (an unfused ossification centre of the acromion) may cause pain.
+c.pt O nervo supraescapular contorna a incisura espinoglenoidal, sob o acrômio, a caminho do infraespinal.
+c.en The suprascapular nerve runs through the spinoglenoid notch, under the acromion, on its way to the infraspinatus.
+r articulates-with: clavicle, humerus | adjacent: suprascapular-n
+s SP:NBK538319; OS:8.1; GR:202-207
+k os acromiale; 17 different muscles
+
+@ humerus
+d.pt O maior e mais longo osso do membro superior. Em cima, a cabeça se articula com a escápula; embaixo, o capítulo e a tróclea se articulam com o rádio e a ulna.
+d.en Longest and largest bone of the upper limb. Above, its head articulates with the scapula; below, the capitulum and the trochlea articulate with the radius and the ulna.
+f.pt Sustenta o braço e participa das articulações do ombro e do cotovelo.
+f.en Supports the arm and takes part in the shoulder and elbow joints.
+c.pt O nervo axilar contorna o colo cirúrgico, e o nervo radial desce no sulco do nervo radial; a paralisia do nervo radial está entre as lesões nervosas mais comuns após fratura do úmero.
+c.en The axillary nerve winds around the surgical neck and the radial nerve descends in the radial groove; radial nerve palsy is among the most common nerve injuries after a humeral fracture.
+r articulates-with: scapula, radius, ulna | adjacent: axillary-n, radial-n
+s SP:NBK534821; OS:8.2; GR:209-214
+k spiral groove; surgical neck; radial nerve palsy
+
+@ radius
+d.pt Osso longo do lado lateral do antebraço. A extremidade superior, pequena, se articula com o capítulo do úmero; a inferior, larga, forma a maior parte da articulação do punho.
+d.en Long bone of the lateral side of the forearm. Its small upper end articulates with the capitulum of the humerus; its large lower end forms the chief part of the wrist joint.
+f.pt Gira em torno da ulna na pronação e na supinação.
+f.en Rotates about the ulna in pronation and supination.
+c.pt Na fratura de Colles, da parte distal do rádio, o fragmento se desloca dorsalmente.
+c.en In a Colles fracture, of the distal radius, the fragment is displaced dorsally.
+r articulates-with: humerus, ulna, scaphoid-b, lunate-b | attached-to: biceps-brachii-m
+s SP:NBK544512; OS:8.2; GR:219-221
+k Colles fracture
+
+@ ulna
+d.pt Osso longo do lado medial do antebraço, paralelo ao rádio. O olécrano e o processo coronoide delimitam a incisura troclear, que recebe a tróclea do úmero.
+d.en Long bone of the medial side of the forearm, parallel with the radius. The olecranon and the coronoid process bound the trochlear notch, which receives the trochlea of the humerus.
+f.pt Forma a dobradiça do cotovelo e estabiliza o antebraço.
+f.en Forms the hinge of the elbow and stabilises the forearm.
+c.pt O olécrano entra na fossa do olécrano do úmero e impede a hiperextensão do cotovelo.
+c.en The olecranon fits into the olecranon fossa of the humerus and prevents hyperextension of the elbow.
+r articulates-with: humerus, radius | attached-to: triceps-brachii-m
+s SP:NBK547749; OS:8.2; GR:214-219
+k hyperextension; hinged
+
+@ scaphoid-b
+d.pt Osso em forma de barco, o mais lateral da fileira proximal do carpo. Liga as duas fileiras.
+d.en Boat-shaped bone, the most lateral of the proximal row of the carpus. It bridges the two rows.
+f.pt Faz a ponte entre as duas fileiras do carpo.
+f.en Bridges the joint between the two rows of carpal bones.
+c.pt O sangue entra pela parte distal do osso e segue para a proximal; por isso, após fratura, o polo proximal é o mais sujeito à necrose avascular.
+c.en Its blood supply enters the distal part of the bone and runs to the proximal part, so after a fracture the proximal pole is the most vulnerable to avascular necrosis.
+r articulates-with: radius, lunate-b, trapezium-b, trapezoid-b, capitate-b | supplied-by: radial-a
+s SP:NBK535382; SP:NBK534779; OS:8.2; GR:221-223
+k avascular necrosis; proximal pole
+
+@ lunate-b
+d.pt Osso em forma de meia-lua, no centro da fileira proximal do carpo, entre o escafoide e o piramidal. Fica perto do nervo mediano.
+d.en Crescent-shaped bone in the centre of the proximal row of the carpus, between the scaphoid and the triquetrum. It lies near the median nerve.
+f.pt Articula o carpo com o rádio.
+f.en Articulates the carpus with the radius.
+r articulates-with: radius, scaphoid-b, triquetrum-b, capitate-b, hamate-b | adjacent: median-n
+s SP:NBK535382; OS:8.2; GR:224
+k crescent
+
+@ triquetrum-b
+d.pt Osso em forma de pirâmide, no lado ulnar da fileira proximal do carpo.
+d.en Pyramid-shaped bone on the ulnar side of the proximal row of the carpus.
+f.pt Articula-se com o disco articular da articulação do punho.
+f.en Articulates with the articular disc of the wrist.
+r articulates-with: lunate-b, pisiform-b, hamate-b
+s SP:NBK535382; OS:8.2; GR:224
+k pyramid
+
+@ pisiform-b
+d.pt Osso pequeno em forma de ervilha, situado à frente do piramidal, com uma única face articular.
+d.en Small, pea-shaped bone in front of the triquetrum, with a single articular facet.
+f.pt Serve de fixação ao flexor ulnar do carpo.
+f.en Gives attachment to the flexor carpi ulnaris.
+r articulates-with: triquetrum-b | attached-to: flexor-carpi-ulnaris
+s SP:NBK535382; OS:8.2; GR:225
+k pea shaped; single articular facet
+
+@ trapezium-b
+d.pt Osso mais lateral da fileira distal do carpo, com uma face em sela para o primeiro metacarpal.
+d.en Most lateral bone of the distal row of the carpus, with a saddle-shaped facet for the first metacarpal.
+f.pt Sustenta a base do polegar e permite sua oposição.
+f.en Supports the base of the thumb and allows its opposition.
+r articulates-with: scaphoid-b, trapezoid-b, first-metacarpal-b, second-metacarpal-b
+s SP:NBK535382; OS:8.2; GR:224-225
+k saddle; oppose
+
+@ trapezoid-b
+d.pt O menor osso da fileira distal do carpo, em forma de cunha.
+d.en Smallest bone of the distal row of the carpus, wedge-shaped.
+f.pt Sustenta o segundo metacarpal.
+f.en Supports the second metacarpal bone.
+r articulates-with: scaphoid-b, trapezium-b, capitate-b, second-metacarpal-b
+s SP:NBK535382; OS:8.2; GR:225
+k smallest bone
+
+@ capitate-b
+d.pt O maior osso do carpo, no centro do punho.
+d.en Largest bone of the carpus, in the centre of the wrist.
+f.pt Fixa vários ligamentos intercarpais e sustenta o terceiro metacarpal.
+f.en Gives attachment to several intercarpal ligaments and supports the third metacarpal bone.
+r articulates-with: scaphoid-b, lunate-b, trapezoid-b, hamate-b, third-metacarpal-b
+s SP:NBK535382; OS:8.2; GR:226
+k largest
+
+@ hamate-b
+d.pt Osso em cunha do lado ulnar da fileira distal do carpo, com um hâmulo em gancho na face palmar.
+d.en Wedge-shaped bone on the ulnar side of the distal row of the carpus, with a hook on its palmar surface.
+f.pt Sustenta o quarto e o quinto metacarpais e fixa ligamentos da mão.
+f.en Supports the fourth and fifth metacarpal bones and gives attachment to ligaments.
+c.pt O hâmulo protege a artéria e o nervo ulnares no canal ulnar (de Guyon).
+c.en The hook protects the ulnar artery and nerve within the ulnar (Guyon's) canal.
+r articulates-with: triquetrum-b, lunate-b, capitate-b, fourth-metacarpal-b, fifth-metacarpal-b | adjacent: ulnar-n, ulnar-a
+s SP:NBK535382; OS:8.2; GR:227
+k Guyon's canal
+
+@ metacarpal-bones
+d.pt Cinco ossos alongados da palma, numerados a partir do polegar. As bases se articulam com a fileira distal do carpo e as cabeças, com as falanges proximais.
+d.en Five elongated bones of the palm, numbered from the thumb. Their bases articulate with the distal row of the carpus and their heads with the proximal phalanges.
+f.pt Formam o esqueleto da palma da mão.
+f.en Form the skeleton of the palm of the hand.
+r articulates-with: phalanges-of-hand, trapezium-b, trapezoid-b, capitate-b, hamate-b
+s OS:8.2; GR:227-230
+k metacarpophalangeal joint
+
+@ phalanges-of-hand
+d.pt Quatorze ossos dos dedos da mão: três em cada dedo (proximal, média e distal) e dois no polegar.
+d.en Fourteen bones of the digits of the hand: three in each finger (proximal, middle and distal) and two in the thumb.
+f.pt Dão aos dedos a mobilidade da preensão.
+f.en Allow the fingers to grip.
+r articulates-with: metacarpal-bones
+s OS:8.2; GR:230-231
+k phalanges

@@ -1,0 +1,414 @@
+@ superior-vena-cava
+d.pt Veia formada pela união das veias braquiocefálicas direita e esquerda, atrás da primeira cartilagem costal direita. Desce e se abre no átrio direito ao nível da terceira cartilagem costal.
+d.en Vein formed by the union of the right and left brachiocephalic veins, behind the first right costal cartilage. It descends and opens into the right atrium at the level of the third costal cartilage.
+f.pt Leva ao coração o sangue da cabeça, do pescoço, dos membros superiores e do tórax.
+f.en Returns blood to the heart from the head, neck, upper limbs and thorax.
+c.pt Sua obstrução, muitas vezes por tumor, causa a síndrome da veia cava superior.
+c.en Its obstruction, often by a tumour, causes superior vena cava syndrome.
+r drains-to: right-atrium | contains: right-brachiocephalic-v, left-brachiocephalic-v, azygos-v | posterior: right-pulmonary-a | medial: ascending-aorta
+s SP:NBK545255; SP:NBK544339; OS:20.5; OS:19.1; SP:NBK534812
+k superior vena cava syndrome; third costal cartilage
+
+@ inferior-vena-cava
+d.pt Grande veia formada pela união das veias ilíacas comuns ao nível de L5. Sobe à direita da aorta, atravessa o diafragma ao nível de T8 e se abre no átrio direito.
+d.en Large vein formed by the union of the common iliac veins at the level of L5. It ascends to the right of the aorta, passes through the diaphragm at the level of T8 and opens into the right atrium.
+f.pt Leva ao coração o sangue dos membros inferiores, da pelve e do abdome.
+f.en Returns blood to the heart from the lower limbs, the pelvis and the abdomen.
+c.pt Um filtro pode ser colocado na veia para evitar embolia pulmonar.
+c.en A filter may be placed in it to prevent pulmonary embolism.
+r drains-to: right-atrium | contains: common-iliac-v, right-renal-v, left-renal-v, hepatic-vs | passes-through: diaphragm | adjacent: abdominal-aorta, liver | posterior: lumbar-vertebrae
+s SP:NBK482353; OS:20.5; SP:NBK538298; GR:677-678
+k filter; T8; L5
+
+@ right-brachiocephalic-v
+d.pt Veia curta, quase vertical, formada atrás da articulação esternoclavicular direita pela união da subclávia com a jugular interna.
+d.en Short, almost vertical vein, formed behind the right sternoclavicular joint by the union of the subclavian and internal jugular veins.
+f.pt Drena o lado direito da cabeça e do pescoço e o membro superior direito para a veia cava superior.
+f.en Drains the right side of the head and neck and the right upper limb into the superior vena cava.
+r drains-to: superior-vena-cava | contains: internal-jugular-v, subclavian-v | anterior: clavicle
+s SP:NBK544339; SP:NBK545255; OS:20.5; GR:664-665
+k internal jugular
+
+@ left-brachiocephalic-v
+d.pt Mais longa que a direita. Cruza o mediastino superior da esquerda para a direita, atrás do manúbrio do esterno e à frente do arco da aorta e de seus ramos.
+d.en Longer than the right one. It crosses the superior mediastinum from left to right, behind the manubrium of the sternum and in front of the aortic arch and its branches.
+f.pt Drena o lado esquerdo da cabeça e do pescoço e o membro superior esquerdo para a veia cava superior.
+f.en Drains the left side of the head and neck and the left upper limb into the superior vena cava.
+r drains-to: superior-vena-cava | contains: internal-jugular-v, subclavian-v | anterior: sternum | posterior: aortic-arch, brachiocephalic-trunk
+s SP:NBK544339; SP:NBK545255; OS:20.5; GR:664-665
+k longer
+
+@ internal-jugular-v
+d.pt Continuação do seio sigmóideo a partir do forame jugular. Desce no pescoço dentro da bainha carótica, lateral à artéria carótida, com o nervo vago, e se une à veia subclávia.
+d.en Continuation of the sigmoid sinus from the jugular foramen. It descends in the neck within the carotid sheath, lateral to the carotid artery, with the vagus nerve, and joins the subclavian vein.
+f.pt Drena o encéfalo, a face e o pescoço.
+f.en Drains the brain, the face and the neck.
+c.pt É via usada para cateter venoso central.
+c.en It is used for central venous catheterisation.
+r drains-to: right-brachiocephalic-v, left-brachiocephalic-v | contains: facial-v, sigmoid-sinus | medial: right-common-carotid-a, left-common-carotid-a, internal-carotid-a | adjacent: vagus-n | lateral: sternocleidomastoid-m
+s SP:NBK513258; SP:NBK519558; SP:NBK519577; OS:20.5; GR:648-649
+k central venous; jugular foramen
+
+@ external-jugular-v
+d.pt Veia superficial que começa na parótida, ao nível do ângulo da mandíbula, e desce sobre o esternocleidomastóideo, sob o platisma, até a veia subclávia.
+d.en Superficial vein that begins in the parotid gland, at the level of the angle of the mandible, and descends across the sternocleidomastoid, deep to the platysma, to the subclavian vein.
+f.pt Drena o couro cabeludo e a parte profunda da face.
+f.en Drains the scalp and the deep parts of the face.
+r drains-to: subclavian-v | medial: sternocleidomastoid-m | lateral: platysma | adjacent: parotid-gland
+s SP:NBK538222; OS:20.5; GR:646
+k platysma
+
+@ facial-v
+d.pt Veia que começa no ângulo medial do olho e desce obliquamente pela face, atrás da artéria facial, até a veia jugular interna.
+d.en Vein that begins at the medial angle of the eye and descends obliquely across the face, behind the facial artery, to the internal jugular vein.
+f.pt Drena a parte superficial da face.
+f.en Drains the superficial face.
+c.pt Infecções da região do nariz e do lábio superior podem chegar por ela ao seio cavernoso.
+c.en Infection of the nose and lips may spread through it to the cavernous sinus.
+r drains-to: internal-jugular-v | anterior: facial-a | adjacent: masseter-m
+s SP:NBK459244; OS:20.5; GR:644-645
+k infection; medial angle
+
+@ subclavian-v
+d.pt Continuação da veia axilar a partir da margem lateral da primeira costela. Passa à frente do escaleno anterior, que a separa da artéria subclávia, e se une à jugular interna.
+d.en Continuation of the axillary vein from the lateral border of the first rib. It passes in front of the anterior scalene, which separates it from the subclavian artery, and joins the internal jugular vein.
+f.pt Drena o membro superior.
+f.en Drains the upper limb.
+c.pt É local comum de cateter venoso central; a punção traz risco de pneumotórax.
+c.en It is a common site for a central venous catheter; the puncture carries a risk of pneumothorax.
+r drains-to: right-brachiocephalic-v, left-brachiocephalic-v | contains: axillary-v, external-jugular-v | posterior: scalenus-anterior-m, subclavian-a | inferior: first-rib | anterior: clavicle
+s SP:NBK532885; OS:20.5; GR:664
+k pneumothorax
+
+@ axillary-v
+d.pt Veia da axila, formada pela continuação da veia basílica e pelas veias braquiais. Fica medial à artéria axilar e continua como veia subclávia.
+d.en Vein of the axilla, formed by the continuation of the basilic vein and the brachial veins. It lies medial to the axillary artery and continues as the subclavian vein.
+f.pt Drena o membro superior e a axila.
+f.en Drains the upper limb and the axilla.
+r drains-to: subclavian-v | contains: basilic-v, brachial-vs, cephalic-v | lateral: axillary-a | adjacent: axillary-nodes
+s SP:NBK546676; OS:20.5; GR:663-664; SP:NBK559188
+k basilic
+
+@ cephalic-v
+d.pt Veia superficial que sobe pelo lado lateral do antebraço e do braço, passa entre o deltoide e o peitoral maior e termina na veia axilar.
+d.en Superficial vein that ascends on the lateral side of the forearm and arm, passes between the deltoid and the pectoralis major and ends in the axillary vein.
+f.pt Drena a parte superficial e lateral do membro superior.
+f.en Drains the superficial lateral part of the upper limb.
+r drains-to: axillary-v | adjacent: deltoid-m, pectoralis-major-m, median-cubital-v
+s SP:NBK546676; OS:20.5; GR:660-662
+k superficial
+
+@ basilic-v
+d.pt Veia superficial que sobe pelo lado medial do antebraço, perfura a fáscia no meio do braço e continua como veia axilar.
+d.en Superficial vein that ascends on the medial side of the forearm, pierces the fascia in the middle of the arm and continues as the axillary vein.
+f.pt Drena a parte superficial e medial do membro superior.
+f.en Drains the superficial medial part of the upper limb.
+r drains-to: axillary-v | adjacent: median-cubital-v, medial-antebrachial-cutaneous-n
+s SP:NBK546676; OS:20.5; SP:NBK551638; GR:660-662
+k medial
+
+@ median-cubital-v
+d.pt Veia superficial da fossa cubital que liga a cefálica à basílica, na frente da aponeurose do bíceps.
+d.en Superficial vein of the cubital fossa that connects the cephalic and basilic veins, in front of the biceps aponeurosis.
+f.pt Conduz sangue entre as veias cefálica e basílica.
+f.en Carries blood between the cephalic and basilic veins.
+c.pt É muito usada para coleta de sangue.
+c.en It is commonly used as a venepuncture site.
+r adjacent: cephalic-v, basilic-v, biceps-brachii-m
+s SP:NBK546676; SP:NBK507841; OS:20.5; GR:660-662
+k venipuncture
+
+@ azygos-v
+d.pt Veia que sobe à direita das vértebras torácicas, no mediastino posterior, e se arqueia sobre a raiz do pulmão direito até a veia cava superior.
+d.en Vein that ascends on the right of the thoracic vertebrae, in the posterior mediastinum, and arches over the root of the right lung to the superior vena cava.
+f.pt Drena a parede posterior do tórax e pode servir de via colateral entre as veias cavas.
+f.en Drains the back of the chest wall and may serve as a collateral route between the venae cavae.
+r drains-to: superior-vena-cava | contains: hemi-azygos-v | posterior: thoracic-vertebrae | adjacent: thoracic-duct, right-lung
+s SP:NBK554430; OS:20.5; SP:NBK513227; GR:667
+k collateral
+
+@ hemi-azygos-v
+d.pt Veia do lado esquerdo da coluna que sobe até cerca da nona vértebra torácica e cruza atrás da aorta até a veia ázigo.
+d.en Vein on the left of the vertebral column that ascends to about the ninth thoracic vertebra and crosses behind the aorta to the azygos vein.
+f.pt Drena os espaços intercostais inferiores esquerdos.
+f.en Drains the lower left intercostal spaces.
+r drains-to: azygos-v | anterior: thoracic-aorta | posterior: thoracic-vertebrae
+s SP:NBK554430; OS:20.5; GR:667-668
+k left
+
+@ hepatic-portal-v
+d.pt Veia formada atrás do colo do pâncreas, ao nível de L2, pela união das veias mesentérica superior e esplênica. Sobe no omento menor, atrás da artéria hepática e do ducto colédoco, até o hilo do fígado.
+d.en Vein formed behind the neck of the pancreas, at the level of L2, by the union of the superior mesenteric and splenic veins. It ascends in the lesser omentum, behind the hepatic artery and the bile duct, to the porta hepatis.
+f.pt Leva ao fígado o sangue do tubo digestório, do baço e do pâncreas.
+f.en Carries to the liver the blood of the digestive tract, the spleen and the pancreas.
+c.pt A hipertensão portal pode causar varizes esofágicas e ascite.
+c.en Portal hypertension may cause oesophageal varices and ascites.
+r drains-to: liver | contains: superior-mesenteric-v, splenic-v | anterior: proper-hepatic-a, bile-duct, pancreas
+s SP:NBK554589; OS:20.5; GR:681-682
+k varices; ascites
+
+@ splenic-v
+d.pt Veia que sai do hilo do baço e segue para a direita atrás do pâncreas, abaixo da artéria esplênica, até a veia porta.
+d.en Vein that leaves the hilum of the spleen and runs to the right behind the pancreas, below the splenic artery, to the portal vein.
+f.pt Drena o baço, o pâncreas e parte do estômago.
+f.en Drains the spleen, the pancreas and part of the stomach.
+m.pt No modelo, a veia segue pela margem superior do pâncreas. Pelas fontes, ela corre atrás dele.
+m.en In the model, the vein follows the upper border of the pancreas. According to the sources, it runs behind it.
+r drains-to: hepatic-portal-v | anterior: pancreas | superior: splenic-a | contains: inferior-mesenteric-v
+s OS:20.5; GR:681; SP:NBK482334; SP:NBK482235
+k behind the pancreas
+
+@ superior-mesenteric-v
+d.pt Veia que sobe na raiz do mesentério, à direita da artéria mesentérica superior, e se une à esplênica atrás do colo do pâncreas.
+d.en Vein that ascends in the mesentery, to the right of the superior mesenteric artery, and joins the splenic vein behind the neck of the pancreas.
+f.pt Drena o intestino delgado e o intestino grosso até a flexura esquerda do colo.
+f.en Drains the small intestine and the large intestine as far as the left (splenic) flexure.
+r drains-to: hepatic-portal-v | adjacent: superior-mesenteric-a | anterior: pancreas
+s SP:NBK545162; OS:20.5; GR:681-682
+k mesentery
+
+@ inferior-mesenteric-v
+d.pt Veia que sobe à esquerda da artéria mesentérica inferior e do duodeno e termina, em geral, na veia esplênica.
+d.en Vein that ascends to the left of the inferior mesenteric artery and usually ends in the splenic vein.
+f.pt Drena o reto e os colos sigmoide e descendente.
+f.en Drains the rectum and the sigmoid and descending colon.
+r drains-to: splenic-v | adjacent: inferior-mesenteric-a, duodenum
+s OS:20.5; GR:681; SP:NBK482390; SP:NBK554589
+k sigmoid
+
+@ hepatic-vs
+d.pt Veias direita, média e esquerda que saem da face posterior do fígado e se abrem na veia cava inferior.
+d.en Right, middle and left veins that leave the back of the liver and open into the inferior vena cava.
+f.pt Drenam o sangue do fígado.
+f.en Drain the blood of the liver.
+c.pt A obstrução dessas veias causa a síndrome de Budd-Chiari.
+c.en Their obstruction causes Budd-Chiari syndrome.
+r drains-to: inferior-vena-cava | adjacent: liver
+s OS:20.5; GR:680; SP:NBK500014; SP:NBK482353
+k Budd Chiari
+
+@ left-renal-v
+d.pt Mais longa que a direita, passa à frente da aorta, logo abaixo da origem da artéria mesentérica superior, até a veia cava inferior. Recebe as veias suprarrenal e gonadal esquerdas.
+d.en Longer than the right one, it passes in front of the aorta, just below the origin of the superior mesenteric artery, to the inferior vena cava. It receives the left suprarenal and gonadal veins.
+f.pt Drena o rim esquerdo.
+f.en Drains the left kidney.
+c.pt Pode ser comprimida entre a artéria mesentérica superior e a aorta (síndrome do quebra-nozes).
+c.en It may be compressed between the superior mesenteric artery and the aorta (nutcracker syndrome).
+r drains-to: inferior-vena-cava | posterior: abdominal-aorta | anterior: superior-mesenteric-a | adjacent: kidney, left-testicular-v
+s SP:NBK538298; OS:20.5; GR:678-679; SP:NBK525959
+k nutcracker; longer
+
+@ right-renal-v
+d.pt Veia curta que vai do hilo do rim direito à veia cava inferior, à frente da artéria renal.
+d.en Short vein that runs from the hilum of the right kidney to the inferior vena cava, in front of the renal artery.
+f.pt Drena o rim direito.
+f.en Drains the right kidney.
+r drains-to: inferior-vena-cava | posterior: renal-a | adjacent: kidney
+s SP:NBK538298; OS:20.5; GR:678-679
+k renal
+
+@ common-iliac-v
+d.pt Veia formada pela união das ilíacas interna e externa à frente da articulação sacroilíaca. As duas se unem ao nível de L5 e formam a veia cava inferior.
+d.en Vein formed by the union of the internal and external iliac veins in front of the sacro-iliac joint. The two join at the level of L5 to form the inferior vena cava.
+f.pt Drena a pelve e o membro inferior.
+f.en Drains the pelvis and the lower limb.
+r drains-to: inferior-vena-cava | contains: internal-iliac-v, external-iliac-v | anterior: common-iliac-a | posterior: sacro-iliac-j
+s SP:NBK482353; OS:20.5; GR:677
+k fifth lumbar
+
+@ femoral-v
+d.pt Continuação da veia poplítea a partir do hiato dos adutores. No trígono femoral fica medial à artéria femoral e passa sob o ligamento inguinal como veia ilíaca externa.
+d.en Continuation of the popliteal vein from the adductor hiatus. In the femoral triangle it lies medial to the femoral artery and passes under the inguinal ligament as the external iliac vein.
+f.pt Drena o membro inferior.
+f.en Drains the lower limb.
+r drains-to: external-iliac-v | contains: popliteal-v, great-saphenous-v, deep-femoral-v | lateral: femoral-a | superior: inguinal-ligament
+s SP:NBK541078; SP:NBK538262; OS:20.5; GR:672
+k adductor hiatus
+
+@ great-saphenous-v
+d.pt A veia mais longa do corpo. Começa na margem medial do pé, passa à frente do maléolo medial, sobe pelo lado medial da perna e da coxa e termina na veia femoral.
+d.en Longest vein in the body. It begins at the medial margin of the foot, passes in front of the medial malleolus, ascends on the medial side of the leg and thigh and ends in the femoral vein.
+f.pt Drena a parte superficial do membro inferior.
+f.en Drains the superficial part of the lower limb.
+c.pt É um enxerto importante para as artérias coronárias e periféricas.
+c.en It is an important conduit for coronary and peripheral arterial grafts.
+r drains-to: femoral-v | adjacent: saphenous-n, tibia
+s SP:NBK542295; SP:NBK541045; OS:20.5; OS:20.2; GR:669-670
+k longest; coronary
+
+@ small-saphenous-v
+d.pt Veia superficial que começa na margem lateral do pé, passa atrás do maléolo lateral e sobe pela panturrilha até a veia poplítea.
+d.en Superficial vein that begins at the lateral margin of the foot, passes behind the lateral malleolus and ascends in the calf to the popliteal vein.
+f.pt Drena o lado lateral do pé e a parte posterior da perna.
+f.en Drains the lateral foot and the back of the leg.
+r drains-to: popliteal-v | adjacent: sural-n | anterior: gastrocnemius-m
+s SP:NBK542295; SP:NBK546638; OS:20.5; GR:670-671
+k lateral malleolus
+
+@ popliteal-v
+d.pt Veia da fossa poplítea, formada pela união das veias tibiais. Fica entre a artéria poplítea, à frente, e o nervo tibial, atrás, e continua como veia femoral no hiato dos adutores.
+d.en Vein of the popliteal fossa, formed by the union of the tibial veins. It lies between the popliteal artery, in front, and the tibial nerve, behind, and continues as the femoral vein at the adductor hiatus.
+f.pt Drena a perna.
+f.en Drains the leg.
+c.pt É local comum de trombose venosa profunda.
+c.en It is a site of deep vein thrombosis.
+r drains-to: femoral-v | contains: small-saphenous-v, anterior-tibial-vs, posterior-tibial-vs | anterior: popliteal-a | posterior: tibial-n
+s SP:NBK541078; SP:NBK537125; SP:NBK537028; OS:20.5; GR:671-672
+k thrombosis
+
+@ superior-sagittal-sinus
+d.pt Seio da dura-máter na margem superior da foice do cérebro. Vai da crista etmoidal à confluência dos seios, na protuberância occipital interna.
+d.en Sinus of the dura mater along the upper margin of the falx cerebri. It runs from the crista galli to the confluence of sinuses, at the internal occipital protuberance.
+f.pt Drena os hemisférios cerebrais e absorve o líquido cerebrospinal pelas granulações aracnóideas.
+f.en Drains the cerebral hemispheres and receives cerebrospinal fluid through the arachnoid granulations.
+c.pt A trombose do seio pode causar aumento da pressão intracraniana.
+c.en Thrombosis of the sinus may raise intracranial pressure.
+r drains-to: transverse-sinus | inferior: falx-cerebri | superior: parietal-b, frontal-b
+s SP:NBK546615; SP:NBK482257; OS:13.3; GR:654-655
+k arachnoid granulations; thrombosis
+
+@ transverse-sinus
+d.pt Seio da dura-máter que vai da confluência dos seios, no osso occipital, até a parte petrosa do temporal, na margem fixa do tentório do cerebelo.
+d.en Sinus of the dura mater that runs from the confluence of sinuses, on the occipital bone, to the petrous temporal bone, in the attached margin of the tentorium cerebelli.
+f.pt Conduz o sangue venoso do encéfalo ao seio sigmóideo.
+f.en Carries venous blood from the brain to the sigmoid sinus.
+r drains-to: sigmoid-sinus | adjacent: tentorium-cerebelli, occipital-b, cerebellum
+s SP:NBK482257; OS:13.3; SP:NBK557840; GR:657
+k confluence
+
+@ sigmoid-sinus
+d.pt Continuação em forma de S do seio transverso, em um sulco da parte mastóidea do temporal. Atravessa o forame jugular e continua como veia jugular interna.
+d.en S-shaped continuation of the transverse sinus, in a groove on the mastoid part of the temporal bone. It passes through the jugular foramen and continues as the internal jugular vein.
+f.pt Conduz o sangue venoso do encéfalo para fora do crânio.
+f.en Carries venous blood from the brain out of the skull.
+r drains-to: internal-jugular-v | contains: transverse-sinus | adjacent: temporal-b, occipital-b
+s SP:NBK482257; OS:13.3; OS:20.5; GR:657-658
+k jugular foramen
+
+@ straight-sinus
+d.pt Seio da dura-máter na linha de união da foice do cérebro com o tentório do cerebelo. Recebe o seio sagital inferior e a veia cerebral magna.
+d.en Sinus of the dura mater along the junction of the falx cerebri and the tentorium cerebelli. It receives the inferior sagittal sinus and the great cerebral vein.
+f.pt Drena as partes profundas do cérebro para a confluência dos seios.
+f.en Drains the deep parts of the brain towards the confluence of sinuses.
+r drains-to: transverse-sinus | contains: inferior-sagittal-sinus | adjacent: falx-cerebri, tentorium-cerebelli
+s SP:NBK482257; OS:13.3; SP:NBK557840; SP:NBK537102; GR:656-657
+k great cerebral vein
+
+@ cavernous-sinus
+d.pt Seio da dura-máter de cada lado da sela turca. A artéria carótida interna e o nervo abducente passam dentro dele; os nervos oculomotor, troclear, oftálmico e maxilar correm na parede lateral.
+d.en Sinus of the dura mater on each side of the sella turcica. The internal carotid artery and the abducens nerve run through it; the oculomotor, trochlear, ophthalmic and maxillary nerves run in its lateral wall.
+f.pt Recebe sangue das veias oftálmicas e o conduz aos seios petrosos.
+f.en Receives blood from the ophthalmic veins and passes it to the petrosal sinuses.
+c.pt Uma infecção da face pode chegar a ele pelas veias faciais e oftálmicas e causar trombose.
+c.en Infection of the face may spread to it through the facial and ophthalmic veins and cause thrombosis.
+r contains: internal-carotid-a, abducens-n, oculomotor-n, trochlear-n, ophthalmic-n, maxillary-n | medial: hypophysis, sphenoid-b | drains-to: superior-petrosal-sinus, inferior-petrosal-sinus
+s SP:NBK459244; SP:NBK482257; SP:NBK430711; SP:NBK551529; GR:658-659
+k thrombosis; sella turcica
+
+@ coronary-sinus
+d.pt Veia larga no sulco coronário, na face posterior do coração, entre o átrio e o ventrículo esquerdos. Abre-se no átrio direito, perto da veia cava inferior.
+d.en Wide vein in the coronary sulcus, on the back of the heart, between the left atrium and ventricle. It opens into the right atrium, near the inferior vena cava.
+f.pt Recebe a maior parte do sangue venoso do músculo cardíaco.
+f.en Receives most of the venous blood of the heart muscle.
+r drains-to: right-atrium | contains: great-cardiac-v, middle-cardiac-v | adjacent: left-atrium, left-ventricle
+s SP:NBK557566; SP:NBK549786; OS:19.1; GR:642
+k coronary sulcus
+
+@ great-cardiac-v
+d.pt Veia que começa no ápice do coração, sobe no sulco interventricular anterior com a artéria e contorna o lado esquerdo até o seio coronário.
+d.en Vein that begins at the apex of the heart, ascends in the anterior interventricular sulcus and winds around the left side to the coronary sinus.
+f.pt Drena as partes do coração irrigadas pela artéria coronária esquerda.
+f.en Drains the areas of the heart supplied by the left coronary artery.
+r drains-to: coronary-sinus | adjacent: anterior-interventricular-a, left-ventricle
+s SP:NBK549786; SP:NBK557566; OS:19.1; GR:642
+k apex
+
+@ pulmonary-vs
+d.pt Quatro veias, em geral duas de cada pulmão, que se abrem na parte posterior do átrio esquerdo.
+d.en Four veins, usually two from each lung, that open into the back of the left atrium.
+f.pt Levam o sangue oxigenado dos pulmões ao coração.
+f.en Carry oxygenated blood from the lungs to the heart.
+v.pt O número de veias varia; pode haver um tronco comum.
+v.en The number of veins varies; a common trunk may occur.
+c.pt Focos elétricos nessas veias podem desencadear fibrilação atrial.
+c.en Ectopic electrical activity in these veins may trigger atrial fibrillation.
+r drains-to: left-atrium | adjacent: left-lung, right-lung
+s SP:NBK545205; OS:20.5; OS:19.1; GR:642
+k atrial fibrillation; ectopic
+
+@ thoracic-duct
+d.pt O maior vaso linfático do corpo. Começa na cisterna do quilo, ao nível de L2, e sobe entre a aorta e a veia ázigo até a junção das veias subclávia e jugular interna esquerdas.
+d.en Largest lymphatic vessel of the body. It begins at the cisterna chyli, at the level of L2, and ascends between the aorta and the azygos vein to the junction of the left subclavian and internal jugular veins.
+f.pt Leva ao sangue a linfa de todo o corpo, exceto a do lado direito da cabeça, do pescoço e do tórax e a do membro superior direito.
+f.en Returns to the blood the lymph of the whole body except the right side of the head, neck and thorax and the right upper limb.
+c.pt A lesão do ducto pode causar quilotórax.
+c.en Injury to the duct may cause chylothorax.
+r adjacent: thoracic-aorta, azygos-v, oesophagus | posterior: thoracic-vertebrae | drains-to: subclavian-v, internal-jugular-v
+s SP:NBK513227; OS:21.1; GR:690-691
+k chylothorax; cisterna chyli
+
+@ axillary-nodes
+d.pt Linfonodos da axila, dispostos em cinco grupos em torno dos vasos axilares: anteriores, posteriores, laterais, centrais e apicais.
+d.en Lymph nodes of the axilla, arranged in five groups around the axillary vessels: anterior, posterior, lateral, central and apical.
+f.pt Recebem a linfa do membro superior, da mama e da parede do tronco acima do umbigo.
+f.en Receive lymph from the upper limb, the breast and the trunk wall above the umbilicus.
+c.pt São muitas vezes o primeiro local de metástase do câncer de mama.
+c.en They are often the first site of breast cancer metastasis.
+r adjacent: axillary-v, axillary-a | contains: anterior-axillary-nodes, posterior-axillary-nodes, lateral-axillary-nodes, central-axillary-nodes, apical-axillary-nodes
+s SP:NBK559188; GR:699-700
+k first site; five groups
+
+@ inguinal-nodes
+d.pt Linfonodos da virilha, abaixo do ligamento inguinal, divididos em superficiais e profundos.
+d.en Lymph nodes of the groin, below the inguinal ligament, divided into superficial and deep.
+f.pt Recebem a linfa do membro inferior, dos genitais externos, da parte inferior do canal anal e da parede do abdome abaixo do umbigo.
+f.en Receive lymph from the lower limb, the external genitalia, the lower anal canal and the abdominal wall below the umbilicus.
+c.pt Podem aumentar em infecções e em tumores das áreas que drenam.
+c.en They may enlarge in infection and in malignancy of the areas they drain.
+r superior: inguinal-ligament | adjacent: great-saphenous-v, femoral-v
+s SP:NBK557639; GR:703-704
+k superficial and deep; umbilicus
+
+@ jugulodigastric-node
+d.pt Linfonodo cervical profundo situado abaixo do ângulo da mandíbula, junto ao ventre posterior do digástrico e à veia jugular interna.
+d.en Deep cervical lymph node below the angle of the mandible, by the posterior belly of the digastric and the internal jugular vein.
+f.pt Recebe a linfa da tonsila palatina e da língua.
+f.en Receives lymph from the palatine tonsil and the tongue.
+r adjacent: internal-jugular-v, digastric-m, mandible
+s SP:NBK538296; SP:NBK507782; SP:NBK513317; GR:697
+k jugulodigastric
+
+@ spleen
+d.pt O maior órgão linfático. Fica no hipocôndrio esquerdo, entre o diafragma e o fundo do estômago, sob a nona a a décima primeira costelas.
+d.en Largest lymphoid organ. It lies in the left hypochondrium, between the diaphragm and the gastric fundus, beneath the ninth to eleventh ribs.
+f.pt Filtra o sangue, remove hemácias velhas e participa da resposta imune.
+f.en Filters the blood, removes old red cells and takes part in the immune response.
+v.pt Baços acessórios são comuns.
+v.en Accessory spleens are common.
+c.pt Pode se romper em traumatismos do abdome. A retirada do baço aumenta o risco de infecção por bactérias encapsuladas.
+c.en It may rupture in abdominal trauma. Splenectomy increases the risk of infection by encapsulated organisms.
+r superior: diaphragm | adjacent: stomach, kidney, pancreas, colon | supplied-by: splenic-a | drained-by: splenic-v | lateral: ribs
+s SP:NBK482235; OS:21.1; GR:1282-1283
+k rupture; encapsulated; accessory
+
+@ thymus
+d.pt Órgão linfático de dois lobos, atrás do esterno, no mediastino superior e anterior, à frente dos grandes vasos e do pericárdio. É maior na infância e regride depois da puberdade.
+d.en Lymphoid organ with two lobes, behind the sternum, in the superior and anterior mediastinum, in front of the great vessels and the pericardium. It is large in childhood and involutes after puberty.
+f.pt É o local de maturação dos linfócitos T.
+f.en It is where T lymphocytes mature.
+c.pt O timoma, tumor do timo, está associado à miastenia grave.
+c.en Thymoma, a tumour of the thymus, is associated with myasthenia gravis.
+r anterior: sternum | posterior: pericardium, left-brachiocephalic-v, aortic-arch | supplied-by: internal-thoracic-a, inferior-thyroid-a
+s SP:NBK539748; OS:21.1; GR:1273-1274
+k myasthenia; puberty
+
+@ palatine-tonsil
+d.pt Massa de tecido linfático na parede lateral da parte oral da faringe, entre os arcos palatoglosso, à frente, e palatofaríngeo, atrás.
+d.en Mass of lymphoid tissue in the lateral wall of the oropharynx, between the palatoglossal arch, in front, and the palatopharyngeal arch, behind.
+f.pt Participa da defesa contra os micróbios inalados ou ingeridos.
+f.en Takes part in the defence against inhaled or ingested pathogens.
+c.pt O sangramento é uma complicação da tonsilectomia.
+c.en Bleeding is a complication of tonsillectomy.
+r posterior: palatopharyngeus-m | adjacent: oropharynx | lymph-to: jugulodigastric-node | supplied-by: facial-a
+s SP:NBK538296; OS:21.1; GR:1137-1139
+k tonsillectomy

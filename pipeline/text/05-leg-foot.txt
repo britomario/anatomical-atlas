@@ -1,0 +1,330 @@
+@ tibialis-anterior-m
+d.pt Músculo do compartimento anterior da perna, espesso em cima e tendíneo embaixo, situado no lado lateral da tíbia. O nervo fibular profundo e os vasos tibiais anteriores descem lateralmente a ele.
+d.en Muscle of the anterior compartment of the leg, thick above and tendinous below, on the lateral side of the tibia. The deep fibular nerve and the anterior tibial vessels descend lateral to it.
+f.pt Faz a flexão dorsal do pé e a inversão; ajuda a sustentar o arco medial.
+f.en Dorsiflexes and inverts the foot; helps to support the medial arch.
+o.pt Côndilo lateral e metade superior da face lateral da tíbia; membrana interóssea.
+o.en Lateral condyle and upper half of the lateral surface of the tibia; interosseous membrane.
+i.pt Cuneiforme medial e base do primeiro metatarsal.
+i.en Medial cuneiform and base of the first metatarsal bone.
+n.pt Nervo fibular profundo.
+n.en Deep fibular nerve.
+v.pt O tendão pode se dividir em duas faixas, uma para cada osso. Em 25% dos casos, passa em um túnel próprio do retináculo superior dos músculos extensores.
+v.en The tendon may split into two bands, one for each bone. In 25% of cases it runs in a separate tunnel of the superior extensor retinaculum.
+c.pt A paralisia deste músculo, em geral por lesão do nervo fibular, impede a flexão dorsal e causa o pé caído.
+c.en Paralysis of this muscle, usually from injury to the fibular nerve, prevents dorsiflexion and causes foot drop.
+r innervated-by: deep-fibular-n | supplied-by: anterior-tibial-a | attached-to: tibia, medial-cuneiform-bone, first-metatarsal-bone | lateral: extensor-digitorum-longus, extensor-hallucis-longus, deep-fibular-n
+s SP:NBK513304; SP:NBK539725; GR:480
+k foot drop; dorsiflexion
+
+@ extensor-hallucis-longus
+d.pt Músculo fino do compartimento anterior da perna, situado entre o tibial anterior e o extensor longo dos dedos. Os vasos tibiais anteriores e o nervo fibular profundo correm entre ele e o tibial anterior.
+d.en Thin muscle of the anterior compartment of the leg, between the tibialis anterior and the extensor digitorum longus. The anterior tibial vessels and the deep fibular nerve lie between it and the tibialis anterior.
+f.pt Estende o hálux e faz a flexão dorsal do pé.
+f.en Extends the great toe and dorsiflexes the foot.
+o.pt Parte média da face anterior da fíbula e membrana interóssea.
+o.en Middle part of the anterior surface of the fibula and interosseous membrane.
+i.pt Base da falange distal do hálux.
+i.en Base of the distal phalanx of the great toe.
+n.pt Nervo fibular profundo.
+n.en Deep fibular nerve.
+v.pt Em 65% dos casos há uma inserção tendínea única; também há outros padrões.
+v.en In 65% of cases there is a single tendinous insertion; other patterns also occur.
+r innervated-by: deep-fibular-n | supplied-by: anterior-tibial-a | attached-to: fibula | medial: tibialis-anterior-m | lateral: extensor-digitorum-longus
+s SP:NBK539875; SP:NBK539725; GR:481
+k big toe
+
+@ extensor-digitorum-longus
+d.pt Músculo peniforme da parte lateral da frente da perna. O tendão passa sob os retináculos dos músculos extensores e se divide em quatro, para os quatro dedos laterais.
+d.en Penniform muscle at the lateral part of the front of the leg. Its tendon passes beneath the extensor retinacula and divides into four, for the four lateral toes.
+f.pt Estende os quatro dedos laterais e faz a flexão dorsal do pé.
+f.en Extends the four lateral toes and dorsiflexes the foot.
+o.pt Côndilo lateral da tíbia, três quartos superiores da face anterior da fíbula e membrana interóssea.
+o.en Lateral condyle of the tibia, upper three-fourths of the anterior surface of the fibula and interosseous membrane.
+i.pt Falanges médias e distais dos quatro dedos laterais.
+i.en Second and third phalanges of the four lateral toes.
+n.pt Nervo fibular profundo.
+n.en Deep fibular nerve.
+r innervated-by: deep-fibular-n | supplied-by: anterior-tibial-a | attached-to: tibia, fibula | medial: tibialis-anterior-m, extensor-hallucis-longus | adjacent: fibularis-tertius-m
+s SP:NBK539725; SP:NBK539705; GR:481-482
+k four toes
+
+@ fibularis-tertius-m
+d.pt Parte do extensor longo dos dedos, descrita como o seu quinto tendão.
+d.en Part of the extensor digitorum longus, described as its fifth tendon.
+f.pt Faz a flexão dorsal e auxilia a eversão do pé.
+f.en Dorsiflexes and assists eversion of the foot.
+o.pt Terço inferior da face anterior da fíbula e membrana interóssea.
+o.en Lower third of the anterior surface of the fibula and interosseous membrane.
+i.pt Base do quinto metatarsal.
+i.en Base of the fifth metatarsal bone.
+n.pt Nervo fibular profundo.
+n.en Deep fibular nerve.
+v.pt Às vezes falta.
+v.en It is sometimes absent.
+r innervated-by: deep-fibular-n | attached-to: fibula, fifth-metatarsal-bone | medial: extensor-digitorum-longus | posterior: fibularis-brevis-m
+s SP:NBK539725; SP:NBK539705; GR:482
+k fifth tendon
+
+@ fibularis-longus-m
+d.pt Músculo mais superficial do compartimento lateral da perna. O tendão passa atrás do maléolo lateral com o do fibular curto e depois cruza a planta do pé até o lado medial.
+d.en More superficial muscle of the lateral compartment of the leg. Its tendon runs behind the lateral malleolus with that of the fibularis brevis and then crosses the sole of the foot to the medial side.
+f.pt Everte e auxilia a flexão plantar do pé; sustenta os arcos.
+f.en Everts and assists plantar flexion of the foot; supports the arches.
+o.pt Cabeça e dois terços superiores da face lateral da fíbula.
+o.en Head and upper two-thirds of the lateral surface of the fibula.
+i.pt Base do primeiro metatarsal e cuneiforme medial.
+i.en Base of the first metatarsal bone and medial cuneiform.
+n.pt Nervo fibular superficial (L5 a S2).
+n.en Superficial fibular nerve (L5 to S2).
+v.pt Podem existir tendões acessórios e inserções em outros metatarsais e cuneiformes.
+v.en Accessory tendinous slips and insertions on other metatarsals and cuneiforms may occur.
+r innervated-by: superficial-fibular-n | supplied-by: fibular-a, anterior-tibial-a | attached-to: fibula, first-metatarsal-bone, medial-cuneiform-bone | medial: fibularis-brevis-m
+s SP:NBK546650; SP:NBK539705; GR:486-487
+k eversion; lateral malleolus
+
+@ fibularis-brevis-m
+d.pt Músculo do compartimento lateral da perna, coberto pelo fibular longo e menor que ele. Os dois tendões passam atrás do maléolo lateral na mesma bainha sinovial.
+d.en Muscle of the lateral compartment of the leg, under cover of the fibularis longus and smaller than it. Both tendons run behind the lateral malleolus in a common synovial sheath.
+f.pt Everte e auxilia a flexão plantar do pé.
+f.en Everts and assists plantar flexion of the foot.
+o.pt Dois terços inferiores da face lateral da fíbula.
+o.en Lower two-thirds of the lateral surface of the fibula.
+i.pt Base do quinto metatarsal.
+i.en Base of the fifth metatarsal bone.
+n.pt Nervo fibular superficial (L5 a S2).
+n.en Superficial fibular nerve (L5 to S2).
+v.pt O fibular quarto é a variante mais comum do compartimento lateral, descrita em 5% a 20% das pessoas.
+v.en The fibularis quartus is the most common variant of the lateral compartment, reported in 5% to 20% of people.
+c.pt A supinação forçada do tornozelo pode lesar os ligamentos laterais, a fíbula distal e os tendões fibulares.
+c.en Forced supination of the ankle may injure the lateral ligaments, the distal fibula and the fibular tendons.
+r innervated-by: superficial-fibular-n | supplied-by: fibular-a | attached-to: fibula, fifth-metatarsal-bone | lateral: fibularis-longus-m
+s SP:NBK535427; GR:487
+k common synovial sheath
+
+@ gastrocnemius-m
+d.pt Músculo mais superficial da panturrilha, com cabeças medial e lateral. As duas formam os limites inferiores da fossa poplítea e se unem ao sóleo no tendão calcâneo.
+d.en Most superficial muscle of the calf, with medial and lateral heads. The two heads form the lower borders of the popliteal fossa and join the soleus in the calcaneal tendon.
+f.pt Faz a flexão plantar do pé e auxilia a flexão da perna.
+f.en Plantar flexes the foot and assists flexion of the leg.
+o.pt Côndilos medial e lateral do fêmur.
+o.en Medial and lateral condyles of the femur.
+i.pt Calcâneo, pelo tendão calcâneo.
+i.en Calcaneus, through the calcaneal tendon.
+n.pt Nervo tibial (S1, S2).
+n.en Tibial nerve (S1, S2).
+v.pt Uma das cabeças pode faltar, sobretudo a lateral. Uma origem anômala pode comprimir a artéria poplítea.
+v.en One head may be absent, particularly the lateral one. An anomalous origin may compress the popliteal artery.
+r innervated-by: tibial-n | attached-to: femur, calcaneal-tendon | anterior: soleus-m, popliteal-a, plantaris-m
+s SP:NBK532946; GR:482-483
+k greater part of calf
+
+@ soleus-m
+d.pt Músculo largo e plano situado logo à frente do gastrocnêmio. Um arco tendíneo une as origens tibial e fibular; a artéria tibial posterior e o nervo tibial correm profundamente ao músculo.
+d.en Broad, flat muscle immediately in front of the gastrocnemius. A tendinous arch joins its tibial and fibular origins; the posterior tibial artery and the tibial nerve run deep to the muscle.
+f.pt Faz a flexão plantar do pé. Não atua no joelho.
+f.en Plantar flexes the foot. It does not act on the knee.
+o.pt Cabeça e terço superior da fíbula; linha para o músculo sóleo e margem medial da tíbia.
+o.en Head and upper third of the fibula; soleal line and medial border of the tibia.
+i.pt Calcâneo, pelo tendão calcâneo.
+i.en Calcaneus, through the calcaneal tendon.
+n.pt Nervo tibial.
+n.en Tibial nerve.
+v.pt Um sóleo acessório, à frente do tendão calcâneo, ocorre em 0,7% a 5,5% da população.
+v.en An accessory soleus, in front of the calcaneal tendon, occurs in 0.7% to 5.5% of the population.
+r innervated-by: tibial-n | attached-to: tibia, fibula, calcaneal-tendon | posterior: gastrocnemius-m | anterior: posterior-tibial-a, tibial-n
+s SP:NBK537340; SP:NBK539705; GR:483
+k accessory soleus
+
+@ plantaris-m
+d.pt Pequeno ventre fusiforme de 7 a 10 cm, entre o gastrocnêmio e o sóleo, com um longo tendão delgado que desce junto à margem medial do tendão calcâneo.
+d.en Small fusiform belly, 7 to 10 cm long, between the gastrocnemius and the soleus, with a long slender tendon that runs along the medial border of the calcaneal tendon.
+f.pt Contribui pouco para a flexão plantar do pé.
+f.en Contributes slightly to plantar flexion of the foot.
+o.pt Fêmur, acima do côndilo lateral, e ligamento poplíteo oblíquo.
+o.en Femur, above the lateral condyle, and oblique popliteal ligament.
+i.pt Calcâneo, com o tendão calcâneo.
+i.en Calcaneus, with the calcaneal tendon.
+n.pt Nervo tibial.
+n.en Tibial nerve.
+v.pt É considerado vestigial e falta em cerca de 10% da população.
+v.en It is considered vestigial and is absent in about 10% of the population.
+r innervated-by: tibial-n | attached-to: femur, calcaneal-tendon | posterior: gastrocnemius-m | anterior: soleus-m
+s SP:NBK537340; GR:483-484
+k vestigial
+
+@ calcaneal-tendon
+d.pt Tendão comum do gastrocnêmio e do sóleo, o mais espesso e forte do corpo. Tem cerca de 15 cm e se insere no meio da face posterior do calcâneo. É conhecido como tendão de Aquiles.
+d.en Common tendon of the gastrocnemius and soleus, the thickest and strongest in the body. It is about 15 cm long and inserts on the middle of the posterior surface of the calcaneus. It is known as the Achilles tendon.
+f.pt Transmite ao calcâneo a força dos músculos da panturrilha na flexão plantar.
+f.en Transmits the force of the calf muscles to the calcaneus in plantar flexion.
+y.pt tendão de Aquiles
+y.en Achilles tendon
+c.pt O trecho entre 2 e 6 cm acima da inserção é pouco vascularizado e concentra muitas das lesões. O reflexo aquileu é testado pela percussão do tendão.
+c.en The segment 2 to 6 cm above the insertion has a poor blood supply and is the site of many injuries. The ankle reflex is tested by tapping the tendon.
+r attached-to: calcaneus, gastrocnemius-m, soleus-m
+s SP:NBK499917; GR:483
+k hypovascular; deep tendon reflex
+
+@ popliteus-m
+d.pt Músculo fino, plano e triangular que forma a parte inferior do assoalho da fossa poplítea.
+d.en Thin, flat, triangular muscle that forms the lower part of the floor of the popliteal fossa.
+f.pt Destrava o joelho estendido: roda a tíbia medialmente ou, com o pé apoiado, o fêmur lateralmente. Estabiliza o canto posterolateral do joelho.
+f.en Unlocks the extended knee: rotates the tibia medially or, with the limb bearing weight, the femur laterally. Stabilises the posterolateral knee.
+o.pt Côndilo lateral do fêmur.
+o.en Lateral condyle of the femur.
+i.pt Face posterior da tíbia, acima da linha para o músculo sóleo.
+i.en Posterior surface of the tibia, above the soleal line.
+n.pt Nervo tibial.
+n.en Tibial nerve.
+c.pt Na flexão, o músculo puxa o menisco lateral para trás e evita que ele seja comprimido.
+c.en In flexion the muscle retracts the lateral meniscus posteriorly and keeps it from being trapped.
+r innervated-by: tibial-n | supplied-by: popliteal-a | attached-to: femur, tibia, lateral-meniscus
+s SP:NBK526084; SP:NBK537340; GR:484
+k unlock; posterolateral stabilizer
+
+@ tibialis-posterior-m
+d.pt Músculo mais profundo da parte posterior da perna, situado entre o flexor longo dos dedos e o flexor longo do hálux. O nervo tibial e a artéria tibial posterior descem sobre sua face posterior.
+d.en Deepest muscle of the back of the leg, between the flexor digitorum longus and the flexor hallucis longus. The tibial nerve and the posterior tibial artery descend on its posterior surface.
+f.pt Inverte e faz a flexão plantar do pé; sustenta o arco medial.
+f.en Inverts and plantar flexes the foot; supports the medial arch.
+o.pt Membrana interóssea e faces posteriores da tíbia e da fíbula.
+o.en Interosseous membrane and posterior surfaces of the tibia and fibula.
+i.pt Tuberosidade do navicular, com expansões para os cuneiformes e metatarsais.
+i.en Tuberosity of the navicular bone, with expansions to the cuneiforms and metatarsals.
+n.pt Nervo tibial.
+n.en Tibial nerve.
+c.pt A perda da função deste tendão leva ao pé plano com eversão.
+c.en Loss of function of this tendon leads to an everted flat foot.
+r innervated-by: tibial-n | supplied-by: posterior-tibial-a | attached-to: tibia, fibula, interosseous-membrane-of-leg, navicular-bone | medial: flexor-digitorum-longus | lateral: flexor-hallucis-longus | posterior: tibial-n, posterior-tibial-a
+s SP:NBK539913; GR:485-486
+k flat foot; medial arch
+
+@ flexor-digitorum-longus
+d.pt Músculo do lado tibial da parte posterior da perna. O tendão passa atrás do maléolo medial, entra na planta e se divide em quatro.
+d.en Muscle of the tibial side of the back of the leg. Its tendon passes behind the medial malleolus, enters the sole and divides into four.
+f.pt Flete os quatro dedos laterais e auxilia a flexão plantar; ajuda a manter os arcos longitudinais do pé.
+f.en Flexes the four lateral toes and assists plantar flexion; helps to maintain the longitudinal arches of the foot.
+o.pt Face posterior da tíbia, abaixo da linha para o músculo sóleo.
+o.en Posterior surface of the tibia, below the soleal line.
+i.pt Bases das falanges distais dos quatro dedos laterais.
+i.en Bases of the last phalanges of the four lateral toes.
+n.pt Nervo tibial.
+n.en Tibial nerve.
+r innervated-by: tibial-n | supplied-by: posterior-tibial-a | attached-to: tibia | lateral: tibialis-posterior-m
+s SP:NBK537340; SP:NBK539705; GR:485-486
+k longitudinal arch
+
+@ flexor-hallucis-longus
+d.pt Músculo do lado fibular da parte posterior da perna. O tendão atravessa o túnel do tarso, em sulcos na tíbia, no tálus e sob o sustentáculo do tálus, antes de chegar ao hálux.
+d.en Muscle of the fibular side of the back of the leg. Its tendon crosses the tarsal tunnel, in grooves on the tibia, the talus and beneath the sustentaculum tali, before it reaches the great toe.
+f.pt Flete o hálux e auxilia a flexão plantar e a inversão do pé.
+f.en Flexes the great toe and assists plantar flexion and inversion of the foot.
+o.pt Dois terços inferiores da face posterior da fíbula e membrana interóssea.
+o.en Inferior two-thirds of the posterior surface of the fibula and interosseous membrane.
+i.pt Base da falange distal do hálux.
+i.en Base of the distal phalanx of the great toe.
+n.pt Nervo tibial.
+n.en Tibial nerve.
+c.pt O uso excessivo do músculo pode causar o hallux saltans: um nódulo no tendão que estala quando o músculo se contrai.
+c.en Overuse of the muscle may cause hallux saltans: a nodule on the tendon that pops when the muscle contracts.
+r innervated-by: tibial-n | attached-to: fibula | medial: tibialis-posterior-m, flexor-digitorum-longus | adjacent: talus, calcaneus
+s SP:NBK539776; GR:485
+k tarsal tunnel; sustentaculum tali; hallux saltans; nodule develops along the tendon
+
+@ extensor-digitorum-brevis
+d.pt Músculo largo e fino do dorso do pé. Seu feixe medial, para o hálux, é o maior, cruza a artéria dorsal do pé e costuma ser descrito como um músculo próprio, o extensor curto do hálux.
+d.en Broad, thin muscle on the dorsum of the foot. Its medial part, to the great toe, is the largest, crosses the dorsal artery of the foot and is often described as a separate muscle, the extensor hallucis brevis.
+f.pt Estende os dedos 2 a 4.
+f.en Extends toes 2 to 4.
+o.pt Face superolateral do calcâneo e retináculo inferior dos músculos extensores.
+o.en Dorsolateral surface of the calcaneus and inferior extensor retinaculum.
+i.pt Tendões do extensor longo dos dedos para os dedos 2 a 4.
+i.en Tendons of the extensor digitorum longus to toes 2 to 4.
+n.pt Nervo fibular profundo.
+n.en Deep fibular nerve.
+r innervated-by: deep-fibular-n | supplied-by: dorsalis-pedis-a | attached-to: calcaneus | medial: extensor-hallucis-brevis
+s SP:NBK539705; GR:490
+k dorsum of foot
+
+@ abductor-hallucis
+d.pt Músculo da margem medial do pé. Cobre a origem dos vasos e nervos plantares.
+d.en Muscle along the medial border of the foot. It covers the origins of the plantar vessels and nerves.
+f.pt Abduz o hálux e auxilia sua flexão.
+f.en Abducts the great toe and assists its flexion.
+o.pt Processo medial da tuberosidade do calcâneo e aponeurose plantar.
+o.en Medial process of the calcaneal tuberosity and plantar aponeurosis.
+i.pt Lado medial da base da falange proximal do hálux.
+i.en Medial side of the base of the proximal phalanx of the great toe.
+n.pt Nervo plantar medial.
+n.en Medial plantar nerve.
+r innervated-by: medial-plantar-n | attached-to: calcaneus | lateral: flexor-digitorum-brevis
+s SP:NBK539705; GR:491
+k medial border of foot
+
+@ flexor-digitorum-brevis
+d.pt Músculo do meio da planta do pé, logo acima da parte central da aponeurose plantar, à qual está firmemente unido. Os vasos e nervos plantares laterais passam sobre sua face profunda.
+d.en Muscle of the middle of the sole, immediately above the central part of the plantar aponeurosis, to which it is firmly united. The lateral plantar vessels and nerves pass on its deep surface.
+f.pt Flete os quatro dedos laterais.
+f.en Flexes the four lateral toes.
+o.pt Processo medial da tuberosidade do calcâneo e aponeurose plantar.
+o.en Medial process of the calcaneal tuberosity and plantar aponeurosis.
+i.pt Falanges médias dos quatro dedos laterais.
+i.en Middle phalanges of the four lateral toes.
+n.pt Nervo plantar medial.
+n.en Medial plantar nerve.
+r innervated-by: medial-plantar-n | attached-to: calcaneus, plantar-aponeurosis | medial: abductor-hallucis | superior: quadratus-plantae-m
+s SP:NBK539705; GR:491-492
+k sole
+
+@ quadratus-plantae-m
+d.pt Músculo da segunda camada da planta, com duas cabeças separadas pelo ligamento plantar longo. Os vasos e o nervo plantares laterais o separam da primeira camada.
+d.en Muscle of the second layer of the sole, with two heads separated by the long plantar ligament. The lateral plantar vessels and nerve separate it from the first layer.
+f.pt Auxilia o flexor longo dos dedos na flexão dos quatro dedos laterais.
+f.en Assists the flexor digitorum longus in flexing the four lateral toes.
+o.pt Face medial e margem lateral da face inferior do calcâneo.
+o.en Medial surface and lateral border of the inferior surface of the calcaneus.
+i.pt Tendão do flexor longo dos dedos.
+i.en Tendon of the flexor digitorum longus.
+n.pt Nervo plantar lateral.
+n.en Lateral plantar nerve.
+r innervated-by: lateral-plantar-n | attached-to: calcaneus, flexor-digitorum-longus | inferior: flexor-digitorum-brevis, lateral-plantar-n, lateral-plantar-a
+s SP:NBK539705; GR:493
+k long plantar ligament
+
+@ adductor-hallucis
+d.pt Músculo da planta com duas cabeças. A oblíqua ocupa a concavidade sob os metatarsais; a transversa cruza junto às articulações metatarsofalângicas.
+d.en Muscle of the sole with two heads. The oblique head occupies the hollow space under the metatarsal bones; the transverse head crosses near the metatarsophalangeal joints.
+f.pt Aduz o hálux.
+f.en Adducts the great toe.
+o.pt Cabeça oblíqua: bases do segundo ao quarto metatarsais. Cabeça transversa: ligamentos das articulações metatarsofalângicas.
+o.en Oblique head: bases of the second to fourth metatarsal bones. Transverse head: ligaments of the metatarsophalangeal joints.
+i.pt Lado lateral da base da falange proximal do hálux.
+i.en Lateral side of the base of the proximal phalanx of the great toe.
+n.pt Nervo plantar lateral.
+n.en Lateral plantar nerve.
+c.pt No hálux valgo, a tração deste músculo e da cápsula lateral agrava a deformidade.
+c.en In hallux valgus, tension from this muscle and the lateral joint capsule exacerbates the deformity.
+r innervated-by: lateral-plantar-n | medial: abductor-hallucis
+s SP:NBK539705; SP:NBK587361; GR:493
+k adductor hallucis; deformity
+
+@ plantar-aponeurosis
+d.pt Parte central, espessa, da fáscia plantar. Começa no calcâneo e se divide em cinco faixas para os dedos. Septos partem dela e separam os compartimentos medial, central e lateral da planta.
+d.en Thick central part of the plantar fascia. It starts at the calcaneus and divides into five bands for the toes. Septa extend from it to separate the medial, central and lateral compartments of the sole.
+f.pt Impede o colapso do arco do pé sob o peso do corpo. No fim do apoio da marcha, enrola-se em torno da cabeça dos metatarsais e se tensiona (mecanismo de molinete).
+f.en Prevents the arch of the foot from collapsing under the weight of the body. At toe-off it winds around the heads of the metatarsals and tightens (windlass mechanism).
+r attached-to: calcaneus | superior: flexor-digitorum-brevis
+s SP:NBK526043; GR:490-491
+k windlass
+
+@ iliotibial-tract
+d.pt Faixa fibrosa longitudinal da face lateral da coxa, espessamento da fáscia lata. Recebe o tensor da fáscia lata e parte do glúteo máximo e se insere no tubérculo de Gerdy, na parte proximal e lateral da tíbia.
+d.en Longitudinal fibrous band of the lateral thigh, a thickening of the fascia lata. It receives the tensor fasciae latae and part of the gluteus maximus and inserts on Gerdy's tubercle, on the proximal lateral tibia.
+f.pt Transmite à perna a ação dos dois músculos e contribui para a estabilidade lateral do joelho.
+f.en Transmits the action of the two muscles to the leg and contributes to lateral knee stability.
+c.pt A síndrome do trato iliotibial decorre do aumento de tensão na faixa e costuma causar sintomas perto da inserção distal.
+c.en Iliotibial band syndrome results from increased tension in the band and usually causes symptoms near its distal insertion.
+r attached-to: tibia | adjacent: tensor-fasciae-latae, gluteus-maximus-m, vastus-lateralis-m
+s SP:NBK537097; SP:NBK499870; GR:468
+k iliotibial band syndrome

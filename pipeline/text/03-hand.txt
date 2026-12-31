@@ -1,0 +1,165 @@
+@ abductor-pollicis-brevis
+d.pt Músculo mais superficial e lateral da eminência tenar, na base do polegar.
+d.en Most superficial and lateral muscle of the thenar eminence, at the base of the thumb.
+f.pt Abduz o polegar.
+f.en Abducts the thumb.
+o.pt Retináculo dos músculos flexores e tubérculo do escafoide.
+o.en Flexor retinaculum and scaphoid tubercle.
+i.pt Lado lateral da falange proximal do polegar.
+i.en Lateral side of the proximal phalanx of the thumb.
+n.pt Ramo recorrente do nervo mediano.
+n.en Recurrent branch of the median nerve.
+c.pt A lesão do ramo recorrente do nervo mediano enfraquece a eminência tenar e causa a deformidade em mão de macaco.
+c.en Injury to the recurrent branch of the median nerve weakens the thenar eminence and causes the ape hand deformity.
+r innervated-by: median-n | supplied-by: radial-a | attached-to: flexor-retinaculum-of-wrist, scaphoid-bone | adjacent: flexor-pollicis-brevis, opponens-pollicis-m
+s SP:NBK580533; SP:NBK539810; OS:11.5
+k ape hand; recurrent branch
+
+@ opponens-pollicis-m
+d.pt Músculo da eminência tenar situado sob o abdutor curto do polegar, ao longo do primeiro metacarpal.
+d.en Muscle of the thenar eminence that lies beneath the abductor pollicis brevis, along the first metacarpal bone.
+f.pt Opõe o polegar: leva-o através da palma até os outros dedos.
+f.en Opposes the thumb: moves it across the palm to meet the other fingers.
+o.pt Tubérculo do trapézio e retináculo dos músculos flexores.
+o.en Tubercle of the trapezium and flexor retinaculum.
+i.pt Toda a extensão do primeiro metacarpal.
+i.en Entire length of the first metacarpal bone.
+n.pt Ramo recorrente do nervo mediano.
+n.en Recurrent branch of the median nerve.
+v.pt Em alguns casos a inervação vem do nervo ulnar.
+v.en In some cases the innervation comes from the ulnar nerve.
+r innervated-by: median-n | attached-to: trapezium-bone, first-metacarpal-bone, flexor-retinaculum-of-wrist | anterior: abductor-pollicis-brevis | medial: flexor-pollicis-brevis
+s SP:NBK546603; SP:NBK580533; OS:11.5; GR:461
+k opposition
+
+@ flexor-pollicis-brevis
+d.pt Músculo da eminência tenar, medial ao oponente do polegar, com uma cabeça superficial e uma profunda.
+d.en Muscle of the thenar eminence, medial to the opponens pollicis, with a superficial and a deep head.
+f.pt Flete o polegar.
+f.en Flexes the thumb.
+o.pt Trapézio e retináculo dos músculos flexores.
+o.en Trapezium and flexor retinaculum.
+i.pt Base da falange proximal do polegar.
+i.en Base of the proximal phalanx of the thumb.
+n.pt Cabeça superficial: ramo recorrente do nervo mediano. Cabeça profunda: ramo profundo do nervo ulnar.
+n.en Superficial head: recurrent branch of the median nerve. Deep head: deep branch of the ulnar nerve.
+r innervated-by: median-n, deep-branch-of-ulnar-n | attached-to: trapezium-bone, flexor-retinaculum-of-wrist | lateral: opponens-pollicis-m
+s SP:NBK580533; SP:NBK539810; OS:11.5
+k two heads
+
+@ adductor-pollicis
+d.pt Músculo do plano mais profundo da palma, com cabeças oblíqua e transversa. A artéria radial passa entre as duas para formar o arco palmar profundo.
+d.en Muscle of the deepest plane of the palm, with oblique and transverse heads. The radial artery passes between the two heads to form the deep palmar arch.
+f.pt Aduz o polegar.
+f.en Adducts the thumb.
+o.pt Capitato e segundo e terceiro metacarpais.
+o.en Capitate and second and third metacarpal bones.
+i.pt Lado medial da base da falange proximal do polegar.
+i.en Medial side of the base of the proximal phalanx of the thumb.
+n.pt Ramo profundo do nervo ulnar (C8, T1).
+n.en Deep branch of the ulnar nerve (C8, T1).
+v.pt As origens e inserções dos fascículos variam bastante.
+v.en The origins and insertions of its fascicles vary considerably.
+r innervated-by: deep-branch-of-ulnar-n | attached-to: capitate-bone, third-metacarpal-bone | adjacent: deep-palmar-arch, radial-a
+s SP:NBK526059; SP:NBK539810; OS:11.5
+k deepest muscular plane
+
+@ abductor-digiti-minimi-of-hand
+d.pt Músculo da eminência hipotenar, na margem ulnar da palma.
+d.en Muscle of the hypothenar eminence, on the ulnar border of the palm.
+f.pt Abduz o dedo mínimo.
+f.en Abducts the little finger.
+o.pt Pisiforme e tendão do flexor ulnar do carpo.
+o.en Pisiform and tendon of the flexor carpi ulnaris.
+i.pt Lado medial da falange proximal do dedo mínimo.
+i.en Medial side of the proximal phalanx of the little finger.
+n.pt Ramo profundo do nervo ulnar (C8, T1).
+n.en Deep branch of the ulnar nerve (C8, T1).
+c.pt O nervo ulnar passa entre o hâmulo do hamato e o pisiforme, no canal de Guyon, onde pode ser comprimido.
+c.en The ulnar nerve passes between the hook of the hamate and the pisiform, in the Guyon canal, where it can be compressed.
+r innervated-by: deep-branch-of-ulnar-n | supplied-by: ulnar-a | attached-to: pisiform-bone | lateral: flexor-digiti-minimi-of-hand
+s SP:NBK546622; SP:NBK526059; OS:11.5; GR:463-464
+k guyon canal
+
+@ flexor-digiti-minimi-of-hand
+d.pt Músculo da eminência hipotenar situado no lado radial do abdutor do dedo mínimo.
+d.en Muscle of the hypothenar eminence on the radial side of the abductor digiti minimi.
+f.pt Flete o dedo mínimo.
+f.en Flexes the little finger.
+o.pt Hamato e retináculo dos músculos flexores.
+o.en Hamate and flexor retinaculum.
+i.pt Lado medial da falange proximal do dedo mínimo.
+i.en Medial side of the proximal phalanx of the little finger.
+n.pt Ramo profundo do nervo ulnar.
+n.en Deep branch of the ulnar nerve.
+r innervated-by: deep-branch-of-ulnar-n | supplied-by: ulnar-a | attached-to: hamate-bone, flexor-retinaculum-of-wrist | medial: abductor-digiti-minimi-of-hand | posterior: opponens-digiti-minimi-m-of-hand
+s SP:NBK546622; SP:NBK526059; OS:11.5; GR:463-464
+k hypothenar
+
+@ opponens-digiti-minimi-m-of-hand
+d.pt Músculo triangular da eminência hipotenar, situado sob o abdutor e o flexor do dedo mínimo.
+d.en Triangular muscle of the hypothenar eminence, placed beneath the abductor and the flexor of the little finger.
+f.pt Leva o dedo mínimo através da palma, em direção ao polegar.
+f.en Moves the little finger across the palm towards the thumb.
+o.pt Hamato e retináculo dos músculos flexores.
+o.en Hamate and flexor retinaculum.
+i.pt Lado medial do quinto metacarpal.
+i.en Medial side of the fifth metacarpal bone.
+n.pt Ramo profundo do nervo ulnar.
+n.en Deep branch of the ulnar nerve.
+r innervated-by: deep-branch-of-ulnar-n | attached-to: hamate-bone, fifth-metacarpal-bone | anterior: abductor-digiti-minimi-of-hand, flexor-digiti-minimi-of-hand
+s SP:NBK546622; SP:NBK526059; OS:11.5; GR:463-464
+k hypothenar
+
+@ lumbrical-ms-of-hand
+d.pt Quatro pequenos músculos que nascem dos tendões do flexor profundo dos dedos, na palma, e terminam na expansão extensora.
+d.en Four small muscles that arise from the tendons of the flexor digitorum profundus in the palm and end in the extensor hood.
+f.pt Fletem as articulações metacarpofalângicas e estendem as interfalângicas.
+f.en Flex the metacarpophalangeal joints and extend the interphalangeal joints.
+o.pt Tendões do flexor profundo dos dedos.
+o.en Tendons of the flexor digitorum profundus.
+i.pt Lado lateral da expansão extensora dos dedos 2 a 5.
+i.en Lateral side of the extensor hood of digits 2 to 5.
+n.pt Primeiro e segundo: nervo mediano. Terceiro e quarto: ramo profundo do nervo ulnar.
+n.en First and second: median nerve. Third and fourth: deep branch of the ulnar nerve.
+v.pt A inervação dos lumbricais médios varia; o primeiro é sempre do mediano e o quarto, do ulnar.
+v.en The innervation of the middle lumbricals varies; the first is always supplied by the median nerve and the fourth by the ulnar nerve.
+c.pt Na lesão do nervo ulnar, a perda dos lumbricais mediais e dos interósseos leva à mão em garra no quarto e no quinto dedos.
+c.en In ulnar nerve injury, loss of the medial lumbricals and the interossei leads to clawing of the fourth and fifth digits.
+r innervated-by: median-n, deep-branch-of-ulnar-n | attached-to: flexor-digitorum-profundus
+s SP:NBK534876; SP:NBK537165; OS:11.5
+k claw hand
+
+@ dorsal-interossei-ms-of-hand
+d.pt Quatro músculos que ocupam os espaços entre os metacarpais. A artéria radial entra na palma entre as duas cabeças do primeiro.
+d.en Four muscles that occupy the spaces between the metacarpal bones. The radial artery enters the palm between the two heads of the first.
+f.pt Abduzem os dedos em relação ao dedo médio. Também fletem as articulações metacarpofalângicas e estendem as interfalângicas.
+f.en Abduct the fingers away from the middle finger. They also flex the metacarpophalangeal joints and extend the interphalangeal joints.
+o.pt Faces adjacentes dos metacarpais.
+o.en Adjacent surfaces of the metacarpal bones.
+i.pt Bases das falanges proximais e expansão extensora dos dedos 2 a 4.
+i.en Bases of the proximal phalanges and extensor hood of digits 2 to 4.
+n.pt Ramo profundo do nervo ulnar (C8, T1).
+n.en Deep branch of the ulnar nerve (C8, T1).
+v.pt São descritos com duas cabeças, mas cerca de 25% são unipenados.
+v.en They are described as having two heads, but about 25% are unipennate.
+r innervated-by: deep-branch-of-ulnar-n | adjacent: radial-a | anterior: palmar-interossei-ms
+s SP:NBK536922; SP:NBK534772; SP:NBK526059; OS:11.5
+k unipennate
+
+@ palmar-interossei-ms
+d.pt Pequenos músculos situados na face palmar dos metacarpais, à frente dos interósseos dorsais. O dedo médio não recebe nenhum.
+d.en Small muscles placed on the palmar surfaces of the metacarpal bones, in front of the dorsal interossei. The middle finger has none.
+f.pt Aduzem os dedos em direção ao dedo médio. Também fletem as articulações metacarpofalângicas e estendem as interfalângicas.
+f.en Adduct the fingers towards the middle finger. They also flex the metacarpophalangeal joints and extend the interphalangeal joints.
+o.pt Lado do metacarpal voltado para o terceiro metacarpal.
+o.en Side of the metacarpal bone that faces the third metacarpal.
+i.pt Expansão extensora e base da falange proximal do mesmo dedo.
+i.en Extensor hood and base of the proximal phalanx of the same digit.
+n.pt Ramo profundo do nervo ulnar (C8, T1).
+n.en Deep branch of the ulnar nerve (C8, T1).
+v.pt O primeiro interósseo palmar é rudimentar e costuma ser descrito como parte do adutor ou do flexor curto do polegar.
+v.en The first palmar interosseous is rudimentary and is often described as part of the adductor pollicis or the flexor pollicis brevis.
+r innervated-by: deep-branch-of-ulnar-n | posterior: dorsal-interossei-ms-of-hand
+s SP:NBK537165; SP:NBK534772; OS:11.5; GR:465
+k rudimentary

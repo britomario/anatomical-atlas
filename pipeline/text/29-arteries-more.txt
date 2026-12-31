@@ -1,0 +1,436 @@
+# Brain, cord and eye
+@ anterior-spinal-artery
+d.pt Artéria longitudinal que desce na frente da medula espinal, junto à fissura mediana anterior.
+d.en Longitudinal artery that descends in front of the spinal cord, along the anterior median fissure.
+f.pt Irriga os dois terços anteriores da medula espinal, com os cornos anteriores e os tratos corticoespinais e espinotalâmicos.
+f.en Supplies the anterior two-thirds of the spinal cord, including the anterior horns and the corticospinal and spinothalamic tracts.
+c.pt A oclusão de seus ramos paramedianos causa a síndrome medial do bulbo.
+c.en Occlusion of its paramedian branches causes medial medullary syndrome.
+r posterior: spinal-cord | branch-of: vertebral-artery
+s SP:NBK532963; SP:NBK545206; SP:NBK526040; GR:579
+k anterior 2 3 of the spinal cord; medial medullary syndrome
+
+@ anterolateral-central-arteries
+d.pt Ramos finos do início da artéria cerebral média, também chamados de artérias lenticuloestriadas laterais.
+d.en Slender branches of the first part of the middle cerebral artery, also called the lateral lenticulostriate arteries.
+f.pt Irrigam os núcleos da base.
+f.en Supply the basal ganglia.
+r branch-of: middle-cerebral-artery
+s SP:NBK541060; SP:NBK549894; SP:NBK545222
+k lenticulostriate; m1 segment
+
+@ callosomarginal-artery
+d.pt Maior ramo da artéria cerebral anterior. Corre no sulco do cíngulo, na face medial do hemisfério.
+d.en Largest branch of the anterior cerebral artery. It runs in the cingulate sulcus, on the medial surface of the hemisphere.
+f.pt Seus ramos corticais irrigam o giro frontal superior e a parte medial dos giros pré-central e pós-central.
+f.en Its cortical branches supply the superior frontal gyrus and the medial part of the precentral and postcentral gyri.
+r branch-of: anterior-cerebral-artery
+s SP:NBK537077; SP:NBK532297; SP:NBK545214
+k largest branch; cingulate sulcus
+
+@ pericallosal-artery
+d.pt Continuação da artéria cerebral anterior, que contorna o corpo caloso.
+d.en Continuation of the anterior cerebral artery, which curves around the corpus callosum.
+f.pt Irriga o corpo caloso. Seu ramo para o pré-cúneo irriga também a parte posterior do giro do cíngulo.
+f.en Supplies the corpus callosum. Its branch to the precuneus also supplies the posterior part of the cingulate gyrus.
+c.pt Pode ser comprimida contra a foice do cérebro na herniação subfalcina.
+c.en It may be compressed against the falx cerebri in subfalcine herniation.
+r continues-from: anterior-cerebral-artery | adjacent: corpus-callosum
+s SP:NBK537077; SP:NBK448209
+k falx cerebri; precuneal; herniation
+
+@ supra-orbital-artery
+d.pt Ramo da artéria oftálmica. Corre junto à margem medial dos músculos levantador da pálpebra superior e reto superior e sai pelo forame supraorbital.
+d.en Branch of the ophthalmic artery. It runs along the medial border of the levator palpebrae superioris and superior rectus muscles and leaves through the supra-orbital foramen.
+f.pt Irriga a pele, os músculos e o pericrânio da fronte.
+f.en Supplies the skin, muscles and pericranium of the forehead.
+r branch-of: ophthalmic-artery | adjacent: supratrochlear-artery
+s SP:NBK482317; SP:NBK557549; GR:569-570
+k supraorbital foramen; forehead
+
+@ supratrochlear-artery
+d.pt Ramo da artéria oftálmica para a parte medial da fronte.
+d.en Branch of the ophthalmic artery for the medial part of the forehead.
+f.pt Irriga a fronte e se une à artéria do outro lado, à supraorbital e à temporal superficial.
+f.en Supplies the forehead and joins the artery of the other side, the supra-orbital artery and the superficial temporal artery.
+r branch-of: ophthalmic-artery
+s SP:NBK557549; GR:571
+k contralateral; rich vascular network
+
+@ anterior-ethmoidal-artery
+d.pt Ramo da artéria oftálmica que chega à cavidade nasal. Dá origem à artéria meníngea anterior.
+d.en Branch of the ophthalmic artery that reaches the nasal cavity. It gives origin to the anterior meningeal artery.
+f.pt Irriga a parte anterior e superior do septo nasal e as partes anteriores das conchas superior e média.
+f.en Supplies the anterior and superior parts of the nasal septum and the anterior parts of the superior and middle conchae.
+r branch-of: ophthalmic-artery
+s SP:NBK546636; SP:NBK545167; SP:NBK545304
+k anterior meningeal artery; turbinates
+
+@ lacrimal-artery
+d.pt Ramo da artéria oftálmica que segue para a parte lateral da órbita.
+d.en Branch of the ophthalmic artery that runs to the lateral part of the orbit.
+f.pt Irriga a glândula lacrimal, o músculo reto lateral e parte das pálpebras.
+f.en Supplies the lacrimal gland, the lateral rectus muscle and part of the eyelids.
+r branch-of: ophthalmic-artery
+s SP:NBK539843; SP:NBK545167; GR:569
+k lacrimal gland; lateral rectus
+
+@ long-posterior-ciliary-arteries
+d.pt Ramos da artéria oftálmica que entram no bulbo do olho e correm nos meridianos horizontais, medial e lateral.
+d.en Branches of the ophthalmic artery that enter the eyeball and run in the horizontal meridians, medial and lateral.
+f.pt Irrigam a corioide e as estruturas anteriores do olho.
+f.en Supply the choroid and the anterior structures of the eye.
+r branch-of: ophthalmic-artery
+s SP:NBK542332; GR:571
+k horizontal planes
+
+# Face and jaws
+@ submental-artery
+d.pt Maior dos ramos cervicais da artéria facial. Segue para a frente sobre o músculo milo-hióideo.
+d.en Largest of the cervical branches of the facial artery. It runs forward on the mylohyoid muscle.
+f.pt Irriga o ventre anterior do digástrico, o milo-hióideo e parte do platisma.
+f.en Supplies the anterior belly of the digastric, the mylohyoid and part of the platysma.
+r branch-of: facial-artery | superior: mylohyoid-muscle
+s SP:NBK493209; SP:NBK544352; GR:555
+k 1st major branch
+
+@ superior-labial-artery
+d.pt Ramo da artéria facial para o lábio superior.
+d.en Branch of the facial artery for the upper lip.
+f.pt Irriga o lábio superior e, por ramos terminais, a parte anterior do septo e o assoalho do nariz.
+f.en Supplies the upper lip and, through terminal branches, the anterior septum and the floor of the nose.
+c.pt Participa do plexo de Kiesselbach, na parte anterior do septo nasal.
+c.en It contributes to the Kiesselbach plexus, in the anterior nasal septum.
+r branch-of: facial-artery
+s SP:NBK532870; SP:NBK546631; SP:NBK541117; GR:555-556
+k kiesselbach plexus; nasal floor
+
+@ inferior-labial-artery
+d.pt Ramo da artéria facial que percorre o lábio inferior.
+d.en Branch of the facial artery that runs through the lower lip.
+f.pt Irriga o lábio inferior e se une à artéria do outro lado e ao ramo mentual da alveolar inferior.
+f.en Supplies the lower lip and joins the artery of the other side and the mental branch of the inferior alveolar artery.
+r branch-of: facial-artery | adjacent: mental-branch-of-inferior-alveolar-artery
+s SP:NBK546631; GR:555
+k contralateral; traverse the lower lip
+
+@ angular-artery
+d.pt Parte terminal da artéria facial. Sobe pelo lado do nariz até o ângulo medial da órbita.
+d.en Terminal part of the facial artery. It ascends along the side of the nose to the medial angle of the orbit.
+f.pt Irriga o lado do nariz e se une a ramos da artéria oftálmica.
+f.en Supplies the side of the nose and joins branches of the ophthalmic artery.
+r continues-from: facial-artery
+s GR:556; SP:NBK546681; SP:NBK541031
+k side of the nose; ophthalmic
+
+@ transverse-facial-artery
+d.pt Ramo da artéria temporal superficial que segue para a frente entre o arco zigomático e o ducto parotídeo.
+d.en Branch of the superficial temporal artery that runs forward between the zygomatic arch and the parotid duct.
+f.pt Irriga a glândula parótida, o ducto parotídeo e o músculo masseter.
+f.en Supplies the parotid gland, the parotid duct and the masseter muscle.
+r branch-of: superficial-temporal-artery | inferior: parotid-duct
+s SP:NBK534225; SP:NBK538325; SP:NBK540999; GR:558
+k zygoma
+
+@ posterior-superior-alveolar-artery
+d.pt Ramo da artéria maxilar para a parte posterior da maxila.
+d.en Branch of the maxillary artery for the posterior part of the maxilla.
+f.pt Irriga os molares e pré-molares superiores, a gengiva vizinha e parte do seio maxilar.
+f.en Supplies the maxillary molars and premolars, the adjacent gingiva and part of the maxillary sinus.
+r branch-of: maxillary-artery
+s SP:NBK542301; SP:NBK538527; SP:NBK513272; GR:561
+k maxillary sinus
+
+@ infra-orbital-artery
+d.pt Ramo da artéria maxilar que passa pela fissura orbital inferior, percorre o canal infraorbital e chega à face.
+d.en Branch of the maxillary artery that passes through the inferior orbital fissure, runs in the infra-orbital canal and reaches the face.
+f.pt Irriga os incisivos e caninos superiores, o seio maxilar e a pele abaixo da órbita.
+f.en Supplies the maxillary incisors and canines, the maxillary sinus and the skin below the orbit.
+r branch-of: maxillary-artery
+s SP:NBK542301; SP:NBK570590; SP:NBK513272; GR:562
+k infraorbital canal; anterior superior alveolar
+
+@ descending-palatine-artery
+d.pt Ramo da artéria maxilar que atravessa a fossa pterigopalatina e desce pelo canal palatino. Divide-se nas artérias palatinas maior e menores.
+d.en Branch of the maxillary artery that crosses the pterygopalatine fossa and descends in the palatine canal. It divides into the greater and lesser palatine arteries.
+f.pt Irriga o palato.
+f.en Supplies the palate.
+r branch-of: maxillary-artery | branches: greater-palatine-artery
+s SP:NBK544232; GR:562
+k pterygopalatine fossa; lesser palatine
+
+@ greater-palatine-artery
+d.pt Ramo da artéria palatina descendente que sai pelo forame palatino maior e corre para a frente no palato duro.
+d.en Branch of the descending palatine artery that emerges from the greater palatine foramen and runs forward on the hard palate.
+f.pt Irriga o palato duro e a gengiva. Une-se à artéria esfenopalatina no septo nasal.
+f.en Supplies the hard palate and the gingiva. It joins the sphenopalatine artery on the nasal septum.
+s SP:NBK544232; SP:NBK541117; SP:NBK542301; GR:562
+k greater palatine
+
+@ ascending-pharyngeal-artery
+d.pt Menor ramo da artéria carótida externa. Nasce na face posterior do vaso e sobe entre a carótida interna e a parede da faringe.
+d.en Smallest branch of the external carotid artery. It arises from the back of the vessel and ascends between the internal carotid artery and the wall of the pharynx.
+f.pt Irriga a faringe e os músculos pré-vertebrais.
+f.en Supplies the pharynx and the prevertebral muscles.
+r branch-of: external-carotid-artery | lateral: internal-carotid-artery
+s GR:557; SP:NBK554398; SP:NBK507722
+k smallest
+
+# Neck and upper limb
+@ costocervical-trunk
+d.pt Tronco que nasce na parte posterior da artéria subclávia, junto ao músculo escaleno anterior.
+d.en Trunk that arises from the back of the subclavian artery, next to the scalenus anterior muscle.
+f.pt Divide-se nas artérias intercostal suprema e cervical profunda.
+f.en Divides into the supreme intercostal and deep cervical arteries.
+r branch-of: subclavian-artery | anterior: scalenus-anterior-muscle
+s SP:NBK556020; GR:585
+k posterior surface
+
+@ transverse-cervical-artery
+d.pt Ramo do tronco tireocervical que cruza a parte lateral do pescoço em direção ao trapézio.
+d.en Branch of the thyrocervical trunk that crosses the lateral part of the neck toward the trapezius.
+f.pt Irriga o trapézio e os linfonodos supraclaviculares.
+f.en Supplies the trapezius and the supraclavicular nodes.
+r branch-of: thyrocervical-trunk
+s SP:NBK518994; SP:NBK544300; GR:582-583
+k supraclavicular nodes; trapezius
+
+@ subscapular-artery
+d.pt Maior ramo da artéria axilar. Desce junto à margem inferior do músculo subescapular e se divide nas artérias circunflexa da escápula e toracodorsal.
+d.en Largest branch of the axillary artery. It descends along the lower border of the subscapularis muscle and divides into the circumflex scapular and thoracodorsal arteries.
+f.pt Irriga o músculo subescapular até o ângulo inferior da escápula.
+f.en Supplies the subscapularis muscle as far as the inferior angle of the scapula.
+r branch-of: axillary-artery | branches: circumflex-scapular-artery, thoracodorsal-artery
+s SP:NBK507841; SP:NBK542225; SP:NBK538319; GR:588
+k largest branch; lower border
+
+@ circumflex-scapular-artery
+d.pt Ramo da artéria subescapular que contorna a margem lateral da escápula, entre os músculos subescapular e redondo menor.
+d.en Branch of the subscapular artery that curves around the lateral border of the scapula, between the subscapularis and teres minor muscles.
+f.pt Irriga os músculos da face posterior da escápula e participa das anastomoses em volta dela.
+f.en Supplies the muscles on the back of the scapula and takes part in the anastomoses around it.
+r anterior: subscapularis-muscle | posterior: teres-minor-muscle
+s SP:NBK513324; SP:NBK538319; GR:588-589
+k lateral border of the scapula
+
+@ thoracodorsal-artery
+d.pt Continuação da artéria subescapular, que segue com o nervo toracodorsal até o latíssimo do dorso.
+d.en Continuation of the subscapular artery, which runs with the thoracodorsal nerve to the latissimus dorsi.
+f.pt Irriga o latíssimo do dorso e, por um ramo, o serrátil anterior.
+f.en Supplies the latissimus dorsi and, through a branch, the serratus anterior.
+s SP:NBK448120; SP:NBK535396; GR:588-589
+k serratus anterior branch
+
+@ superior-ulnar-collateral-artery
+d.pt Ramo da artéria braquial que acompanha o nervo ulnar até a parte de trás do epicôndilo medial do úmero.
+d.en Branch of the brachial artery that accompanies the ulnar nerve to the back of the medial epicondyle of the humerus.
+f.pt Participa da rede arterial do cotovelo: une-se à recorrente ulnar posterior e à colateral ulnar inferior.
+f.en Takes part in the arterial network of the elbow: it joins the posterior ulnar recurrent and the inferior ulnar collateral arteries.
+r branch-of: brachial-artery | adjacent: ulnar-nerve
+s SP:NBK537145; SP:NBK546619; GR:591
+k posterior ulnar recurrent; medial epicondyle
+
+@ inferior-ulnar-collateral-artery
+d.pt Ramo da artéria braquial que nasce logo acima do cotovelo, à frente da parte inferior do úmero.
+d.en Branch of the brachial artery that arises just above the elbow, in front of the lower part of the humerus.
+f.pt Participa da rede arterial do cotovelo.
+f.en Takes part in the arterial network of the elbow.
+r branch-of: brachial-artery | posterior: humerus
+s SP:NBK537145; SP:NBK546619; GR:591
+k third branch of the brachial artery
+
+@ radial-collateral-artery
+d.pt Ramo da artéria braquial profunda que passa à frente do septo intermuscular lateral.
+d.en Branch of the deep brachial artery that passes in front of the lateral intermuscular septum.
+f.pt Une-se à artéria recorrente radial na altura do epicôndilo lateral.
+f.en Joins the radial recurrent artery at the level of the lateral epicondyle.
+s SP:NBK542225; SP:NBK538494
+k radial recurrent artery; lateral humeral epicondyle
+
+@ middle-collateral-artery
+d.pt Ramo da artéria braquial profunda que desce na cabeça medial do tríceps braquial.
+d.en Branch of the deep brachial artery that descends in the medial head of the triceps brachii.
+f.pt Une-se à artéria interóssea recorrente atrás do cotovelo.
+f.en Joins the recurrent interosseous artery behind the elbow.
+s SP:NBK542225; SP:NBK537145
+k interosseous recurrent artery; medial head
+
+@ common-palmar-digital-arteries
+d.pt Três ramos do arco palmar superficial que atravessam a palma até as comissuras dos dedos.
+d.en Three branches of the superficial palmar arch that cross the palm to the webs of the fingers.
+f.pt Cada uma se divide em duas artérias digitais palmares próprias.
+f.en Each divides into two proper palmar digital arteries.
+r branch-of: superficial-palmar-arch | branches: proper-palmar-digital-arteries
+s SP:NBK545377; SP:NBK534772; SP:NBK539810
+k 3 common palmar digital arteries; webspace
+
+@ proper-palmar-digital-arteries
+d.pt Artérias que correm uma de cada lado dos dedos da mão.
+d.en Arteries that run one on each side of the fingers.
+f.pt Irrigam os dedos.
+f.en Supply the fingers.
+s SP:NBK534769; SP:NBK545377; SP:NBK539810
+k either side of each finger
+
+# Trunk and pelvis
+@ subcostal-artery
+d.pt Artéria que nasce da aorta torácica e corre abaixo da décima segunda costela, no trajeto das últimas intercostais.
+d.en Artery that arises from the thoracic aorta and runs below the twelfth rib, in the course of the last intercostal arteries.
+f.pt Irriga a parede do abdome e contribui para o diafragma.
+f.en Supplies the abdominal wall and contributes to the diaphragm.
+r branch-of: thoracic-aorta
+s SP:NBK459392; SP:NBK519558; GR:600-601
+k diaphragm
+
+@ inferior-pancreaticoduodenal-artery
+d.pt Primeiro ramo da artéria mesentérica superior. Divide-se em ramos anterior e posterior.
+d.en First branch of the superior mesenteric artery. It divides into anterior and posterior branches.
+f.pt Irriga a cabeça do pâncreas e o duodeno e liga, com a pancreaticoduodenal superior, a mesentérica superior ao tronco celíaco.
+f.en Supplies the head of the pancreas and the duodenum and, with the superior pancreaticoduodenal artery, links the superior mesenteric artery to the coeliac trunk.
+r branch-of: superior-mesenteric-artery | branches: anterior-inferior-pancreaticoduodenal-artery
+s SP:NBK519560; SP:NBK459241; GR:607
+k head of the pancreas; 1st branch
+
+@ median-sacral-artery
+d.pt Ramo fino da bifurcação da aorta abdominal, que desce na linha mediana sobre o sacro.
+d.en Slender branch of the bifurcation of the abdominal aorta that descends in the midline over the sacrum.
+f.pt Irriga o sacro e se une às artérias sacrais laterais.
+f.en Supplies the sacrum and joins the lateral sacral arteries.
+r branch-of: abdominal-aorta | posterior: sacrum
+s SP:NBK544319; GR:613
+k bifurcation; sacrum
+
+@ iliolumbar-artery
+d.pt Ramo da divisão posterior da artéria ilíaca interna que sobe pela face medial do ílio.
+d.en Branch of the posterior division of the internal iliac artery that ascends along the medial aspect of the ilium.
+f.pt Irriga a parte superior do ílio e as últimas vértebras lombares.
+f.en Supplies the upper part of the ilium and the lower lumbar vertebrae.
+v.pt Pode nascer diretamente do tronco da ilíaca interna.
+v.en It may arise directly from the trunk of the internal iliac artery.
+r branch-of: internal-iliac-artery
+s SP:NBK544319; SP:NBK537311
+k lower lumbar vertebrae; posterior division
+
+@ dorsal-artery-of-penis
+d.pt Ramo terminal da artéria pudenda interna. Passa entre a sínfise púbica e a membrana do períneo e corre no dorso do pênis, entre a veia dorsal e o nervo dorsal.
+d.en Terminal branch of the internal pudendal artery. It passes between the pubic symphysis and the perineal membrane and runs on the dorsum of the penis, between the dorsal vein and the dorsal nerve.
+f.pt Irriga a glande e o prepúcio.
+f.en Supplies the glans and the prepuce.
+r branch-of: internal-pudendal-artery | medial: deep-dorsal-vein-of-penis
+s SP:NBK542289; SP:NBK525966; GR:619-620
+k glans; terminal branch
+
+@ deep-artery-of-penis
+d.pt Ramo da artéria pudenda interna que atravessa a membrana do períneo e corre no centro do corpo cavernoso.
+d.en Branch of the internal pudendal artery that pierces the perineal membrane and runs in the centre of the corpus cavernosum.
+f.pt Irriga o tecido erétil do corpo cavernoso, por meio das artérias helicinas.
+f.en Supplies the erectile tissue of the corpus cavernosum, through the helicine arteries.
+r branch-of: internal-pudendal-artery | passes-through: corpus-cavernosum-of-penis
+s SP:NBK542289; SP:NBK482236
+k helicine arteries; erectile tissue
+
+# Lower limb
+@ superficial-epigastric-artery
+d.pt Ramo da artéria femoral que nasce cerca de 1 cm abaixo do ligamento inguinal, atravessa a fáscia cribriforme e sobe em direção ao umbigo.
+d.en Branch of the femoral artery that arises about 1 cm below the inguinal ligament, pierces the cribriform fascia and ascends toward the umbilicus.
+f.pt Irriga a tela subcutânea da parte inferior da parede anterior do abdome.
+f.en Supplies the superficial fascia of the lower anterior abdominal wall.
+c.pt Procura-se preservá-la na inserção de trocartes, na correção de hérnias e em retalhos do abdome.
+c.en Its preservation is sought in trocar placement, hernia repair and abdominal flaps.
+r branch-of: femoral-artery
+s SP:NBK537156; GR:629
+k trocar placement; hernia repair
+
+@ perforating-femoral-arteries
+d.pt Ramos da artéria femoral profunda que atravessam o adutor magno e chegam à parte posterior da coxa.
+d.en Branches of the deep femoral artery that pierce the adductor magnus and reach the back of the thigh.
+f.pt Irrigam os músculos posteriores da coxa.
+f.en Supply the posterior thigh muscles.
+m.pt No modelo de origem, os ramos contornam o fêmur pela frente, entre o osso e o vasto intermédio. Na exploração interna da coxa, o atlas os levou para trás do osso, junto da linha áspera, onde atravessam o adutor magno, como descreve Gray (1918, p. 631). A altura de cada um é a do modelo; o ponto exato em que atravessa o músculo é aproximado. A vista do corpo mostra a posição do modelo.
+m.en In the source model, the branches go round the front of the femur, between the bone and the vastus intermedius. In the internal exploration of the thigh, the atlas moved them behind the bone, close to the linea aspera, where they pierce the adductor magnus, as Gray describes (1918, p. 631). The level of each is that of the model; the exact point at which it pierces the muscle is approximate. The view of the body shows the position of the model.
+r branch-of: deep-femoral-artery | passes-through: adductor-magnus
+s SP:NBK544319; SP:NBK538262; GR:631
+k profunda femoris
+
+@ descending-branch-of-lateral-circumflex-femoral-artery
+d.pt Ramo que desce junto ao músculo vasto lateral até o joelho.
+d.en Branch that descends next to the vastus lateralis muscle to the knee.
+f.pt Une-se à artéria superior lateral do joelho e participa da rede arterial do joelho.
+f.en Joins the superior lateral genicular artery and takes part in the arterial network of the knee.
+r lateral: vastus-lateralis-muscle
+s SP:NBK546684; SP:NBK544319; GR:630
+k superior lateral genicular
+
+@ superior-lateral-genicular-artery
+d.pt Ramo da artéria poplítea que contorna o fêmur acima do côndilo lateral.
+d.en Branch of the popliteal artery that curves around the femur above the lateral condyle.
+f.pt Participa da rede arterial em volta da patela e se une ao ramo descendente da circunflexa femoral lateral.
+f.en Takes part in the arterial network around the patella and joins the descending branch of the lateral circumflex femoral artery.
+r branch-of: popliteal-artery
+s SP:NBK537024; SP:NBK544319; GR:633-634
+k patellar anastomosis
+
+@ superior-medial-genicular-artery
+d.pt Ramo da artéria poplítea que contorna o fêmur acima do côndilo medial.
+d.en Branch of the popliteal artery that curves around the femur above the medial condyle.
+f.pt Participa da rede arterial em volta da patela.
+f.en Takes part in the arterial network around the patella.
+r branch-of: popliteal-artery
+s SP:NBK537024; SP:NBK544319; GR:633-634
+k patellar anastomosis
+
+@ middle-genicular-artery
+d.pt Ramo pequeno da artéria poplítea que atravessa o ligamento poplíteo oblíquo.
+d.en Small branch of the popliteal artery that pierces the oblique popliteal ligament.
+f.pt Irriga os ligamentos do interior do joelho e a membrana sinovial.
+f.en Supplies the ligaments inside the knee and the synovial membrane.
+r branch-of: popliteal-artery | passes-through: oblique-popliteal-ligament
+s SP:NBK537024; GR:633
+k small
+
+@ inferior-lateral-genicular-artery
+d.pt Ramo da artéria poplítea que passa acima da cabeça da fíbula até a frente do joelho.
+d.en Branch of the popliteal artery that passes above the head of the fibula to the front of the knee.
+f.pt Participa da rede arterial em volta da patela.
+f.en Takes part in the arterial network around the patella.
+r branch-of: popliteal-artery | inferior: fibula
+s SP:NBK537024; SP:NBK544319; GR:633-634
+k patellar anastomosis
+
+@ inferior-medial-genicular-artery
+d.pt Ramo da artéria poplítea que passa abaixo do côndilo medial da tíbia, sob o ligamento colateral tibial.
+d.en Branch of the popliteal artery that passes below the medial condyle of the tibia, beneath the tibial collateral ligament.
+f.pt Participa da rede arterial em volta da patela.
+f.en Takes part in the arterial network around the patella.
+r branch-of: popliteal-artery
+s SP:NBK537024; SP:NBK544319; GR:633-634
+k patellar anastomosis
+
+@ medial-plantar-artery
+d.pt Ramo terminal da artéria tibial posterior, o menor dos dois, que segue pelo lado medial da planta do pé.
+d.en Terminal branch of the posterior tibial artery, the smaller of the two, which runs along the medial side of the sole of the foot.
+f.pt Irriga o lado medial da planta e a face plantar dos ossos cuneiformes.
+f.en Supplies the medial side of the sole and the plantar surface of the cuneiform bones.
+r branch-of: posterior-tibial-artery
+s SP:NBK547675; SP:NBK544319; GR:638
+k smaller
+
+@ lateral-plantar-artery
+d.pt Ramo terminal da artéria tibial posterior, maior que a plantar medial. Cruza a planta em direção à base do quinto metatarsal e forma o arco plantar.
+d.en Terminal branch of the posterior tibial artery, larger than the medial plantar artery. It crosses the sole toward the base of the fifth metatarsal bone and forms the plantar arch.
+f.pt Irriga o cuboide e a parte lateral da planta e, pelo arco plantar, os dedos do pé.
+f.en Supplies the cuboid and the lateral part of the sole and, through the plantar arch, the toes.
+r branch-of: posterior-tibial-artery
+s SP:NBK544319; GR:638-639
+k plantar arch; much larger
+
+@ arcuate-artery
+d.pt Ramo da artéria dorsal do pé que cruza as bases dos metatarsais, de medial para lateral.
+d.en Branch of the dorsal artery of the foot that crosses the bases of the metatarsal bones, from medial to lateral.
+f.pt Dá origem à segunda, à terceira e à quarta artérias metatarsais dorsais.
+f.en Gives origin to the second, third and fourth dorsal metatarsal arteries.
+v.pt Pode faltar.
+v.en It may be absent.
+r branch-of: dorsalis-pedis-artery | branches: dorsal-metatarsal-arteries
+s SP:NBK560912; GR:638
+k absence of the arcuate artery

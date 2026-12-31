@@ -1,0 +1,306 @@
+# Brachial plexus
+@ roots-of-brachial-plexus
+d.pt Ramos anteriores dos nervos espinais C5 a T1, que dão origem ao plexo braquial.
+d.en Anterior rami of the spinal nerves C5 to T1, which give origin to the brachial plexus.
+f.pt Levam ao plexo as fibras motoras e sensitivas do membro superior.
+f.en Carry the motor and sensory fibres of the upper limb to the plexus.
+v.pt O plexo pode receber também um ramo de C4 ou de T2.
+v.en The plexus may also receive a branch from C4 or T2.
+r continues-as: superior-trunk-of-brachial-plexus, middle-trunk-of-brachial-plexus, inferior-trunk-of-brachial-plexus
+s SP:NBK531473; SP:NBK535397; SP:NBK532942; GR:930
+k anterior primary rami; second thoracic
+
+@ superior-trunk-of-brachial-plexus
+d.pt Tronco formado pela união das raízes C5 e C6. Dá origem aos nervos supraescapular e subclávio e se divide, na altura da clavícula, em divisões anterior e posterior.
+d.en Trunk formed by the union of the roots C5 and C6. It gives origin to the suprascapular and subclavian nerves and splits, at the level of the clavicle, into anterior and posterior divisions.
+f.pt Leva as fibras de C5 e C6 para o ombro e o braço.
+f.en Carries the C5 and C6 fibres to the shoulder and arm.
+c.pt A lesão por tração no parto causa a paralisia de Erb: braço aduzido e rodado medialmente, antebraço pronado.
+c.en Traction injury during delivery causes Erb palsy: the arm is adducted and medially rotated, and the forearm pronated.
+r branches: suprascapular-nerve
+s SP:NBK532942; SP:NBK507841; SP:NBK557701; SP:NBK441844; SP:NBK542218
+k erb palsy; adducted; pronated; clavicular level
+
+@ middle-trunk-of-brachial-plexus
+d.pt Continuação da raiz C7. Divide-se em divisões anterior, para o fascículo lateral, e posterior, para o fascículo posterior.
+d.en Continuation of the root C7. It splits into an anterior division, for the lateral cord, and a posterior division, for the posterior cord.
+f.pt Leva as fibras de C7 para o membro superior.
+f.en Carries the C7 fibres to the upper limb.
+s SP:NBK532942; SP:NBK531473; SP:NBK542218
+k continues the c7 root
+
+@ inferior-trunk-of-brachial-plexus
+d.pt Tronco formado pela união das raízes C8 e T1. Sua divisão anterior continua como fascículo medial.
+d.en Trunk formed by the union of the roots C8 and T1. Its anterior division continues as the medial cord.
+f.pt Leva as fibras de C8 e T1. Parte delas chega à mão pelo nervo ulnar.
+f.en Carries the C8 and T1 fibres. Part of them reach the hand through the ulnar nerve.
+c.pt A lesão causa a paralisia de Klumpke, com mão em garra e perda no território do nervo ulnar.
+c.en Injury causes Klumpke palsy, with a claw hand and loss in the territory of the ulnar nerve.
+s SP:NBK532942; SP:NBK507841; SP:NBK557701; SP:NBK499892; SP:NBK526056
+k klumpke; claw hand
+
+@ posterior-cord-of-brachial-plexus
+d.pt Fascículo formado pelas três divisões posteriores do plexo braquial, junto à artéria axilar.
+d.en Cord formed by the three posterior divisions of the brachial plexus, next to the axillary artery.
+f.pt Suas fibras inervam os músculos extensores do membro superior. Dá origem aos nervos subescapulares, axilar e radial.
+f.en Its fibres innervate the extensor muscles of the upper limb. It gives origin to the subscapular, axillary and radial nerves.
+r adjacent: axillary-artery
+s SP:NBK531473; SP:NBK532942; SP:NBK547723; SP:NBK482174
+k 3 posterior divisions; extensor compartments
+
+@ subclavian-nerve
+d.pt Ramo fino do tronco superior do plexo braquial.
+d.en Slender branch of the superior trunk of the brachial plexus.
+f.pt Inerva o músculo subclávio.
+f.en Innervates the subclavius muscle.
+r branch-of: superior-trunk-of-brachial-plexus
+s SP:NBK532942; SP:NBK482410
+
+@ superior-subscapular-nerve
+d.pt Ramo do fascículo posterior do plexo braquial, com fibras de C5 e C6. Entra na parte superior do músculo subescapular.
+d.en Branch of the posterior cord of the brachial plexus, with fibres of C5 and C6. It enters the upper part of the subscapularis muscle.
+f.pt Inerva a parte superior do subescapular.
+f.en Innervates the upper part of the subscapularis.
+v.pt Com frequência é formado por dois ramos.
+v.en It is often formed by two branches.
+r branch-of: posterior-cord-of-brachial-plexus
+s SP:NBK547723; GR:934
+k two branches
+
+@ inferior-subscapular-nerve
+d.pt Ramo do fascículo posterior do plexo braquial que termina no músculo redondo maior.
+d.en Branch of the posterior cord of the brachial plexus that ends in the teres major muscle.
+f.pt Inerva a parte inferior do subescapular e o redondo maior.
+f.en Innervates the lower part of the subscapularis and the teres major.
+v.pt O redondo maior às vezes recebe um ramo separado.
+v.en The teres major sometimes receives a separate branch.
+r branch-of: posterior-cord-of-brachial-plexus
+s GR:934; SP:NBK532942
+k separate branch
+
+# Skin of the upper limb
+@ lateral-antebrachial-cutaneous-nerve
+d.pt Parte terminal do nervo musculocutâneo. Atravessa a fáscia lateralmente ao tendão do bíceps e desce junto à veia cefálica.
+d.en Terminal part of the musculocutaneous nerve. It pierces the fascia lateral to the biceps tendon and descends close to the cephalic vein.
+f.pt Dá sensibilidade à pele da face lateral do antebraço, do cotovelo ao punho.
+f.en Provides sensation to the skin of the lateral forearm, from the elbow to the wrist.
+c.pt Pela proximidade com a veia cefálica, pode ser lesado na punção venosa.
+c.en Because it is close to the cephalic vein, it may be injured during venipuncture.
+r continues-from: musculocutaneous-nerve | adjacent: cephalic-vein
+s SP:NBK554514; SP:NBK545249; SP:NBK534199; SP:NBK526056
+k venipuncture; biceps tendon
+
+@ superior-lateral-brachial-cutaneous-nerve
+d.pt Ramo cutâneo do ramo posterior do nervo axilar.
+d.en Cutaneous branch of the posterior branch of the axillary nerve.
+f.pt Dá sensibilidade à pele sobre a parte inferior do deltoide.
+f.en Provides sensation to the skin over the lower part of the deltoid.
+r branch-of: axillary-nerve
+s SP:NBK537324; SP:NBK538136; SP:NBK547735
+k distal 2 3 of the posterior deltoid
+
+@ inferior-lateral-brachial-cutaneous-nerve
+d.pt Ramo cutâneo do nervo radial, que nasce no sulco do nervo radial.
+d.en Cutaneous branch of the radial nerve, which arises in the radial sulcus.
+f.pt Dá sensibilidade à parte inferior e lateral do braço.
+f.en Provides sensation to the inferolateral arm.
+r branch-of: radial-nerve
+s SP:NBK545249; SP:NBK534840; SP:NBK547735
+k inferolateral arm; radial sulcus
+
+@ posterior-antebrachial-cutaneous-nerve
+d.pt Ramo cutâneo do nervo radial, que nasce no sulco do nervo radial.
+d.en Cutaneous branch of the radial nerve, which arises in the radial sulcus.
+f.pt Dá sensibilidade à face posterior do antebraço.
+f.en Provides sensation to the posterior forearm.
+r branch-of: radial-nerve
+s SP:NBK545249; SP:NBK547735; SP:NBK534840
+k posterior forearm; radial sulcus
+
+@ medial-brachial-cutaneous-nerve
+d.pt Ramo do fascículo medial do plexo braquial. Na axila, passa atrás da veia axilar e depois medial a ela.
+d.en Branch of the medial cord of the brachial plexus. In the axilla it passes behind the axillary vein and then medial to it.
+f.pt Dá sensibilidade à pele da face medial do braço.
+f.en Provides sensation to the skin of the medial side of the arm.
+v.pt O nervo intercostobraquial, quando grande, pode substituí-lo.
+v.en The intercostobrachial nerve, when large, may take its place.
+r anterior: axillary-vein
+s SP:NBK539829; GR:937
+k intercostobrachial
+
+@ dorsal-branch-of-ulnar-nerve
+d.pt Ramo sensitivo do nervo ulnar que nasce, em média, 5 cm acima do processo estiloide da ulna e segue superficial até o dorso da mão.
+d.en Sensory branch of the ulnar nerve that arises, on average, 5 cm above the styloid process of the ulna and runs superficially to the dorsum of the hand.
+f.pt Dá sensibilidade ao dorso da mão no lado ulnar.
+f.en Provides sensation to the dorsal surface of the ulnar side of the hand.
+r branch-of: ulnar-nerve
+s SP:NBK544247; SP:NBK526056
+k ulnar styloid process
+
+@ palmar-branch-of-ulnar-nerve
+d.pt Ramo cutâneo do nervo ulnar que nasce perto do meio do antebraço e desce sobre a artéria ulnar.
+d.en Cutaneous branch of the ulnar nerve that arises near the middle of the forearm and descends on the ulnar artery.
+f.pt Dá sensibilidade à pele da palma e filetes à artéria ulnar.
+f.en Provides sensation to the skin of the palm and gives filaments to the ulnar artery.
+r branch-of: ulnar-nerve | adjacent: ulnar-artery
+s GR:942; SP:NBK544247
+k middle of the forearm
+
+@ palmar-branch-of-median-nerve
+d.pt Ramo cutâneo do nervo mediano que nasce na parte inferior do antebraço, antes do túnel do carpo, e passa medial ao tendão do flexor radial do carpo.
+d.en Cutaneous branch of the median nerve that arises in the lower forearm, before the carpal tunnel, and lies medial to the flexor carpi radialis tendon.
+f.pt Dá sensibilidade à parte lateral da palma e à eminência tenar.
+f.en Provides sensation to the lateral palm and the thenar eminence.
+c.pt Na síndrome do túnel do carpo, a sensibilidade da eminência tenar fica preservada, porque este ramo não passa pelo túnel.
+c.en In carpal tunnel syndrome, sensation over the thenar eminence is spared, because this branch does not pass through the tunnel.
+r branch-of: median-nerve
+s SP:NBK545249; SP:NBK526056; GR:938; SP:NBK526110
+k spared; before the flexor retinaculum
+
+# Thigh and leg
+@ genital-branch-of-genitofemoral-nerve
+d.pt Ramo do nervo genitofemoral que entra no canal inguinal pelo anel inguinal profundo e, no homem, segue no funículo espermático.
+d.en Branch of the genitofemoral nerve that enters the inguinal canal through the deep inguinal ring and, in men, runs within the spermatic cord.
+f.pt Inerva o músculo cremaster e a pele do escroto. Na mulher, dá sensibilidade ao monte do púbis e aos lábios maiores.
+f.en Innervates the cremaster muscle and the skin of the scrotum. In women, it provides sensation to the mons pubis and labia majora.
+c.pt Participa do reflexo cremastérico.
+c.en It takes part in the cremasteric reflex.
+r branch-of: genitofemoral-nerve
+s SP:NBK430733; SP:NBK532304; SP:NBK557605; SP:NBK545137
+k cremasteric reflex; deep inguinal ring; labia majora
+
+@ femoral-branch-of-genitofemoral-nerve
+d.pt Ramo do nervo genitofemoral que desce sobre a artéria ilíaca externa, passa sob o ligamento inguinal e entra na bainha dos vasos femorais, lateral à artéria femoral.
+d.en Branch of the genitofemoral nerve that descends on the external iliac artery, passes beneath the inguinal ligament and enters the sheath of the femoral vessels, lateral to the femoral artery.
+f.pt Dá sensibilidade à pele da parte superior e anterior da coxa.
+f.en Provides sensation to the skin of the upper anterior thigh.
+m.pt No modelo, o ramo desce medial à artéria femoral. Pelas fontes, ele fica lateral a ela.
+m.en In the model, the branch descends medial to the femoral artery. According to the sources, it lies lateral to it.
+r branch-of: genitofemoral-nerve | medial: femoral-artery | adjacent: external-iliac-artery
+s GR:953; SP:NBK430733
+k upper segment of the anterior thigh
+
+@ anterior-branch-of-obturator-nerve
+d.pt Ramo do nervo obturatório para o compartimento medial da coxa.
+d.en Branch of the obturator nerve for the medial compartment of the thigh.
+f.pt Inerva o grácil, o adutor longo e o adutor curto. Dá sensibilidade à articulação do quadril e à face medial da coxa.
+f.en Innervates the gracilis, adductor longus and adductor brevis. Provides sensation to the hip joint and the medial thigh.
+r branch-of: obturator-nerve | anterior: adductor-longus | posterior: adductor-brevis
+s SP:NBK534775; SP:NBK526019; SP:NBK551640
+k sensation to the hip joint
+
+@ posterior-branch-of-obturator-nerve
+d.pt Ramo do nervo obturatório que passa entre os músculos adutor curto e adutor magno.
+d.en Branch of the obturator nerve that runs between the adductor brevis and the adductor magnus muscles.
+f.pt Inerva o obturador externo e parte do adutor magno. Dá sensibilidade à parte posterior do joelho.
+f.en Innervates the obturator externus and part of the adductor magnus. Provides sensation to the posterior knee.
+r branch-of: obturator-nerve| anterior: adductor-brevis | posterior: adductor-magnus
+s SP:NBK551640; SP:NBK534775; SP:NBK589636; SP:NBK532982
+k posterior knee
+
+@ infrapatellar-branch-of-saphenous-nerve
+d.pt Ramo do nervo safeno que atravessa o sartório e a fáscia lata e segue para a frente, abaixo da patela.
+d.en Branch of the saphenous nerve that pierces the sartorius and the fascia lata and runs forward below the patella.
+f.pt Dá sensibilidade à parte medial e anteroinferior do joelho.
+f.en Provides sensation to the medial and anteroinferior aspect of the knee.
+c.pt Sua origem varia, o que pode trazer complicações em cirurgias da face anteromedial do joelho.
+c.en Its origin varies, which may cause complications in surgery on the anteromedial aspect of the knee.
+r branch-of: saphenous-nerve | passes-through: sartorius-muscle
+s GR:956; SP:NBK541045; SP:NBK537292
+k anteromedial aspect of the knee; variable
+
+@ nerve-to-quadratus-femoris-muscle
+d.pt Ramo do plexo sacral, com fibras de L4 a S1.
+d.en Branch of the sacral plexus, with fibres of L4 to S1.
+f.pt Inerva os músculos quadrado femoral e gêmeo inferior.
+f.en Innervates the quadratus femoris and inferior gemellus muscles.
+r branch-of: sacral-plexus
+s SP:NBK539878; SP:NBK532982
+
+@ nerve-to-piriformis-muscle
+d.pt Ramo do plexo sacral, com fibras de S1 e S2.
+d.en Branch of the sacral plexus, with fibres of S1 and S2.
+f.pt Inerva o músculo piriforme.
+f.en Innervates the piriformis muscle.
+r branch-of: sacral-plexus
+s SP:NBK563189; SP:NBK519524
+
+@ medial-sural-cutaneous-nerve
+d.pt Ramo cutâneo do nervo tibial. Une-se ao ramo que vem do nervo fibular comum e forma o nervo sural, no terço distal da panturrilha.
+d.en Cutaneous branch of the tibial nerve. It joins the branch from the common fibular nerve to form the sural nerve, in the distal third of the calf.
+f.pt Dá sensibilidade à face posterolateral da perna.
+f.en Provides sensation to the posterolateral leg.
+r branch-of: tibial-nerve | continues-as: sural-nerve
+s SP:NBK546638; SP:NBK537028; GR:962
+k distal third of the calf; posterolateral leg
+
+@ medial-dorsal-cutaneous-nerve-of-foot
+d.pt Ramo do nervo fibular superficial que passa à frente do tornozelo e se divide em dois ramos digitais dorsais.
+d.en Branch of the superficial fibular nerve that passes in front of the ankle and divides into two dorsal digital branches.
+f.pt Dá sensibilidade à face medial do hálux e aos lados vizinhos do segundo e do terceiro dedos.
+f.en Provides sensation to the medial side of the great toe and to the adjacent sides of the second and third toes.
+c.pt Está em risco na artroscopia e na artrotomia anteriores do tornozelo.
+c.en It is at risk during anterior ankle arthroscopy and arthrotomy.
+r branch-of: superficial-fibular-nerve | posterior: ankle-joint
+s GR:966; SP:NBK545158; SP:NBK534793
+k arthroscopy; great toe
+
+@ intermediate-dorsal-cutaneous-nerve-of-foot
+d.pt Ramo do nervo fibular superficial para o dorso do pé.
+d.en Branch of the superficial fibular nerve for the dorsum of the foot.
+f.pt Dá sensibilidade ao dorso do pé.
+f.en Provides sensation to the dorsal foot.
+c.pt Está em risco quando passa perto da margem anterior da fíbula, nos acessos ao tornozelo.
+c.en It is at risk where it passes near the anterior border of the fibula, in approaches to the ankle.
+r branch-of: superficial-fibular-nerve
+s SP:NBK545158; SP:NBK534793; SP:NBK541086
+k highly at risk; anterior border
+
+# Cranial nerve roots
+@ vestibular-nerve
+d.pt Parte do nervo vestibulococlear que vem dos ductos semicirculares, do utrículo e do sáculo.
+d.en Part of the vestibulocochlear nerve that comes from the semicircular ducts, the utricle and the saccule.
+f.pt Conduz o equilíbrio até os núcleos vestibulares.
+f.en Carries balance to the vestibular nuclei.
+c.pt O schwannoma vestibular cresce para o ângulo pontocerebelar.
+c.en Vestibular schwannoma grows into the cerebellopontine angle.
+r continues-as: vestibulocochlear-nerve
+s SP:NBK560589; SP:NBK482497; SP:NBK545236; SP:NBK544297
+k cerebellopontine angle; utricle; saccule
+
+@ cochlear-nerve
+d.pt Parte do nervo vestibulococlear que vem do órgão espiral, na cóclea.
+d.en Part of the vestibulocochlear nerve that comes from the spiral organ, in the cochlea.
+f.pt Conduz a audição até os núcleos cocleares.
+f.en Carries hearing to the cochlear nuclei.
+r continues-as: vestibulocochlear-nerve
+s SP:NBK537359; SP:NBK544297; OS:16.3
+k organ of corti; cochlear nuclei; hearing
+
+@ sensory-root-of-trigeminal-nerve
+d.pt Raiz formada pelas fibras do gânglio trigeminal, que fica perto do ápice da parte petrosa do temporal. Passa abaixo do seio petroso superior e entra na ponte.
+d.en Root formed by the fibres of the trigeminal ganglion, which lies near the apex of the petrous part of the temporal bone. It passes below the superior petrosal sinus and enters the pons.
+f.pt Conduz a sensibilidade da face.
+f.en Carries the sensation of the face.
+r superior: superior-petrosal-sinus
+s GR:886; SP:NBK551696; OS:16.3; SP:NBK547681
+k superior petrosal sinus
+
+@ motor-root-of-trigeminal-nerve
+d.pt Raiz que sai da ponte e passa pelo gânglio trigeminal sem fazer sinapse. Une-se ao nervo mandibular no forame oval.
+d.en Root that leaves the pons and passes the trigeminal ganglion without synapsing. It joins the mandibular nerve at the foramen ovale.
+f.pt Inerva os músculos da mastigação.
+f.en Innervates the muscles of mastication.
+r continues-as: mandibular-nerve
+s SP:NBK538422; SP:NBK547712; SP:NBK507820; GR:886
+k foramen ovale; without synapsing; muscles of mastication
+
+@ ganglia-of-sympathetic-trunk
+d.pt Gânglios ligados em cadeia, da base do crânio ao cóccix, de cada lado da coluna vertebral. O cervical inferior costuma se fundir ao primeiro torácico e formar o gânglio cervicotorácico.
+d.en Ganglia linked in a chain, from the base of the skull to the coccyx, on each side of the vertebral column. The inferior cervical ganglion often fuses with the first thoracic to form the cervicothoracic ganglion.
+f.pt Neles as fibras simpáticas pré-ganglionares fazem sinapse.
+f.en Preganglionic sympathetic fibres synapse in them.
+c.pt A lesão do gânglio cervicotorácico, ou estrelado, pode causar a síndrome de Horner.
+c.en Injury to the cervicothoracic, or stellate, ganglion can cause Horner syndrome.
+s GR:975-976; SP:NBK539807; SP:NBK557516; SP:NBK534817
+k horner syndrome; stellate ganglion; fusion

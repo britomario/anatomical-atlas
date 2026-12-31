@@ -1,0 +1,368 @@
+@ temporomandibular-j
+d.pt Articulação sinovial entre a cabeça da mandíbula e a fossa mandibular do temporal, dividida em dois compartimentos por um disco articular bicôncavo.
+d.en Synovial joint between the head of the mandible and the mandibular fossa of the temporal bone, divided into two compartments by a biconcave articular disc.
+f.pt Permite abrir, fechar, projetar e lateralizar a mandíbula.
+f.en Allows the mandible to open, close, protrude and move from side to side.
+n.pt Ramos do nervo mandibular: auriculotemporal e massetérico.
+n.en Branches of the mandibular nerve: auriculotemporal and masseteric.
+c.pt A dor de origem articular pode vir acompanhada de ruídos na articulação.
+c.en Pain originating from the joint may be associated with joint sounds.
+r articulates-with: mandible, temporal-b | attached-to: lateral-pterygoid-m
+s SP:NBK538486; SP:NBK549799; OS:9.6
+k superior and inferior compartments; articular sounds
+
+@ intervertebral-symphysis
+d.pt Une os corpos de vértebras vizinhas por um disco intervertebral, com núcleo pulposo gelatinoso no centro e anel fibroso em volta. Não há disco entre o atlas e o áxis.
+d.en Joins the bodies of adjacent vertebrae through an intervertebral disc, with a gelatinous nucleus pulposus in the centre and an anulus fibrosus around it. There is no disc between the atlas and the axis.
+f.pt Absorve cargas de compressão e permite movimento entre as vértebras. Os discos somam cerca de 25% do comprimento da coluna.
+f.en Resists compressive forces and allows movement between vertebrae. The discs make up about 25% of the length of the column.
+c.pt Na hérnia de disco, o núcleo pulposo se projeta pelo anel fibroso e pode comprimir um nervo espinal ou a medula.
+c.en In disc herniation, the nucleus pulposus protrudes through the anulus fibrosus and may compress a spinal nerve or the spinal cord.
+r articulates-with: cervical-vertebrae, thoracic-vertebrae, lumbar-vertebrae | anterior: anterior-longitudinal-l | posterior: posterior-longitudinal-l
+s SP:NBK470583; SP:NBK525969; OS:7.3; SP:NBK560691
+k herniated disc; no disc exists between
+
+@ anterior-longitudinal-l
+d.pt Faixa que percorre a face anterior de toda a coluna vertebral.
+d.en Band that runs along the anterior side of the entire vertebral column.
+f.pt Une os corpos vertebrais e resiste à inclinação excessiva para trás.
+f.en Unites the vertebral bodies and resists excess backward bending.
+r attached-to: cervical-vertebrae, thoracic-vertebrae, lumbar-vertebrae
+s OS:7.3; GR:287
+k whiplash
+
+@ posterior-longitudinal-l
+d.pt Faixa situada dentro do canal vertebral, sobre a face posterior dos corpos vertebrais, à frente da medula espinal. Vai do áxis ao sacro.
+d.en Band within the vertebral canal, on the posterior side of the vertebral bodies, in front of the spinal cord. It extends from the axis to the sacrum.
+f.pt Une os corpos vertebrais e resiste à flexão excessiva da coluna.
+f.en Unites the vertebral bodies and resists excessive flexion of the column.
+c.pt A ossificação deste ligamento pode estreitar o canal vertebral e comprimir a medula.
+c.en Ossification of this ligament may narrow the vertebral canal and compress the spinal cord.
+r attached-to: axis, sacrum | posterior: spinal-cord
+s SP:NBK560691; OS:7.3; SP:NBK459200; GR:288
+k ossification
+
+@ ligamenta-flava
+d.pt Ligamentos amarelos, ricos em fibras elásticas, que unem as lâminas de vértebras vizinhas, atrás da medula espinal.
+d.en Yellow ligaments, rich in elastic fibres, that unite the laminae of adjacent vertebrae, behind the spinal cord.
+f.pt Cedem na flexão da coluna e ajudam o retorno à posição ereta.
+f.en Stretch as the column bends forward and help it return to the upright position.
+r anterior: spinal-cord
+s OS:7.3; GR:289
+k elastic fibers
+
+@ nuchal-l
+d.pt Expansão do ligamento supraespinal na região posterior do pescoço, da protuberância occipital externa ao processo espinhoso de C7.
+d.en Expansion of the supraspinous ligament in the back of the neck, from the external occipital protuberance to the spinous process of C7.
+f.pt Fixa músculos do pescoço e ajuda a sustentar a cabeça.
+f.en Gives attachment to neck muscles and helps to support the head.
+r attached-to: occipital-b, vertebra-prominens, trapezius-m
+s OS:7.3; SP:NBK541093; GR:290
+k back of the neck
+
+@ sternoclavicular-j
+d.pt Articulação sinovial em sela entre a clavícula e o manúbrio do esterno, com um disco articular. É a principal união óssea entre o membro superior e o esqueleto axial.
+d.en Saddle-shaped synovial joint between the clavicle and the manubrium of the sternum, with an articular disc. It is the primary skeletal connection between the upper limb and the axial skeleton.
+f.pt Permite elevar, abaixar, avançar e recuar o ombro.
+f.en Allows the shoulder to be raised, lowered and moved forwards and backwards.
+n.pt Nervo supraclavicular medial (C3, C4) e nervo subclávio (C5, C6).
+n.en Medial supraclavicular nerve (C3, C4) and nerve to the subclavius (C5, C6).
+c.pt As luxações são raras: 1% a 3% de todas as luxações.
+c.en Dislocations are rare: 1% to 3% of all dislocations.
+r articulates-with: clavicle, sternum, first-rib
+s SP:NBK537258; OS:8.1; GR:313-315
+k costoclavicular ligament
+
+@ acromioclavicular-j
+d.pt Articulação entre a extremidade lateral da clavícula e o acrômio da escápula.
+d.en Joint between the lateral end of the clavicle and the acromion of the scapula.
+f.pt Permite que a escápula acompanhe os movimentos do braço.
+f.en Lets the scapula follow the movements of the arm.
+c.pt O principal estabilizador é o ligamento coracoclavicular (conoide e trapezoide). As lesões desta articulação respondem por mais de 40% das lesões do ombro.
+c.en Its main stabiliser is the coracoclavicular ligament (conoid and trapezoid). Injuries of this joint account for more than 40% of all shoulder injuries.
+r articulates-with: clavicle, scapula | inferior: supraspinatus-m
+s SP:NBK499858; OS:8.1; GR:315-316
+k primary
+
+@ glenohumeral-j
+d.pt Articulação esferóidea entre a cabeça do úmero e a cavidade glenoidal, que é rasa e aprofundada pelo lábio glenoidal. O tendão da cabeça longa do bíceps continua com a parte superior do lábio.
+d.en Ball-and-socket joint between the head of the humerus and the glenoid cavity, which is shallow and deepened by the glenoid labrum. The tendon of the long head of the biceps is continuous with the upper labrum.
+f.pt É a articulação de maior amplitude do corpo: flete, estende, abduz, aduz e roda o braço.
+f.en The joint with the greatest range of motion in the body: flexes, extends, abducts, adducts and rotates the arm.
+n.pt Nervos axilar, supraescapular e peitoral lateral.
+n.en Axillary, suprascapular and lateral pectoral nerves.
+c.pt A luxação anterior responde por 96% dos casos. O nervo axilar corre junto à parte inferior da cápsula e pode ser lesado.
+c.en Anterior dislocation accounts for 96% of cases. The axillary nerve travels along the inferior capsule and may be injured.
+r innervated-by: axillary-n, suprascapular-n | articulates-with: humerus, scapula | superior: supraspinatus-m | anterior: subscapularis-m | posterior: infraspinatus-m, teres-minor-m | inferior: axillary-n
+s SP:NBK537018; OS:9.6; GR:317-321
+k anterior dislocation; greatest range of motion
+
+@ coraco-acromial-l
+d.pt Faixa triangular forte entre o processo coracoide e o acrômio, dois pontos da mesma escápula.
+d.en Strong triangular band between the coracoid process and the acromion, two points of the same scapula.
+f.pt Completa o arco coracoacromial, acima da cabeça do úmero.
+f.en Completes the coraco-acromial arch above the head of the humerus.
+r attached-to: scapula | inferior: supraspinatus-m
+s SP:NBK537018; GR:316
+k coracoacromial arch
+
+@ elbow-j
+d.pt Articulação sinovial composta, na qual o úmero encontra a ulna e o rádio e estes se encontram entre si. A parte entre a tróclea e a incisura troclear funciona como dobradiça.
+d.en Compound synovial joint in which the humerus meets the ulna and the radius and these meet each other. The part between the trochlea and the trochlear notch works as a hinge.
+f.pt Permite a flexão e a extensão do antebraço; a parte radioulnar, a pronação e a supinação.
+f.en Allows flexion and extension of the forearm; the radio-ulnar part, pronation and supination.
+n.pt Nervos musculocutâneo, mediano, radial e ulnar.
+n.en Musculocutaneous, median, radial and ulnar nerves.
+c.pt O nervo ulnar passa atrás do epicôndilo medial e corre risco nas abordagens medial e posterior.
+c.en The ulnar nerve passes behind the medial epicondyle and is at risk in medial and posterior approaches.
+r articulates-with: humerus, radius, ulna | posterior: triceps-brachii-m, ulnar-n | anterior: brachialis-m, median-n, brachial-a
+s SP:NBK532948; OS:9.6; GR:321-324
+k hinge
+
+@ ulnar-collateral-l
+d.pt Ligamento medial do cotovelo, do epicôndilo medial do úmero ao processo coronoide e ao olécrano da ulna. Tem feixes anterior, posterior e transverso.
+d.en Medial ligament of the elbow, from the medial epicondyle of the humerus to the coronoid process and the olecranon of the ulna. It has anterior, posterior and transverse bundles.
+f.pt É o principal estabilizador do cotovelo contra o estresse em valgo.
+f.en It is a primary stabiliser of the elbow against valgus stress.
+c.pt É lesado com frequência em atletas de arremesso.
+c.en It is often injured in throwing athletes.
+r attached-to: humerus, ulna
+s SP:NBK560907; SP:NBK532948; GR:321-323
+k valgus; pitchers
+
+@ radial-collateral-l
+d.pt Ligamento lateral do cotovelo, do epicôndilo lateral do úmero ao ligamento anular do rádio.
+d.en Lateral ligament of the elbow, from the lateral epicondyle of the humerus to the annular ligament of the radius.
+f.pt Com o ligamento anular e os demais do complexo lateral, resiste ao estresse em varo.
+f.en With the annular ligament and the rest of the lateral complex, resists varus stress.
+r attached-to: humerus, annular-ligament-of-radius
+s SP:NBK560907; SP:NBK532948; SP:NBK538494; GR:323
+k varus
+
+@ annular-ligament-of-radius
+d.pt Faixa forte que envolve a cabeça do rádio e se prende às margens anterior e posterior da incisura radial da ulna.
+d.en Strong band that surrounds the head of the radius and is attached to the anterior and posterior margins of the radial notch of the ulna.
+f.pt Mantém a cabeça do rádio junto à ulna enquanto ela gira na pronação e na supinação.
+f.en Holds the head of the radius against the ulna while it turns in pronation and supination.
+c.pt Em crianças pequenas, a tração do antebraço pode causar a subluxação da cabeça do rádio sob o ligamento.
+c.en In young children, a pull on the forearm may cause subluxation of the radial head from the ligament.
+r attached-to: ulna, radial-collateral-l | contains: radius
+s SP:NBK538494; SP:NBK551614; SP:NBK544512; GR:324-325
+k subluxation; children
+
+@ interosseous-membrane-of-forearm
+d.pt Lâmina fibrosa que une as margens interósseas do rádio e da ulna.
+d.en Fibrous sheet that unites the interosseous borders of the radius and the ulna.
+f.pt Mantém os dois ossos unidos e serve de origem a músculos profundos do antebraço.
+f.en Holds the two bones together and gives origin to deep muscles of the forearm.
+r attached-to: radius, ulna | anterior: flexor-pollicis-longus, flexor-digitorum-profundus
+s OS:8.2; SP:NBK547720; OS:9.2; GR:325-326
+k syndesmosis
+
+@ distal-radio-ulnar-j
+d.pt Articulação trocóidea entre a cabeça da ulna e a incisura ulnar do rádio, estabilizada pelo complexo da fibrocartilagem triangular.
+d.en Pivot joint between the head of the ulna and the ulnar notch of the radius, stabilised by the triangular fibrocartilage complex.
+f.pt Permite que o rádio gire em torno da ulna na pronação e na supinação.
+f.en Lets the radius rotate around the ulna in pronation and supination.
+n.pt Nervos interósseo anterior e interósseo posterior.
+n.en Anterior interosseous and posterior interosseous nerves.
+r articulates-with: radius, ulna
+s SP:NBK547720; GR:325-327
+k triangular fibrocartilage complex; pivot
+
+@ radiocarpal-j
+d.pt Articulação condilar entre a parte distal do rádio, com o disco articular, e os ossos escafoide, semilunar e piramidal.
+d.en Condyloid joint between the distal radius, with the articular disc, and the scaphoid, lunate and triquetrum.
+f.pt Flete, estende, abduz e aduz a mão.
+f.en Flexes, extends, abducts and adducts the hand.
+n.pt Ramos interósseo anterior do mediano, interósseo posterior do radial e profundo do ulnar.
+n.en Anterior interosseous branch of the median, posterior interosseous branch of the radial and deep branch of the ulnar nerve.
+r articulates-with: radius, scaphoid-b, lunate-b, triquetrum-b
+s SP:NBK534779; OS:9.6; GR:327-328
+k condyloid
+
+@ pubic-symphysis
+d.pt Articulação cartilagínea na linha mediana entre os dois ossos púbis, com um disco interpúbico de fibrocartilagem.
+d.en Cartilaginous joint in the midline between the two pubic bones, with a fibrocartilaginous interpubic disc.
+f.pt Une os ossos do quadril na frente e permite pequeno movimento.
+f.en Unites the hip bones in front and allows slight movement.
+r articulates-with: hip-b
+s SP:NBK538523; OS:8.3; GR:310-311
+k fibrocartilaginous; somewhat movable
+
+@ sacro-iliac-j
+d.pt Articulação sinovial entre o sacro e o ílio, reforçada pelos ligamentos sacroilíacos anterior, posterior e interósseo.
+d.en Synovial joint between the sacrum and the ilium, reinforced by the anterior, posterior and interosseous sacro-iliac ligaments.
+f.pt Transmite o peso do tronco aos membros inferiores; tem pouco movimento.
+f.en Transfers the weight of the trunk to the lower limbs; it has little movement.
+v.pt Articulações acessórias são descritas em 8% a 40% das peças dissecadas.
+v.en Accessory joints are reported in 8% to 40% of dissected specimens.
+r articulates-with: sacrum, hip-b | adjacent: sacrotuberous-l, sacrospinous-l
+s SP:NBK507801; SP:NBK538523; OS:8.3; GR:306-308
+k accessory joint; nutation
+
+@ sacrotuberous-l
+d.pt Ligamento plano e triangular que vai do sacro, do cóccix e do ílio ao túber isquiático.
+d.en Flat, triangular ligament from the sacrum, coccyx and ilium to the ischial tuberosity.
+f.pt Resiste à nutação do sacro e, com o ligamento sacroespinal, transforma as incisuras isquiáticas em forames.
+f.en Resists nutation of the sacrum and, with the sacrospinous ligament, turns the sciatic notches into foramina.
+r attached-to: sacrum, coccyx, hip-b | anterior: sacrospinous-l | posterior: gluteus-maximus-m
+s SP:NBK507801; OS:8.3; GR:309
+k nutation; sciatic notch
+
+@ sacrospinous-l
+d.pt Ligamento fino e triangular, da margem do sacro e do cóccix à espinha isquiática, à frente do ligamento sacrotuberal.
+d.en Thin, triangular ligament from the margin of the sacrum and coccyx to the ischial spine, in front of the sacrotuberous ligament.
+f.pt Separa os forames isquiáticos maior e menor e resiste à nutação do sacro.
+f.en Separates the greater and lesser sciatic foramina and opposes nutation of the sacrum.
+r attached-to: sacrum, coccyx, hip-b | anterior: coccygeus-m | posterior: sacrotuberous-l
+s SP:NBK507801; OS:8.3; GR:309-310
+k nutation
+
+@ hip-j
+d.pt Articulação esferóidea entre a cabeça do fêmur e o acetábulo, cuja profundidade, somada ao lábio do acetábulo, envolve quase toda a cabeça.
+d.en Ball-and-socket joint between the head of the femur and the acetabulum, whose depth, with the acetabular labrum, encompasses almost the entire head.
+f.pt Move a coxa em todos os planos e sustenta o peso do corpo.
+f.en Moves the thigh in all planes and supports the weight of the body.
+n.pt Nervos femoral, obturatório e glúteo superior.
+n.en Femoral, obturator and superior gluteal nerves.
+c.pt O ligamento iliofemoral, o mais forte do corpo, impede a hiperextensão.
+c.en The iliofemoral ligament, the strongest in the body, prevents hyperextension.
+r innervated-by: femoral-n, obturator-n, superior-gluteal-n | articulates-with: femur, hip-b | contains: ligament-of-head-of-femur, acetabular-labrum | anterior: iliopsoas-m | posterior: piriformis-m, obturator-internus, quadratus-femoris-m
+s SP:NBK470555; OS:9.6; GR:333-337
+k strongest ligament
+
+@ iliofemoral-l
+d.pt O ligamento mais forte do corpo, à frente da articulação do quadril. Vai da espinha ilíaca anteroinferior à linha intertrocantérica do fêmur, em forma de Y invertido.
+d.en Strongest ligament in the body, in front of the hip joint. It runs from the anterior inferior iliac spine to the intertrochanteric line of the femur, shaped like an inverted Y.
+f.pt Impede a hiperextensão do quadril.
+f.en Prevents hyperextension of the hip.
+r attached-to: hip-b, femur
+s SP:NBK470555; GR:334-335
+k strongest
+
+@ ligament-of-head-of-femur
+d.pt Ligamento intracapsular entre a incisura do acetábulo e a fóvea da cabeça do fêmur.
+d.en Intracapsular ligament between the acetabular notch and the fovea of the head of the femur.
+f.pt Conduz um pequeno ramo da artéria obturatória à cabeça do fêmur, que não é sua principal fonte de sangue.
+f.en Carries a small branch of the obturator artery to the head of the femur, which is not its primary source of blood.
+r attached-to: hip-b, femur | contains: obturator-a
+s SP:NBK470555; SP:NBK532982; GR:336
+k foveal artery
+
+@ knee-j
+d.pt A maior articulação do corpo, entre os côndilos do fêmur e da tíbia e entre a patela e o fêmur. A fíbula não participa. Dois meniscos amortecem o contato entre os ossos.
+d.en Largest joint of the body, between the condyles of the femur and tibia and between the patella and the femur. The fibula takes no part in it. Two menisci cushion the bones.
+f.pt Flete e estende a perna; com o joelho fletido, permite alguma rotação.
+f.en Flexes and extends the leg; when flexed, allows some rotation.
+c.pt A luxação do joelho pode lesar a artéria poplítea, que passa atrás da articulação.
+c.en Knee dislocation may injure the popliteal artery, which runs behind the joint.
+r articulates-with: femur, tibia, patella | contains: anterior-cruciate-l, posterior-cruciate-l, medial-meniscus, lateral-meniscus | posterior: popliteal-a, tibial-n, popliteus-m | anterior: quadriceps-femoris-m
+s SP:NBK500017; OS:9.6; GR:339-347
+k largest joint; dislocation
+
+@ anterior-cruciate-l
+d.pt Ligamento dentro do joelho, da área intercondilar anterior da tíbia ao côndilo lateral do fêmur. Tem feixes anteromedial e posterolateral.
+d.en Ligament inside the knee, from the anterior intercondylar area of the tibia to the lateral condyle of the femur. It has anteromedial and posterolateral bundles.
+f.pt Impede que a tíbia se desloque para a frente em relação ao fêmur e limita a rotação.
+f.en Prevents the tibia from sliding forwards on the femur and limits rotation.
+c.pt É rompido com frequência em lesões esportivas; o suprimento de sangue vem sobretudo da artéria média do joelho.
+c.en It is commonly torn in sports injuries; its blood supply comes mainly from the middle genicular artery.
+r attached-to: tibia, femur | posterior: posterior-cruciate-l | adjacent: lateral-meniscus
+s SP:NBK559233; SP:NBK500017; OS:9.6; GR:342
+k middle genicular; anteromedial
+
+@ posterior-cruciate-l
+d.pt Ligamento dentro do joelho, mais espesso e forte que o cruzado anterior. Vai da área intercondilar posterior da tíbia ao côndilo medial do fêmur.
+d.en Ligament inside the knee, thicker and stronger than the anterior cruciate. It runs from the posterior intercondylar area of the tibia to the medial condyle of the femur.
+f.pt Impede que a tíbia se desloque para trás em relação ao fêmur.
+f.en Prevents the tibia from moving backwards on the femur.
+c.pt Pode se romper por impacto na parte proximal da tíbia com o joelho fletido.
+c.en It may be torn by a posteriorly directed force to the proximal tibia with the knee flexed.
+r attached-to: tibia, femur | anterior: anterior-cruciate-l
+s SP:NBK535416; GR:342-343
+k flexed knee; posterior translation
+
+@ medial-meniscus
+d.pt Lâmina de fibrocartilagem em meia-lua entre os côndilos mediais do fêmur e da tíbia. Está presa ao ligamento colateral tibial, o que limita sua mobilidade.
+d.en Crescent-shaped fibrocartilage between the medial condyles of the femur and the tibia. It is attached to the tibial collateral ligament, which limits its mobility.
+f.pt Distribui a carga e estabiliza o joelho.
+f.en Distributes load and stabilises the knee.
+c.pt Por ser menos móvel, rompe-se com mais frequência que o menisco lateral.
+c.en Being less mobile, it is torn more often than the lateral meniscus.
+v.pt Há variantes em forma de disco ou de anel, incomuns neste menisco.
+v.en Discoid and ring-shaped variants exist but are uncommon in this meniscus.
+r attached-to: tibia, tibial-collateral-l | adjacent: anterior-cruciate-l, posterior-cruciate-l
+s SP:NBK537276; SP:NBK519494; GR:343-344
+k more mobile; crescent
+
+@ lateral-meniscus
+d.pt Lâmina de fibrocartilagem quase circular entre os côndilos laterais do fêmur e da tíbia. Não está presa ao ligamento colateral fibular.
+d.en Nearly circular fibrocartilage between the lateral condyles of the femur and the tibia. It has no attachment to the fibular collateral ligament.
+f.pt Distribui a carga e estabiliza o joelho; move-se mais que o menisco medial.
+f.en Distributes load and stabilises the knee; it moves more than the medial meniscus.
+r attached-to: tibia, popliteus-m | adjacent: anterior-cruciate-l | lateral: fibular-collateral-l
+s SP:NBK519494; SP:NBK526084; GR:344
+k more mobile
+
+@ tibial-collateral-l
+d.pt Ligamento medial do joelho, do epicôndilo medial do fêmur à parte medial da tíbia, com partes superficial e profunda. A parte profunda se prende ao menisco medial.
+d.en Medial ligament of the knee, from the medial epicondyle of the femur to the medial tibia, with superficial and deep parts. Its deep part is attached to the medial meniscus.
+f.pt É a principal contenção do joelho ao estresse em valgo.
+f.en It is the primary restraint of the knee to valgus stress.
+c.pt A frouxidão a 30° de flexão indica lesão da parte superficial; em extensão completa, sugere lesão mais extensa.
+c.en Laxity at 30° of flexion is consistent with injury to the superficial part; in full extension, it suggests more extensive disruption.
+r attached-to: femur, tibia, medial-meniscus
+s SP:NBK507780; SP:NBK519494; GR:341
+k primary restraint; valgus
+
+@ fibular-collateral-l
+d.pt Cordão fibroso arredondado do lado lateral do joelho, do côndilo lateral do fêmur à cabeça da fíbula, separado do menisco lateral.
+d.en Rounded fibrous cord on the lateral side of the knee, from the femur, at its lateral condyle, to the head of the fibula, not attached to the lateral meniscus.
+f.pt Resiste ao estresse em varo do joelho.
+f.en Resists varus stress on the knee.
+r attached-to: femur, fibula | lateral: biceps-femoris-m | medial: popliteus-m
+s SP:NBK519494; SP:NBK500017; GR:341
+k varus
+
+@ tibiofibular-syndesmosis
+d.pt União fibrosa entre as extremidades distais da tíbia e da fíbula, mantida pelos ligamentos tibiofibulares anterior e posterior e pela parte interóssea.
+d.en Fibrous union between the distal ends of the tibia and the fibula, held by the anterior and posterior tibiofibular ligaments and the interosseous ligament.
+f.pt Mantém o encaixe do tornozelo em torno do tálus.
+f.en Keeps the ankle mortise stable around the talus.
+c.pt As lesões desta sindesmose respondem por cerca de 5% a 10% das entorses do tornozelo.
+c.en Injuries of this syndesmosis account for about 5% to 10% of ankle sprains.
+r attached-to: tibia, fibula | inferior: talus
+s SP:NBK547655; SP:NBK545158; GR:348-349
+k ankle sprains; mortise
+
+@ ankle-j
+d.pt Articulação sinovial em dobradiça entre a tíbia, a fíbula e o tálus. O tálus, mais largo na frente, encaixa-se entre os maléolos.
+d.en Hinged synovial joint between the tibia, the fibula and the talus. The talus, wider in front, fits between the malleoli.
+f.pt Faz a flexão dorsal e a flexão plantar do pé; é mais estável em flexão dorsal.
+f.en Dorsiflexes and plantar flexes the foot; it is most stable in dorsiflexion.
+c.pt O ligamento talofibular anterior é o mais fraco dos três ligamentos laterais e o mais lesado nas entorses.
+c.en The anterior talofibular ligament is the weakest of the three lateral ligaments and the most frequently injured.
+r articulates-with: tibia, fibula, talus | anterior: tibialis-anterior-m, extensor-hallucis-longus, extensor-digitorum-longus | posterior: tibialis-posterior-m, flexor-digitorum-longus, posterior-tibial-a, tibial-n, flexor-hallucis-longus
+s SP:NBK545158; OS:9.6; GR:349-351
+k weakest; wedge
+
+@ medial-collateral-ligament-of-ankle
+d.pt Ligamento forte e triangular (deltoide) do maléolo medial ao navicular, ao calcâneo e ao tálus.
+d.en Strong, triangular (deltoid) ligament from the medial malleolus to the navicular, the calcaneus and the talus.
+f.pt É o principal estabilizador medial do tornozelo e resiste à eversão excessiva.
+f.en Main medial stabiliser of the ankle; it resists excessive eversion.
+r attached-to: tibia, navicular-b, calcaneus, talus | adjacent: tibialis-posterior-m, flexor-digitorum-longus
+s SP:NBK545158; OS:9.6; GR:349-350
+k deltoid; eversion
+
+@ lateral-collateral-ligament-of-ankle
+d.pt Conjunto de três ligamentos que partem do maléolo lateral: talofibular anterior, talofibular posterior e calcaneofibular.
+d.en Set of three ligaments from the lateral malleolus: anterior talofibular, posterior talofibular and calcaneofibular.
+f.pt Estabiliza o lado lateral do tornozelo e resiste à inversão excessiva.
+f.en Stabilises the lateral side of the ankle and resists excessive inversion.
+c.pt A entorse em inversão costuma atingir primeiro o talofibular anterior.
+c.en Inversion sprains most often injure the anterior talofibular ligament.
+r attached-to: fibula, talus, calcaneus
+s SP:NBK545158; OS:9.6; GR:350-351
+k inversion; most frequently injured

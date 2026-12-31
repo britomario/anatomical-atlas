@@ -1,0 +1,226 @@
+@ kidney
+d.pt Órgão par, retroperitoneal, entre T12 e L3, ao lado da coluna vertebral. O direito fica um pouco mais baixo que o esquerdo. No hilo, a pelve renal fica atrás da artéria e da veia renais.
+d.en Paired retroperitoneal organ, between T12 and L3, lateral to the vertebral column. The right one lies slightly lower than the left. At the hilum, the renal pelvis lies behind the renal artery and vein.
+f.pt Filtra o sangue, elimina resíduos na urina e regula a água, os sais e a pressão arterial.
+f.en Filters the blood, removes waste in the urine and regulates water, salts and blood pressure.
+v.pt Artérias renais acessórias são comuns.
+v.en Accessory renal arteries are common.
+r posterior: psoas-major, quadratus-lumborum-m, diaphragm | anterior: colon, liver, duodenum, pancreas | superior: suprarenal-gland | continues-as: ureter | supplied-by: renal-a | drained-by: left-renal-v, right-renal-v
+s SP:NBK482385; OS:25.3; SP:NBK459158; SP:NBK532980; GR:1219-1221
+k accessory renal arteries; retroperitoneal; hilum
+
+@ ureter
+d.pt Tubo muscular, de 3 a 4 mm de diâmetro, que vai da pelve renal à bexiga. Desce à frente do músculo psoas maior e cruza os vasos ilíacos ao entrar na pelve.
+d.en Muscular tube, 3 to 4 mm in diameter, that runs from the renal pelvis to the bladder. It descends in front of the psoas major muscle and crosses the iliac vessels as it enters the pelvis.
+f.pt Leva a urina do rim à bexiga por movimentos peristálticos.
+f.en Carries urine from the kidney to the bladder by peristalsis.
+v.pt Pode ser duplo, em parte ou em todo o trajeto.
+v.en It may be double, in part or in full.
+c.pt Os cálculos tendem a parar nos pontos mais estreitos. Na mulher, a artéria uterina passa por cima dele, perto do colo do útero, onde pode ser lesado na histerectomia.
+c.en Stones tend to lodge at its narrowest points. In the female, the uterine artery passes over it, where it may be injured during hysterectomy.
+r posterior: psoas-major, common-iliac-a | drains-to: urinary-bladder | anterior: testicular-a | superior: kidney
+s SP:NBK532980; OS:25.2; SP:NBK482267; SP:NBK470297; SP:NBK470201; GR:1225-1226
+k hysterectomy; calculi; peristalsis
+
+@ urinary-bladder
+d.pt Órgão muscular oco, na pelve menor, atrás da sínfise púbica. No homem fica à frente do reto e acima da próstata; na mulher, à frente da vagina e do útero. Os ureteres se abrem no trígono.
+d.en Hollow muscular organ in the lesser pelvis, behind the pubic symphysis. In the male it lies in front of the rectum and above the prostate; in the female, in front of the vagina and uterus. The ureters open at the trigone.
+f.pt Armazena a urina e a elimina pela contração do músculo detrusor.
+f.en Stores urine and expels it by contraction of the detrusor muscle.
+c.pt Quando cheia, sobe para a cavidade abdominal.
+c.en When full, it extends into the abdominal cavity.
+r anterior: pubic-symphysis | posterior: rectum, vagina, uterus, seminal-gland | inferior: prostate | continues-as: urethra
+s SP:NBK531465; OS:25.2; SP:NBK540987; SP:NBK470297; SP:NBK499854; GR:1227-1233
+k detrusor; trigone
+
+@ urethra
+d.pt Canal que vai da bexiga ao óstio externo. No homem atravessa a próstata, o assoalho da pelve e o corpo esponjoso do pênis; na mulher é curta e se abre à frente da vagina.
+d.en Canal that runs from the bladder to the external orifice. In the male it crosses the prostate, the pelvic floor and the corpus spongiosum of the penis; in the female it is short and opens in front of the vagina.
+f.pt Elimina a urina; no homem, conduz também o sêmen.
+f.en Expels urine; in the male it also conveys semen.
+c.pt Por ser curta na mulher, facilita a chegada de bactérias à bexiga.
+c.en Because it is short in the female, bacteria reach the bladder more easily.
+r superior: urinary-bladder | passes-through: prostate, corpus-spongiosum-of-penis | adjacent: vagina
+s OS:25.2; SP:NBK562291; OS:27.1; SP:NBK540987; SP:NBK482236; GR:1234-1237
+k semen; orifice
+
+@ testis
+d.pt Glândula sexual masculina, par e oval, no escroto. A túnica albugínea a reveste, e o epidídimo fica na margem posterior. O funículo espermático a suspende.
+d.en Paired, oval male sex gland in the scrotum. The tunica albuginea covers it, and the epididymis lies on its posterior border. The spermatic cord suspends it.
+f.pt Produz os espermatozoides e a testosterona.
+f.en Produces sperm and testosterone.
+c.pt A torção do funículo espermático interrompe o fluxo de sangue ao testículo.
+c.en Torsion of the spermatic cord cuts off the blood supply to the testis.
+r posterior: epididymis | supplied-by: testicular-a
+s SP:NBK470201; OS:27.1; GR:1240-1243
+k torsion; testosterone; tunica albuginea
+
+@ epididymis
+d.pt Estrutura na margem posterior do testículo, formada por um ducto muito enovelado. Tem cabeça, corpo e cauda, que se continua com o ducto deferente.
+d.en Structure on the posterior border of the testis, formed by a tightly coiled duct. It has a head, body and tail, and the tail continues as the ductus deferens.
+f.pt Local de maturação e armazenamento dos espermatozoides.
+f.en Site where sperm mature and are stored.
+r anterior: testis | continues-as: ductus-deferens
+s OS:27.1; SP:NBK470201; SP:NBK562291; GR:1242
+k coiled; mature
+
+@ ductus-deferens
+d.pt Ducto muscular que sobe do epidídimo no funículo espermático, atravessa o canal inguinal, entra na pelve e termina atrás da bexiga, onde se une ao ducto da glândula seminal.
+d.en Muscular duct that ascends from the epididymis in the spermatic cord, crosses the inguinal canal, enters the pelvis and ends behind the bladder, where it joins the duct of the seminal vesicle.
+f.pt Conduz os espermatozoides do epidídimo ao ducto ejaculatório.
+f.en Conveys sperm from the epididymis to the ejaculatory duct.
+c.pt É seccionado na vasectomia.
+c.en It is cut in a vasectomy.
+m.pt No modelo falta a ampola, o trecho final do ducto, medial à glândula seminal.
+m.en The model lacks the ampulla, the last stretch of the duct, medial to the seminal vesicle.
+r continues-as: ejaculatory-duct | anterior: urinary-bladder | adjacent: seminal-gland, testicular-a
+s OS:27.1; SP:NBK562291; SP:NBK499854; SP:NBK470201; GR:1245-1246
+k vasectomy; inguinal canal
+
+@ seminal-gland
+d.pt Glândula par, atrás da bexiga e à frente do reto, lateral à ampola do ducto deferente (vesícula seminal).
+d.en Paired gland (seminal vesicle), behind the bladder and in front of the rectum, lateral to the ampulla of the ductus deferens.
+f.pt Produz a maior parte do líquido do sêmen, rico em frutose.
+f.en Produces most of the fluid of semen, which is rich in fructose.
+r anterior: urinary-bladder | posterior: rectum | medial: ductus-deferens | continues-as: ejaculatory-duct | adjacent: prostate
+s SP:NBK499854; OS:27.1; SP:NBK562291; GR:1246
+k fructose
+
+@ ejaculatory-duct
+d.pt Ducto curto formado pela união do ducto deferente com o ducto da glândula seminal. Atravessa a próstata e se abre na uretra prostática.
+d.en Short duct formed by the union of the ductus deferens and the duct of the seminal vesicle. It passes through the prostate and opens into the prostatic urethra.
+f.pt Conduz o sêmen à uretra.
+f.en Conveys semen into the urethra.
+r passes-through: prostate | drains-to: urethra | adjacent: seminal-gland, ductus-deferens
+s SP:NBK499854; SP:NBK562291; OS:27.1; GR:1247
+k prostatic urethra
+
+@ prostate
+d.pt Glândula em forma de cone invertido, logo abaixo da bexiga, em volta da uretra. Fica atrás da sínfise púbica e à frente do reto. Divide-se em zonas, das quais a periférica é a maior.
+d.en Gland shaped like an inverted cone, directly below the bladder, around the urethra. It lies behind the pubic symphysis and in front of the rectum. It is divided into zones, of which the peripheral zone is the largest.
+f.pt Produz parte do líquido do sêmen.
+f.en Produces part of the fluid of semen.
+c.pt A hiperplasia benigna, na zona de transição, pode estreitar a uretra. A maioria dos cânceres surge na zona periférica.
+c.en Benign hyperplasia, in the transition zone, may narrow the urethra. Most cancers arise in the peripheral zone.
+r superior: urinary-bladder | posterior: rectum | anterior: pubic-symphysis | contains: urethra, ejaculatory-duct | lateral: levator-ani
+s SP:NBK540987; OS:27.1; SP:NBK562291; GR:1251-1253
+k hyperplasia; peripheral zone; transition
+
+@ penis
+d.pt Órgão masculino formado por dois corpos cavernosos, dorsais, e um corpo esponjoso, ventral, que contém a uretra e termina na glande.
+d.en Male organ formed by two corpora cavernosa, dorsal, and one corpus spongiosum, ventral, which contains the urethra and ends in the glans.
+f.pt Serve à micção e à reprodução; o enchimento dos corpos cavernosos com sangue produz a ereção.
+f.en Serves urination and reproduction; filling of the corpora cavernosa with blood produces erection.
+r contains: corpus-cavernosum-of-penis, corpus-spongiosum-of-penis, glans-penis, urethra | attached-to: pubic-symphysis | innervated-by: pudendal-n
+s SP:NBK482236; OS:27.1; SP:NBK554736; GR:1247-1250
+k erection; urination
+
+@ ovary
+d.pt Glândula sexual feminina, par, na parede lateral da pelve, na fossa ovárica, à frente do ureter e da artéria ilíaca interna. O ligamento suspensor traz seus vasos.
+d.en Paired female sex gland on the lateral wall of the pelvis, in the ovarian fossa, in front of the ureter and the internal iliac artery. The suspensory ligament carries its vessels.
+f.pt Produz os ovócitos e os hormônios estrogênio e progesterona.
+f.en Produces the oocytes and the hormones oestrogen and progesterone.
+c.pt A torção do ovário interrompe seu fluxo de sangue.
+c.en Ovarian torsion cuts off its blood supply.
+r posterior: ureter, internal-iliac-a | superior: uterine-tube | adjacent: uterus
+s SP:NBK545187; OS:27.2; GR:1254-1255
+k torsion; progesterone; suspensory
+
+@ uterine-tube
+d.pt Tubo par, de 11 a 12 cm, que vai do corno do útero até perto do ovário, na borda superior do ligamento largo. Tem parte uterina, istmo, ampola e infundíbulo, com fímbrias.
+d.en Paired tube, 11 to 12 cm long, that runs from the uterine horn to near the ovary, in the upper edge of the broad ligament. It has a uterine part, isthmus, ampulla and infundibulum, with fimbriae.
+f.pt Conduz o ovócito ao útero; a fecundação ocorre em geral na ampola.
+f.en Carries the oocyte to the uterus; fertilisation usually occurs in the ampulla.
+c.pt É o local mais comum da gravidez ectópica.
+c.en It is the most common site of ectopic pregnancy.
+r medial: uterus | adjacent: ovary
+s SP:NBK547660; OS:27.2; GR:1257
+k ectopic; fimbriae; ampulla
+
+@ uterus
+d.pt Órgão muscular em forma de pera, na pelve, atrás da bexiga e à frente do reto. Tem fundo, corpo, istmo e colo, que se abre na vagina.
+d.en Muscular, pear-shaped organ in the pelvis, behind the bladder and in front of the rectum. It has a fundus, body, isthmus and cervix, which opens into the vagina.
+f.pt Abriga o embrião e o feto durante a gestação.
+f.en Houses the embryo and fetus during pregnancy.
+v.pt Costuma estar inclinado para a frente (anteversão), mas pode estar em retroversão.
+v.en It is often tilted forwards (anteverted), but may be retroverted.
+c.pt O ureter passa sob a artéria uterina, perto do colo, e corre risco na histerectomia.
+c.en The ureter passes beneath the uterine artery and is at risk in hysterectomy.
+r anterior: urinary-bladder | posterior: rectum | inferior: vagina | lateral: uterine-tube, ovary | contains: cervix-of-uterus, body-of-uterus, fundus-of-uterus, isthmus-of-uterus
+s SP:NBK470297; OS:27.2; SP:NBK554601; SP:NBK482267; GR:1258-1261
+k hysterectomy; retroverted; anteverted
+
+@ vagina
+d.pt Canal fibromuscular que vai do colo do útero ao óstio da vagina, atrás da bexiga e da uretra e à frente do reto.
+d.en Fibromuscular canal that runs from the cervix of the uterus to the vaginal opening, behind the bladder and urethra and in front of the rectum.
+f.pt Dá passagem ao fluxo menstrual e forma o canal do parto.
+f.en Provides a passage for menstrual flow and forms the birth canal.
+r superior: uterus | anterior: urinary-bladder, urethra | posterior: rectum
+s OS:27.2; SP:NBK554601; SP:NBK531465; SP:NBK537245; GR:1264
+k muscular
+
+@ suprarenal-gland
+d.pt Glândula par sobre a parte superior do rim. A direita fica atrás da veia cava inferior e abaixo do fígado; a esquerda, lateral à aorta e acima dos vasos esplênicos. Tem córtex e medula.
+d.en Paired gland on the upper part of the kidney. The right one lies behind the inferior vena cava and below the liver; the left one, lateral to the aorta and above the splenic vessels. It has a cortex and a medulla.
+f.pt O córtex produz aldosterona, cortisol e andrógenos; a medula, adrenalina e noradrenalina.
+f.en The cortex produces aldosterone, cortisol and androgens; the medulla, adrenaline and noradrenaline.
+r inferior: kidney | posterior: diaphragm | adjacent: inferior-vena-cava, liver, abdominal-aorta, splenic-a, spleen
+s SP:NBK482264; OS:17.6; GR:1278-1279
+k cortisol; aldosterone; medulla
+
+@ thyroid-gland
+d.pt Glândula na frente do pescoço, entre C5 e T1. Dois lobos, ligados pelo istmo, abraçam a laringe e a traqueia; o istmo cruza o segundo e o terceiro anéis traqueais.
+d.en Gland at the front of the neck, between C5 and T1. Two lobes, joined by the isthmus, lie beside the larynx and the trachea; the isthmus crosses the second and third tracheal rings.
+f.pt Produz os hormônios tiroxina e tri-iodotironina, que regulam o metabolismo, e a calcitonina.
+f.en Produces the hormones thyroxine and triiodothyronine, which regulate metabolism, and calcitonin.
+v.pt Um lobo piramidal pode estar presente.
+v.en A pyramidal lobe may be present.
+c.pt O nervo laríngeo recorrente e as glândulas paratireoides correm risco na tireoidectomia.
+c.en The recurrent laryngeal nerve and the parathyroid glands are at risk in thyroidectomy.
+r posterior: superior-parathyroid-gland, inferior-parathyroid-gland, trachea | adjacent: recurrent-laryngeal-nerve, larynx, oesophagus | anterior: sternohyoid-m, sternothyroid-m | supplied-by: superior-thyroid-artery, inferior-thyroid-a
+s SP:NBK470452; OS:17.4; SP:NBK470179; SP:NBK537203; GR:1269-1271
+k thyroidectomy; pyramidal; calcitonin
+
+@ superior-parathyroid-gland
+d.pt Pequena glândula par, atrás da parte superior da tireoide, cerca de 1 cm acima do cruzamento do nervo laríngeo recorrente com a artéria tireóidea inferior.
+d.en Small paired gland, behind the upper part of the thyroid, about 1 cm above the point where the recurrent laryngeal nerve crosses the inferior thyroid artery.
+f.pt Produz o paratormônio, que eleva o cálcio no sangue.
+f.en Produces parathyroid hormone, which raises blood calcium.
+v.pt Costuma haver quatro paratireoides, mas pode haver glândulas a mais.
+v.en There are usually four parathyroid glands, but supernumerary glands occur.
+c.pt Sua retirada acidental na tireoidectomia causa queda do cálcio no sangue.
+c.en Its accidental removal in thyroidectomy causes a fall in blood calcium.
+r anterior: thyroid-gland | supplied-by: inferior-thyroid-a | adjacent: recurrent-laryngeal-nerve
+s SP:NBK537203; OS:17.5; SP:NBK470452; GR:1271-1272
+k supernumerary; calcium
+
+@ inferior-parathyroid-gland
+d.pt Pequena glândula par, em geral atrás do polo inferior da tireoide.
+d.en Small paired gland, usually behind the inferior pole of the thyroid.
+f.pt Produz o paratormônio, que eleva o cálcio no sangue.
+f.en Produces parathyroid hormone, which raises blood calcium.
+v.pt A posição varia mais que a da superior; pode estar no timo ou no mediastino.
+v.en Its position varies more than that of the superior gland; it may lie in the thymus or the mediastinum.
+r anterior: thyroid-gland | supplied-by: inferior-thyroid-a | adjacent: recurrent-laryngeal-nerve
+s SP:NBK537203; OS:17.5; GR:1271-1272
+k mediastinum; thymus
+
+@ hypophysis
+d.pt Glândula do tamanho de uma ervilha, na sela turca do esfenoide, abaixo do hipotálamo, ao qual se liga pelo infundíbulo, e do quiasma óptico. Tem lobo anterior (adeno-hipófise) e posterior (neuro-hipófise).
+d.en Pea-sized gland in the sella turcica of the sphenoid bone, below the hypothalamus, to which the infundibulum connects it, and the optic chiasm. It has an anterior lobe (adenohypophysis) and a posterior lobe (neurohypophysis).
+f.pt O lobo anterior produz hormônios que controlam outras glândulas; o posterior libera ocitocina e hormônio antidiurético.
+f.en The anterior lobe produces hormones that control other glands; the posterior lobe releases oxytocin and antidiuretic hormone.
+c.pt Um tumor pode comprimir o quiasma óptico e reduzir o campo visual.
+c.en A tumour may compress the optic chiasm and reduce the visual field.
+r superior: hypothalamus, optic-chiasm | inferior: sphenoid-b | lateral: cavernous-sinus | contains: adenohypophysis, neurohypophysis | adjacent: internal-carotid-a
+s SP:NBK551529; OS:17.3; GR:1275-1277
+k oxytocin; sella turcica; visual field
+
+@ pineal-gland
+d.pt Pequena glândula do diencéfalo, abaixo e atrás do tálamo.
+d.en Small gland of the diencephalon, below and behind the thalamus.
+f.pt Produz melatonina, ligada ao ciclo de sono e vigília.
+f.en Produces melatonin, linked to the sleep–wake cycle.
+r anterior: thalamus
+s OS:17.7; OS:13.2; GR:1277
+k melatonin

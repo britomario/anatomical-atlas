@@ -1,0 +1,398 @@
+# Spinal cord
+@ posterior-horn-of-spinal-cord
+d.pt Coluna posterior da substância cinzenta da medula espinal, longa e estreita. Chega quase ao sulco posterolateral, do qual a separa o trato posterolateral.
+d.en Posterior column of the gray matter of the spinal cord, long and slender. It almost reaches the posterolateral sulcus, from which the posterolateral tract separates it.
+f.pt Processa a informação sensitiva que chega pelas raízes posteriores.
+f.en Processes the sensory information that arrives through the posterior roots.
+c.pt Na hemissecção da medula, a lesão do corno posterior causa perda completa da sensibilidade no dermátomo do nível lesado.
+c.en In hemisection of the spinal cord, injury to the posterior horn causes complete loss of sensation in the dermatome of the level of the lesion.
+r anterior: anterior-horn-of-spinal-cord
+s OS:13.2; SP:NBK559056; SP:NBK545206; GR:753
+k sensory processing; complete loss of sensation
+
+@ anterior-horn-of-spinal-cord
+d.pt Coluna anterior da substância cinzenta da medula espinal, mais volumosa que a posterior. Abriga os corpos celulares dos neurônios motores inferiores.
+d.en Anterior column of the gray matter of the spinal cord, larger than the posterior one. It houses the cell bodies of the lower motor neurons.
+f.pt Envia os comandos motores aos músculos esqueléticos.
+f.en Sends the motor signals to the skeletal muscles.
+c.pt As células do corno anterior degeneram na atrofia muscular espinal. A lesão causa paralisia flácida do mesmo lado.
+c.en Anterior horn cells degenerate in spinal muscular atrophy. Injury causes ipsilateral flaccid paralysis.
+r posterior: posterior-horn-of-spinal-cord | supplied-by: anterior-spinal-artery | continues-as: anterior-root-of-spinal-nerve
+s OS:13.2; SP:NBK554616; SP:NBK559056; SP:NBK545206; GR:916
+k anterior horn cells; flaccid paralysis; motor signals
+
+@ intermediolateral-nucleus
+d.pt Coluna de neurônios do corno lateral da medula espinal, na região torácica e lombar superior.
+d.en Column of neurons in the lateral horn of the spinal cord, in the thoracic and upper lumbar region.
+f.pt Dá origem às fibras simpáticas pré-ganglionares.
+f.en Gives origin to the preganglionic sympathetic fibres.
+s SP:NBK534817; SP:NBK559056; OS:13.2
+k intermediolateral cell column; preganglionic sympathetic
+
+@ central-canal
+d.pt Canal estreito no centro da substância cinzenta, em toda a extensão da medula espinal. Em cima, continua com o quarto ventrículo.
+d.en Narrow canal in the centre of the gray matter, along the entire length of the spinal cord. Above, it is continuous with the fourth ventricle.
+f.pt Contém líquido cerebrospinal e é revestido por células ependimárias.
+f.en Contains cerebrospinal fluid and is lined by ependymal cells.
+c.pt Na siringomielia, uma cavidade originada no canal central atinge primeiro as fibras espinotalâmicas que cruzam na comissura branca anterior.
+c.en In syringomyelia, a cavity that originates in the central canal first affects the spinothalamic fibres crossing in the anterior white commissure.
+r continues-from: fourth-ventricle
+s SP:NBK559056; SP:NBK546577; SP:NBK546614; GR:754
+k syringomyelia; ependymal cells
+
+@ nucleus-proprius
+d.pt Grupo de neurônios do corno posterior da medula espinal, nas lâminas III e IV.
+d.en Group of neurons in the posterior horn of the spinal cord, in laminae III and IV.
+f.pt Nele fazem sinapse fibras da via espinotalâmica.
+f.en Fibres of the spinothalamic pathway synapse in it.
+s SP:NBK545206; SP:NBK551522
+
+@ posterolateral-tract
+d.pt Camada fina de substância branca entre o ápice do corno posterior e o sulco posterolateral. Também é chamada de trato de Lissauer.
+d.en Thin layer of white matter between the apex of the posterior horn and the posterolateral sulcus. It is also called the tract of Lissauer.
+f.pt Conduz as fibras de dor e temperatura que entram pela raiz posterior até a sinapse na substância gelatinosa.
+f.en Carries the pain and temperature fibres that enter through the posterior root to their synapse in the substantia gelatinosa.
+r anterior: posterior-horn-of-spinal-cord
+s GR:753; SP:NBK545206; SP:NBK507824
+k lissauer; substantia gelatinosa
+
+@ gracile-fasciculus
+d.pt Feixe do funículo posterior da medula espinal, em forma de cunha, junto ao septo mediano posterior e medial ao fascículo cuneiforme.
+d.en Wedge-shaped bundle of the posterior funiculus of the spinal cord, next to the posterior median septum and medial to the cuneate fasciculus.
+f.pt Conduz tato fino, vibração e propriocepção consciente da parte do corpo abaixo de T6, até o núcleo grácil, no bulbo.
+f.en Carries fine touch, vibration and conscious proprioception from the body below T6 to the gracile nucleus, in the medulla.
+c.pt A deficiência de vitamina B12 e a tabes dorsal lesam as colunas posteriores.
+c.en Vitamin B12 deficiency and tabes dorsalis damage the posterior columns.
+r lateral: cuneate-fasciculus
+s GR:762; SP:NBK555915; SP:NBK544297; SP:NBK507888; SP:NBK545206
+k wedge shaped; vitamin b12 deficiency; tabes dorsalis; gracile nucleus
+
+@ cuneate-fasciculus
+d.pt Feixe triangular do funículo posterior da medula espinal, entre o fascículo grácil e o corno posterior.
+d.en Triangular bundle of the posterior funiculus of the spinal cord, between the gracile fasciculus and the posterior horn.
+f.pt Conduz tato fino, vibração e propriocepção consciente de T6 para cima, até o núcleo cuneiforme, no bulbo.
+f.en Carries fine touch, vibration and conscious proprioception from T6 and above to the cuneate nucleus, in the medulla.
+c.pt A lesão da coluna posterior causa perda da vibração e da propriocepção abaixo do nível, do mesmo lado.
+c.en Injury to the posterior column causes loss of vibration sense and proprioception below the level of the lesion, on the same side.
+r lateral: posterior-horn-of-spinal-cord
+s GR:763; SP:NBK555915; SP:NBK544297; SP:NBK507888; SP:NBK545206
+k triangular; cuneate nucleus
+
+@ lateral-corticospinal-tract
+d.pt Maior via motora da medula espinal. No funículo lateral, ocupa uma área oval à frente do corno posterior e medial ao trato espinocerebelar posterior.
+d.en Largest motor pathway of the spinal cord. In the lateral funiculus it occupies an oval area in front of the posterior horn and medial to the posterior spinocerebellar tract.
+f.pt Comanda os movimentos voluntários dos membros. É formado pelas fibras que cruzam na decussação das pirâmides.
+f.en Controls the voluntary movement of the limbs. It is formed by the fibres that cross in the pyramidal decussation.
+v.pt Cerca de 85% a 90% das fibras cruzam no bulbo.
+v.en About 85% to 90% of the fibres cross in the medulla.
+c.pt A lesão na medula espinal causa sinais de neurônio motor superior do mesmo lado; acima da decussação, do lado oposto.
+c.en Injury in the spinal cord causes ipsilateral upper motor neuron signs; above the decussation, the signs are contralateral.
+r lateral: posterior-spinocerebellar-tract | supplied-by: anterior-spinal-artery
+s SP:NBK540976; SP:NBK534818; SP:NBK554616; GR:759-760; SP:NBK544297; SP:NBK545206
+k voluntary movement; pyramidal decussation; oval area
+
+@ anterior-corticospinal-tract
+d.pt Feixe pequeno do funículo anterior, junto à fissura mediana anterior. Reúne as fibras corticoespinais que não cruzam no bulbo.
+d.en Small bundle of the anterior funiculus, next to the anterior median fissure. It gathers the corticospinal fibres that do not cross in the medulla.
+f.pt Comanda os músculos do tronco e da raiz dos membros e contribui para o controle da postura.
+f.en Controls the muscles of the trunk and the proximal limb and contributes to postural control.
+r supplied-by: anterior-spinal-artery
+s SP:NBK554616; SP:NBK540976; SP:NBK544297; SP:NBK559056
+k anterior median fissure; postural control
+
+@ lateral-spinothalamic-tract
+d.pt Via ascendente do funículo lateral, medial ao trato espinocerebelar anterior. Suas fibras cruzam na comissura branca anterior.
+d.en Ascending pathway of the lateral funiculus, medial to the anterior spinocerebellar tract. Its fibres cross in the anterior white commissure.
+f.pt Conduz dor e temperatura do lado oposto do corpo até o tálamo.
+f.en Carries pain and temperature from the opposite side of the body to the thalamus.
+c.pt A lesão causa perda da dor e da temperatura do lado oposto, a partir de alguns segmentos abaixo do nível.
+c.en Injury causes contralateral loss of pain and temperature sensation, beginning a few segments below the lesion.
+r lateral: anterior-spinocerebellar-tract
+s GR:762; SP:NBK507824; SP:NBK545206; SP:NBK546614
+k few segments below; pain and temperature
+
+@ anterior-spinothalamic-tract
+d.pt Via ascendente da parte anterior da medula espinal, formada por fibras que cruzaram para o lado oposto.
+d.en Ascending pathway in the anterior part of the spinal cord, formed by fibres that have crossed to the opposite side.
+f.pt Conduz o tato grosseiro.
+f.en Carries crude touch.
+s SP:NBK507824; SP:NBK544297; SP:NBK559056
+k crude touch
+
+@ posterior-spinocerebellar-tract
+d.pt Faixa achatada na periferia da parte posterior do funículo lateral. Começa por volta do segundo ou terceiro nervo lombar e sobe até o verme do cerebelo pelo pedúnculo cerebelar inferior.
+d.en Flattened band at the periphery of the posterior part of the lateral funiculus. It begins at about the level of the second or third lumbar nerve and ascends to the vermis of the cerebellum through the inferior cerebellar peduncle.
+f.pt Leva ao cerebelo a propriocepção inconsciente dos membros inferiores e do tronco.
+f.en Relays unconscious proprioceptive information from the lower limbs and trunk to the cerebellum.
+r medial: lateral-corticospinal-tract | anterior: anterior-spinocerebellar-tract
+s GR:761; SP:NBK556013; SP:NBK545206
+k flattened band; unconscious proprioceptive
+
+@ anterior-spinocerebellar-tract
+d.pt Feixe na periferia do funículo lateral, à frente do trato espinocerebelar posterior. A maior parte das fibras vem do lado oposto da medula.
+d.en Bundle at the periphery of the lateral funiculus, in front of the posterior spinocerebellar tract. Most of its fibres come from the opposite side of the cord.
+f.pt Leva informação proprioceptiva ao cerebelo, em paralelo ao trato posterior.
+f.en Carries proprioceptive information to the cerebellum, in parallel with the posterior tract.
+r medial: lateral-spinothalamic-tract | posterior: posterior-spinocerebellar-tract
+s GR:761-762; SP:NBK556013; SP:NBK545206
+k runs parallel
+
+@ rubrospinal-tract
+d.pt Feixe descendente do funículo lateral, à frente do trato corticoespinal lateral. Suas fibras vêm do núcleo rubro do lado oposto.
+d.en Descending bundle of the lateral funiculus, in front of the lateral corticospinal tract. Its fibres come from the red nucleus of the opposite side.
+f.pt Leva informação motora do mesencéfalo aos neurônios do corno anterior.
+f.en Carries motor information from the midbrain to the neurons of the anterior horn.
+c.pt Sua interrupção pode levar à postura em extensão.
+c.en Its interruption can lead to extensor posturing.
+r posterior: lateral-corticospinal-tract
+s GR:761; SP:NBK545206; SP:NBK551509
+k extensor posturing
+
+@ tectospinal-tract
+d.pt Via motora descendente que começa no colículo superior do lado oposto e desce no funículo anterior.
+d.en Descending motor pathway that begins in the superior colliculus of the opposite side and descends in the anterior funiculus.
+f.pt Faz parte do sistema motor medial, com as vias vestibuloespinal e reticuloespinal.
+f.en Belongs to the medial motor system, with the vestibulospinal and reticulospinal pathways.
+s SP:NBK549916; SP:NBK559056; GR:759-760
+k medial system
+
+@ lateral-vestibulospinal-tract
+d.pt Via descendente do funículo anterior que nasce no núcleo vestibular lateral, na ponte, e desce do mesmo lado.
+d.en Descending pathway of the anterior funiculus that arises in the lateral vestibular nucleus, in the pons, and descends on the same side.
+f.pt Ajuda a manter a postura ereta, ao agir sobre os músculos extensores.
+f.en Helps to maintain an erect posture by acting on the extensor muscles.
+s SP:NBK554542; SP:NBK537359; SP:NBK559056
+k erect posture
+
+@ medial-vestibulospinal-tract
+d.pt Via descendente do funículo anterior que nasce no núcleo vestibular medial, no bulbo.
+d.en Descending pathway of the anterior funiculus that arises in the medial vestibular nucleus, in the medulla.
+f.pt Participa dos reflexos vestibuloespinais, que ajustam os músculos posturais.
+f.en Takes part in the vestibulospinal reflexes, which adjust the postural muscles.
+s SP:NBK554542; SP:NBK537359; SP:NBK559056; SP:NBK562261
+k postural
+
+@ medial-reticulospinal-tract
+d.pt Via descendente que nasce na formação reticular da ponte e desce no funículo anterior do mesmo lado.
+d.en Descending pathway that arises in the reticular formation of the pons and descends in the anterior funiculus of the same side.
+f.pt Age sobre os neurônios motores dos músculos extensores.
+f.en Acts on the motor neurons of the extensor muscles.
+s SP:NBK554542
+k pontine reticular formation
+
+@ lateral-reticulospinal-tract
+d.pt Via descendente que nasce na formação reticular do bulbo e desce nos funículos laterais, dos dois lados.
+d.en Descending pathway that arises in the reticular formation of the medulla and descends in the lateral funiculi, on both sides.
+f.pt Leva aos neurônios motores da medula espinal a influência da formação reticular do bulbo.
+f.en Carries the influence of the medullary reticular formation to the motor neurons of the spinal cord.
+s SP:NBK554542
+k medullary reticular formation; bilateral
+
+@ anterior-root-of-spinal-nerve
+d.pt Raiz motora do nervo espinal. Sai da face anterior da medula espinal em várias radículas, que se reúnem perto do forame intervertebral.
+d.en Motor root of the spinal nerve. It emerges from the anterior surface of the spinal cord as several rootlets, which unite near the intervertebral foramen.
+f.pt Leva os axônios motores aos músculos.
+f.en Carries the motor axons to the muscles.
+c.pt A lesão da raiz anterior impede que o impulso chegue ao músculo e causa paralisia flácida.
+c.en Injury to the anterior root keeps nerve impulses from reaching the muscle and causes flaccid paralysis.
+r continues-as: spinal-nerves
+s GR:916; OS:14.1; SP:NBK557516; SP:NBK542179
+k flaccid paralysis; rootlets
+
+@ posterior-root-of-spinal-nerve
+d.pt Raiz sensitiva do nervo espinal, formada por fascículos presos em linha ao sulco posterolateral da medula espinal. Tem no trajeto o gânglio espinal.
+d.en Sensory root of the spinal nerve, formed by fascicles attached in line along the posterolateral sulcus of the spinal cord. The spinal ganglion lies along it.
+f.pt Leva à medula espinal a sensibilidade da pele, das articulações, dos músculos e dos órgãos internos.
+f.en Carries sensation from the skin, joints, muscles and internal organs to the spinal cord.
+r contains: spinal-ganglion | continues-as: spinal-nerves
+s GR:764; OS:14.1; SP:NBK559056; SP:NBK542218
+
+# Brainstem
+@ pyramid-of-medulla-oblongata
+d.pt Saliência alongada da face anterior do bulbo, de cada lado da fissura mediana anterior e medial à oliva.
+d.en Elongated prominence on the anterior surface of the medulla, on either side of the anterior median fissure and medial to the olive.
+f.pt Contém as fibras motoras corticoespinais. Na parte inferior, a maioria delas cruza para o lado oposto.
+f.en Contains the corticospinal motor fibres. In its lower part, most of them cross to the opposite side.
+r lateral: olive | continues-as: lateral-corticospinal-tract, anterior-corticospinal-tract
+s SP:NBK544297; SP:NBK540976; GR:769
+k decussation
+
+@ olive
+d.pt Saliência oval do bulbo, lateral à pirâmide, da qual a separam o sulco anterolateral e as fibras do nervo hipoglosso. Mede cerca de 1,25 cm.
+d.en Oval prominence of the medulla, lateral to the pyramid, from which the anterolateral sulcus and the fibres of the hypoglossal nerve separate it. It measures about 1.25 cm.
+f.pt Abriga o complexo olivar inferior, estação entre a medula espinal e o cerebelo que integra informação motora e sensitiva.
+f.en Houses the inferior olivary complex, a relay between the spinal cord and the cerebellum that integrates motor and sensory information.
+r medial: hypoglossal-nerve
+s GR:769; SP:NBK544297; SP:NBK542242
+k relay station
+
+@ nucleus-of-solitary-tract
+d.pt Núcleo sensitivo na parte dorsal do bulbo, lateral ao núcleo posterior do nervo vago. O trato solitário passa pelo seu centro.
+d.en Sensory nucleus in the dorsal medulla, lateral to the posterior nucleus of the vagus nerve. The solitary tract runs through its centre.
+f.pt Recebe o paladar e as aferências viscerais dos nervos facial, glossofaríngeo e vago.
+f.en Receives taste and the visceral afferents of the facial, glossopharyngeal and vagus nerves.
+r medial: posterior-nucleus-of-vagus-nerve | supplied-by: posterior-inferior-cerebellar-artery, vertebral-artery
+s SP:NBK549831; SP:NBK544297
+k taste; visceral afferents
+
+@ nucleus-ambiguus
+d.pt Coluna de neurônios motores na parte profunda do bulbo, atrás do complexo olivar inferior.
+d.en Column of motor neurons deep in the medulla, behind the inferior olivary complex.
+f.pt Origina fibras dos nervos glossofaríngeo, vago e acessório para os músculos da faringe e da laringe.
+f.en Gives origin to fibres of the glossopharyngeal, vagus and accessory nerves for the muscles of the pharynx and larynx.
+c.pt Pode ser atingido no infarto lateral do bulbo, por oclusão da artéria cerebelar inferior posterior ou da vertebral.
+c.en It may be affected in lateral medullary infarction, from occlusion of the posterior inferior cerebellar or the vertebral artery.
+r continues-as: glossopharyngeal-nerve, vagus-nerve | anterior: olive | supplied-by: posterior-inferior-cerebellar-artery, vertebral-artery
+s SP:NBK547744; SP:NBK544297; SP:NBK545209
+k inferior olivary; lateral medulla
+
+@ posterior-nucleus-of-vagus-nerve
+d.pt Núcleo parassimpático do nervo vago, no bulbo, lateral ao núcleo do nervo hipoglosso.
+d.en Parasympathetic nucleus of the vagus nerve, in the medulla, lateral to the nucleus of the hypoglossal nerve.
+f.pt Origina as fibras parassimpáticas do vago para as vísceras.
+f.en Gives origin to the parasympathetic fibres of the vagus nerve for the viscera.
+r medial: nucleus-of-hypoglossal-nerve | continues-as: vagus-nerve
+s SP:NBK544297; SP:NBK459339; SP:NBK549831
+k parasympathetic nucleus
+
+@ nucleus-of-hypoglossal-nerve
+d.pt Núcleo motor do bulbo, próximo à linha mediana. Na parte superior, fica sob o trígono do nervo hipoglosso, no assoalho do quarto ventrículo.
+d.en Motor nucleus of the medulla, close to the midline. In its upper part it lies beneath the hypoglossal trigone, in the floor of the fourth ventricle.
+f.pt Inerva os músculos da língua.
+f.en Innervates the muscles of the tongue.
+r continues-as: hypoglossal-nerve | posterior: fourth-ventricle
+s GR:779; SP:NBK532869; SP:NBK554398; SP:NBK544297
+k tongue; trigonum hypoglossi
+
+@ nucleus-of-abducens-nerve
+d.pt Núcleo motor arredondado da ponte, perto do assoalho do quarto ventrículo.
+d.en Rounded motor nucleus of the pons, close to the floor of the fourth ventricle.
+f.pt Inerva o músculo reto lateral do mesmo lado. Outros neurônios seus coordenam o olhar conjugado horizontal.
+f.en Innervates the ipsilateral lateral rectus muscle. Other neurons in it coordinate conjugate gaze.
+v.pt Cerca de 70% dos neurônios são motores e 30%, internucleares.
+v.en About 70% of the neurons are motor and 30% are internuclear.
+r continues-as: abducens-nerve | supplied-by: basilar-artery
+s SP:NBK544265; GR:787; SP:NBK544297
+k internuclear neurons; conjugate gaze
+
+@ motor-nucleus-of-facial-nerve
+d.pt Núcleo motor na parte profunda da ponte, lateral ao plano mediano. Suas fibras se dirigem para trás antes de sair do tronco encefálico.
+d.en Motor nucleus deep in the pons, lateral to the midline. Its fibres pass backward before they leave the brainstem.
+f.pt Inerva os músculos da expressão facial.
+f.en Innervates the muscles of facial expression.
+c.pt A parte que inerva a face superior recebe fibras corticais dos dois hemisférios. Por isso a lesão central poupa a fronte.
+c.en The part that innervates the upper face receives cortical fibres from both hemispheres. For this reason a central lesion spares the upper face.
+r continues-as: facial-nerve
+s SP:NBK544297; GR:787; SP:NBK555891
+k both hemispheres; muscles of facial expression
+
+@ nucleus-of-oculomotor-nerve
+d.pt Núcleo motor do mesencéfalo, à frente do aqueduto, na altura do colículo superior. Embaixo, continua com o núcleo do nervo troclear.
+d.en Motor nucleus of the midbrain, in front of the aqueduct, at the level of the superior colliculus. Below, it is continuous with the nucleus of the trochlear nerve.
+f.pt Inerva todos os músculos extraoculares, exceto o oblíquo superior e o reto lateral.
+f.en Innervates all the extra-ocular muscles, except the superior oblique and the lateral rectus.
+r continues-as: oculomotor-nerve | inferior: nucleus-of-trochlear-nerve | posterior: aqueduct-of-midbrain
+s SP:NBK544297; GR:863; SP:NBK554555
+k superior colliculus
+
+@ accessory-nucleus-of-oculomotor-nucleus
+d.pt Núcleo parassimpático do mesencéfalo, também chamado de núcleo de Edinger-Westphal. Fica logo atrás do núcleo do nervo oculomotor.
+d.en Parasympathetic nucleus of the midbrain, also called the Edinger-Westphal nucleus. It lies immediately behind the nucleus of the oculomotor nerve.
+f.pt Contrai a pupila e o músculo ciliar, por fibras que passam pelo gânglio ciliar.
+f.en Constricts the pupil and the ciliary muscle, through fibres that pass through the ciliary ganglion.
+r anterior: nucleus-of-oculomotor-nerve | continues-as: oculomotor-nerve
+s SP:NBK554555; SP:NBK544297
+k edinger westphal; ciliary ganglion
+
+@ nucleus-of-trochlear-nerve
+d.pt Núcleo motor do mesencéfalo, perto da linha mediana, abaixo do núcleo do nervo oculomotor.
+d.en Motor nucleus of the midbrain, near the midline, below the nucleus of the oculomotor nerve.
+f.pt Inerva o músculo oblíquo superior do lado oposto, porque as fibras cruzam no véu medular superior.
+f.en Innervates the contralateral superior oblique muscle, because its fibres cross in the superior medullary velum.
+c.pt A lesão do núcleo afeta o oblíquo superior do lado oposto.
+c.en A lesion of the nucleus affects the superior oblique of the opposite side.
+r superior: nucleus-of-oculomotor-nerve
+s SP:NBK544297; SP:NBK540988; GR:863
+k superior medullary velum
+
+@ vestibular-nuclei
+d.pt Quatro núcleos, superior, inferior, medial e lateral, situados na parte lateral do assoalho do quarto ventrículo.
+d.en Four nuclei, superior, inferior, medial and lateral, in the lateral part of the floor of the fourth ventricle.
+f.pt Recebem os sinais de equilíbrio da orelha interna e os enviam ao cerebelo, à medula espinal e aos núcleos que movem os olhos.
+f.en Receive the balance signals of the inner ear and send them to the cerebellum, the spinal cord and the nuclei that move the eyes.
+s SP:NBK560589; SP:NBK544297
+k four; medial longitudinal
+
+@ anterior-cochlear-nucleus
+d.pt Núcleo auditivo na parte anterolateral da ponte inferior, onde terminam fibras do nervo coclear.
+d.en Auditory nucleus in the anterolateral part of the lower pons, where fibres of the cochlear nerve end.
+f.pt Envia o sinal da audição à oliva superior do mesmo lado e ao lemnisco lateral.
+f.en Sends the hearing signal to the superior olive of the same side and to the lateral lemniscus.
+s SP:NBK544297
+k ipsilateral superior olive
+
+@ posterior-cochlear-nucleus
+d.pt Núcleo auditivo na parte anterolateral da ponte inferior, onde terminam fibras do nervo coclear.
+d.en Auditory nucleus in the anterolateral part of the lower pons, where fibres of the cochlear nerve end.
+f.pt Envia o sinal da audição ao lemnisco lateral do lado oposto.
+f.en Sends the hearing signal to the lateral lemniscus of the opposite side.
+s SP:NBK544297
+k contralateral lateral lemniscus
+
+@ superior-salivatory-nucleus
+d.pt Núcleo parassimpático do nervo facial, na ponte, lateral ao núcleo do nervo abducente e atrás do núcleo motor do nervo facial.
+d.en Parasympathetic nucleus of the facial nerve, in the pons, lateral to the nucleus of the abducens nerve and behind the motor nucleus of the facial nerve.
+f.pt Estimula a secreção das glândulas submandibular e sublingual.
+f.en Stimulates the secretion of the submandibular and sublingual glands.
+r medial: nucleus-of-abducens-nerve | anterior: motor-nucleus-of-facial-nerve | continues-as: facial-nerve
+s SP:NBK544297; SP:NBK546586
+k submandibular gland; sublingual gland
+
+@ inferior-salivatory-nucleus
+d.pt Núcleo parassimpático do nervo glossofaríngeo, atrás do núcleo ambíguo.
+d.en Parasympathetic nucleus of the glossopharyngeal nerve, behind the nucleus ambiguus.
+f.pt Origina as fibras parassimpáticas que chegam à glândula parótida.
+f.en Gives origin to the parasympathetic fibres that reach the parotid gland.
+m.pt No modelo, este núcleo fica à frente do núcleo ambíguo. Pelas fontes, ele fica atrás.
+m.en In the model, this nucleus lies in front of the nucleus ambiguus. According to the sources, it lies behind it.
+r anterior: nucleus-ambiguus | continues-as: glossopharyngeal-nerve
+s SP:NBK544297; SP:NBK534225
+k parotid gland
+
+@ base-of-peduncle
+d.pt Parte anterior do pedúnculo cerebral, que inclui o pilar do cérebro. Entre os dois pilares fica a fossa interpeduncular.
+d.en Anterior part of the cerebral peduncle, which includes the crus cerebri. The interpeduncular fossa lies between the two crura.
+f.pt Reúne as fibras que descem do córtex cerebral para a ponte, o bulbo e a medula espinal.
+f.en Gathers the fibres that descend from the cerebral cortex to the pons, the medulla and the spinal cord.
+s SP:NBK544297; GR:800-802
+k interpeduncular fossa; efferent fibers
+
+# Cerebellum
+@ superior-cerebellar-peduncle
+d.pt Feixe par que sai da parte superior e medial da substância branca do cerebelo e o liga ao mesencéfalo. O véu medular superior une os dois lados.
+d.en Paired bundle that emerges from the upper and medial part of the white matter of the cerebellum and connects it to the midbrain. The superior medullary velum joins the two sides.
+f.pt Contém as principais fibras eferentes do cerebelo.
+f.en Contains the main efferent fibres of the cerebellum.
+r posterior: cerebellum | medial: fourth-ventricle
+s GR:792; SP:NBK544297; SP:NBK546577; SP:NBK545251
+k efferent
+
+@ flocculus
+d.pt Pequeno lóbulo do cerebelo, à frente do lóbulo biventre e junto ao pedúnculo cerebelar médio. Forma com o nódulo o lobo floculonodular.
+d.en Small lobule of the cerebellum, in front of the biventral lobule and next to the middle cerebellar peduncle. With the nodule it forms the flocculonodular lobe.
+f.pt O lobo floculonodular atua no equilíbrio.
+f.en The flocculonodular lobe acts in balance.
+r posterior: biventral-lobule | supplied-by: anterior-inferior-cerebellar-artery
+s GR:791; SP:NBK545251; SP:NBK538167
+k flocculonodular lobe
+
+@ tonsil-of-cerebellum
+d.pt Lóbulo da face inferior do hemisfério cerebelar, junto à úvula do verme.
+d.en Lobule on the inferior surface of the cerebellar hemisphere, next to the uvula of the vermis.
+f.pt Faz parte do lobo posterior do cerebelo, que ajusta os movimentos.
+f.en Belongs to the posterior lobe of the cerebellum, which adjusts movement.
+c.pt Na malformação de Chiari I, as tonsilas do cerebelo descem pelo forame magno.
+c.en In Chiari I malformation, the cerebellar tonsils descend through the foramen magnum.
+r medial: uvula-of-vermis | supplied-by: posterior-inferior-cerebellar-artery
+s GR:791; SP:NBK526041; SP:NBK545251
+k chiari i malformation; foramen magnum

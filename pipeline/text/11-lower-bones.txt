@@ -1,0 +1,196 @@
+@ hip-bone
+d.pt Osso grande e irregular formado pela fusão do ílio, do ísquio e do púbis, que se encontram no acetábulo. Une-se ao do outro lado na sínfise púbica e ao sacro atrás.
+d.en Large, irregular bone formed by the fusion of the ilium, ischium and pubis, which meet in the acetabulum. It joins its fellow at the pubic symphysis and the sacrum behind.
+f.pt Recebe a cabeça do fêmur no acetábulo e forma as paredes laterais e anterior da cavidade pélvica.
+f.en Receives the head of the femur in the acetabulum and forms the side and front walls of the pelvic cavity.
+c.pt Pelo forame isquiático maior passam o nervo isquiático, os nervos glúteos superior e inferior e o nervo pudendo.
+c.en The greater sciatic foramen transmits the sciatic nerve, the superior and inferior gluteal nerves and the pudendal nerve.
+r articulates-with: sacrum, femur | adjacent: sciatic-n, superior-gluteal-n, pudendal-n
+s SP:NBK519524; SP:NBK545204; OS:8.3; GR:231-237
+k greater sciatic foramen; fusion
+
+@ femur
+d.pt Osso da coxa, o mais longo e forte do esqueleto. A cabeça se articula com o acetábulo; os côndilos, com a tíbia e a patela.
+d.en Bone of the thigh, the longest and strongest in the skeleton. Its head articulates with the acetabulum; its condyles, with the tibia and the patella.
+f.pt Transmite o peso do corpo do quadril ao joelho.
+f.en Transfers body weight from the hip to the knee.
+c.pt As fraturas intracapsulares do colo têm maior probabilidade de interromper o suprimento sanguíneo da artéria circunflexa femoral medial.
+c.en Intracapsular fractures of the neck are more likely to disrupt the blood supply from the medial circumflex femoral artery.
+m.pt O modelo de origem traz só o contorno do osso, e por isso ele aparece maciço no corte da exploração interna da coxa. As camadas da exploração interna do fêmur são deste atlas.
+m.en The source model has only the outline of the bone, so it looks solid in the section of the internal exploration of the thigh. The layers in the internal exploration of the femur come from this atlas.
+r articulates-with: hip-bone, tibia, patella | supplied-by: medial-circumflex-femoral-a
+s SP:NBK532982; OS:8.4; GR:242-248
+k intracapsular
+
+@ patella
+d.pt O maior osso sesamoide do corpo, dentro do tendão do quadríceps, à frente do joelho.
+d.en Largest sesamoid bone in the body, within the tendon of the quadriceps, in front of the knee joint.
+f.pt Aumenta o braço de alavanca do quadríceps na extensão do joelho e protege a articulação.
+f.en Increases the leverage of the quadriceps in extension of the knee and protects the joint.
+c.pt Na instabilidade patelar, ela desliza lateralmente durante a flexão e pode luxar.
+c.en In patellar instability it slips laterally during flexion and may dislocate.
+r articulates-with: femur | attached-to: quadriceps-femoris-m
+s SP:NBK519534; OS:8.4; GR:255-256
+k sesamoid; dislocates
+
+@ tibia
+d.pt Osso medial da perna, o que suporta o peso. Os côndilos se articulam com o fêmur; embaixo, forma o maléolo medial. A face medial fica logo sob a pele.
+d.en Medial bone of the leg, the weight-bearing one. Its condyles articulate with the femur; below, it forms the medial malleolus. Its medial surface lies just beneath the skin.
+f.pt Transmite o peso do corpo do fêmur ao tornozelo e ao pé.
+f.en Transfers body weight from the femur to the ankle and foot.
+m.pt No corte da exploração interna da perna, o osso aparece maciço: o modelo não traz a cavidade medular.
+m.en In the section of the internal exploration of the leg, the bone looks solid: the model lacks the medullary cavity.
+r articulates-with: femur, fibula, talus | attached-to: quadriceps-femoris-m | lateral: fibula
+s SP:NBK526053; OS:8.4; GR:256-260
+k weight bearing; subcutaneous
+
+@ fibula
+d.pt Osso lateral da perna, delgado, unido à tíbia em cima e embaixo. Não participa da articulação do joelho. A extremidade inferior forma o maléolo lateral.
+d.en Slender lateral bone of the leg, connected to the tibia above and below. It is excluded from the knee joint. Its lower end forms the lateral malleolus.
+f.pt Serve de fixação a músculos e estabiliza o tornozelo; não sustenta o peso do corpo.
+f.en Gives attachment to muscles and stabilises the ankle; it does not bear weight.
+c.pt O nervo fibular comum contorna o colo da fíbula e pode ser lesado ou comprimido ali.
+c.en The common fibular nerve runs around the neck of the fibula and may be injured or entrapped there.
+m.pt No corte da exploração interna da perna, o osso aparece maciço: o modelo não traz a cavidade medular.
+m.en In the section of the internal exploration of the leg, the bone looks solid: the model lacks the medullary cavity.
+r articulates-with: tibia, talus | adjacent: common-fibular-n
+s SP:NBK470591; OS:8.4; GR:260-262
+k lateral malleolus; entrapped
+
+@ talus
+d.pt O segundo maior osso do tarso. Sustenta a tíbia, apoia-se no calcâneo e se articula à frente com o navicular. Nenhum músculo se fixa nele.
+d.en Second largest bone of the tarsus. It supports the tibia, rests upon the calcaneus and articulates in front with the navicular. No muscle attaches to it.
+f.pt Transmite ao pé o peso recebido da tíbia.
+f.en Passes the weight received from the tibia to the foot.
+c.pt O suprimento sanguíneo é limitado; as fraturas desviadas têm risco relativamente alto de necrose avascular.
+c.en Its blood supply is limited; displaced fractures carry a relatively high risk of avascular necrosis.
+r articulates-with: tibia, fibula, calcaneus, navicular-b | supplied-by: posterior-tibial-a, fibular-a, anterior-tibial-a
+s SP:NBK541086; OS:8.4; GR:266-268
+k avascular necrosis; muscle attachment
+
+@ calcaneus
+d.pt O maior osso do tarso, que forma o calcanhar. O sustentáculo do tálus se projeta do lado medial, e o tendão do flexor longo do hálux corre no sulco abaixo dele.
+d.en Largest bone of the tarsus, forming the heel. The sustentaculum tali projects from its medial side, and the tendon of the flexor hallucis longus runs in the groove beneath it.
+f.pt Transmite o peso do corpo ao solo e serve de alavanca aos músculos da panturrilha.
+f.en Transmits the weight of the body to the ground and forms a lever for the calf muscles.
+c.pt A deformidade de Haglund é uma proeminência óssea posterossuperior, junto à inserção do tendão calcâneo.
+c.en Haglund deformity is a bony prominence at the posterior superior calcaneus, where the calcaneal tendon attaches.
+r articulates-with: talus, cuboid-b | attached-to: calcaneal-tendon | adjacent: flexor-hallucis-longus
+s SP:NBK519544; OS:8.4; GR:263-266
+k Haglund; lever
+
+@ navicular-b
+d.pt Osso do lado medial do tarso, entre o tálus e os três cuneiformes. A tuberosidade se projeta medialmente.
+d.en Bone of the medial side of the tarsus, between the talus and the three cuneiforms. Its tuberosity projects medially.
+f.pt Sustenta o arco longitudinal medial do pé e recebe o tendão do tibial posterior.
+f.en Supports the medial longitudinal arch of the foot and receives the tendon of the tibialis posterior.
+v.pt Pode haver um navicular acessório, de um centro de ossificação secundário.
+v.en An accessory navicular may be present, from a secondary ossification centre.
+r articulates-with: talus, medial-cuneiform-b, intermediate-cuneiform-b, lateral-cuneiform-b, cuboid-b | attached-to: tibialis-posterior-m
+s SP:NBK547675; OS:8.4; GR:270
+k accessory navicular; medial longitudinal arch
+
+@ cuboid-b
+d.pt Osso do lado lateral do tarso, entre o calcâneo e o quarto e o quinto metatarsais.
+d.en Bone of the lateral side of the tarsus, between the calcaneus and the fourth and fifth metatarsal bones.
+f.pt Sustenta a parte lateral do pé.
+f.en Supports the lateral part of the foot.
+r articulates-with: calcaneus, lateral-cuneiform-b, fourth-metatarsal-b, fifth-metatarsal-b
+s OS:8.4; GR:269-270
+k pyramidal
+
+@ medial-cuneiform-b
+d.pt O maior dos três cuneiformes, no lado medial do pé.
+d.en Largest of the three cuneiforms, at the medial side of the foot.
+f.pt Sustenta o primeiro metatarsal e recebe parte do tibial anterior e do fibular longo.
+f.en Supports the first metatarsal bone and receives part of the tibialis anterior and of the fibularis longus.
+r articulates-with: navicular-b, intermediate-cuneiform-b, first-metatarsal-b, second-metatarsal-b | attached-to: tibialis-anterior-m, fibularis-longus-m
+s OS:8.4; GR:270-271; SP:NBK546650
+k largest
+
+@ intermediate-cuneiform-b
+d.pt O menor dos três cuneiformes, entre os outros dois.
+d.en Smallest of the three cuneiforms, between the other two.
+f.pt Sustenta o segundo metatarsal.
+f.en Supports the second metatarsal bone.
+r articulates-with: navicular-b, medial-cuneiform-b, lateral-cuneiform-b, second-metatarsal-b
+s OS:8.4; SP:NBK549872; GR:271
+k wedge like form
+
+@ lateral-cuneiform-b
+d.pt Osso em cunha entre o cuneiforme intermédio e o cuboide.
+d.en Wedge-shaped bone between the intermediate cuneiform and the cuboid.
+f.pt Sustenta o terceiro metatarsal.
+f.en Supports the third metatarsal bone.
+r articulates-with: navicular-b, intermediate-cuneiform-b, cuboid-b, third-metatarsal-b
+s OS:8.4; SP:NBK549872; GR:271
+k wedge shaped
+
+@ metatarsal-bones
+d.pt Cinco ossos do pé, numerados a partir do lado medial, entre o tarso e as falanges. O segundo é o mais longo.
+d.en Five bones of the foot, numbered from the medial side, between the tarsal bones and the phalanges. The second is the longest.
+f.pt Sustentam o peso na parte anterior do pé.
+f.en Support body weight in the forefoot.
+c.pt A lesão de Lisfranc rompe a articulação do cuneiforme medial com a base do segundo metatarsal.
+c.en A Lisfranc injury disrupts the articulation between the medial cuneiform and the base of the second metatarsal.
+r articulates-with: phalanges-of-foot, medial-cuneiform-b, intermediate-cuneiform-b, lateral-cuneiform-b, cuboid-b
+s SP:NBK549872; OS:8.4; GR:272-275
+k Lisfranc
+
+@ phalanges-of-foot
+d.pt Quatorze ossos dos dedos do pé: três em cada dedo e dois no hálux.
+d.en Fourteen bones of the toes: three in each toe and two in the great toe.
+f.pt Sustentam os dedos do pé.
+f.en Support the toes.
+r articulates-with: metatarsal-bones
+s OS:8.4; GR:275-276
+k big toe
+
+@ thyroid-cartilage
+d.pt A maior cartilagem da laringe. Suas duas lâminas se unem na frente e formam a proeminência laríngea (pomo de Adão). O corno inferior se articula com a cartilagem cricóidea.
+d.en Largest cartilage of the larynx. Its two laminae fuse in front and form the laryngeal prominence (Adam's apple). Its inferior horn articulates with the cricoid cartilage.
+f.pt Protege as pregas vocais, que se fixam na sua face interna.
+f.en Shields the vocal folds, which attach to its inner surface.
+r articulates-with: cricoid-cartilage | superior: hyoid-b | inferior: cricoid-cartilage
+s SP:NBK553185; OS:22.1; GR:1073-1074
+k laryngeal prominence; vocal cords
+
+@ cricoid-cartilage
+d.pt Cartilagem em forma de anel de sinete, com uma lâmina posterior e um arco anterior. É o único anel cartilagíneo completo do esqueleto da laringe.
+d.en Signet-ring-shaped cartilage, with a posterior lamina and an anterior arch. It is the only complete cartilaginous ring of the laryngeal skeleton.
+f.pt Mantém aberta a via aérea e sustenta as cartilagens aritenóideas.
+f.en Keeps the airway open and supports the arytenoid cartilages.
+c.pt É referência na cricotireoidotomia, acesso de emergência feito entre ela e a cartilagem tireóidea.
+c.en It is a landmark for cricothyroidotomy, the emergency airway access made between it and the thyroid cartilage.
+r articulates-with: thyroid-cartilage, arytenoid-cartilage | superior: thyroid-cartilage | inferior: trachea
+s SP:NBK539821; SP:NBK553185; GR:1074-1075
+k signet ring; cricothyroidotomy
+
+@ arytenoid-cartilage
+d.pt Cartilagem par em forma de pirâmide, sobre a margem superior da lâmina da cricóidea. O processo vocal dá fixação ao ligamento vocal; o processo muscular, aos músculos cricoaritenóideos.
+d.en Paired, pyramid-shaped cartilage on the upper border of the lamina of the cricoid cartilage. Its vocal process gives attachment to the vocal ligament; its muscular process, to the crico-arytenoid muscles.
+f.pt Move as pregas vocais; é essencial à produção da voz.
+f.en Moves the vocal folds, which is essential to the production of vocal sound.
+r articulates-with: cricoid-cartilage | attached-to: posterior-crico-arytenoid-m, lateral-crico-arytenoid-m, thyro-arytenoid-m
+s SP:NBK513252; SP:NBK553185; GR:1075
+k vocal ligament
+
+@ epiglottis
+d.pt Lâmina de cartilagem elástica em forma de folha, atrás da raiz da língua e à frente da entrada da laringe. O pecíolo se prende ao ângulo da cartilagem tireóidea.
+d.en Leaf-shaped lamella of elastic cartilage behind the root of the tongue and in front of the entrance to the larynx. Its stalk is attached to the angle of the thyroid cartilage.
+f.pt Cobre a entrada da laringe na deglutição e impede a passagem de alimento para a traqueia.
+f.en Covers the entrance to the larynx in swallowing and keeps food out of the trachea.
+r attached-to: thyroid-cartilage | anterior: tongue
+s SP:NBK553185; SP:NBK538202; OS:22.1; GR:1075-1076
+k swallowing; elastic cartilage
+
+@ nasal-septal-cartilage
+d.pt Lâmina de cartilagem que forma a parte anterior do septo nasal. Une-se atrás ao vômer e à lâmina perpendicular do etmoide.
+d.en Plate of cartilage that forms the anterior part of the nasal septum. Behind, it joins the vomer and the perpendicular plate of the ethmoid.
+f.pt Separa as cavidades nasais e sustenta o dorso do nariz.
+f.en Separates the nasal cavities and supports the nose.
+c.pt O desvio do septo pode dificultar a passagem do ar.
+c.en Deviation of the septum may obstruct the passage of air.
+r articulates-with: vomer, ethmoid-b, nasal-b
+s OS:7.2; SP:NBK541117; SP:NBK499826; GR:992-994
+k septal deviation

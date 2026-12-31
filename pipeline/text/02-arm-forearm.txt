@@ -1,0 +1,401 @@
+@ coracobrachialis-m
+d.pt O menor músculo do compartimento anterior do braço, situado na parte superior e medial. É perfurado pelo nervo musculocutâneo.
+d.en Smallest muscle of the anterior compartment of the arm, situated at its upper and medial part. It is pierced by the musculocutaneous nerve.
+f.pt Flete e aduz o braço na articulação do ombro.
+f.en Flexes and adducts the arm at the shoulder joint.
+o.pt Ápice do processo coracoide da escápula, em comum com a cabeça curta do bíceps.
+o.en Apex of the coracoid process of the scapula, in common with the short head of the biceps.
+i.pt Meio da face medial do úmero.
+i.en Middle of the medial surface of the humerus.
+n.pt Nervo musculocutâneo.
+n.en Musculocutaneous nerve.
+v.pt Podem existir ventres adicionais.
+v.en Additional bellies may occur.
+r innervated-by: musculocutaneous-n | attached-to: scapula, humerus | adjacent: short-head-of-biceps-brachii
+s SP:NBK554420; OS:11.5; GR:443
+k pierce
+
+@ biceps-brachii-m
+d.pt Músculo fusiforme de duas cabeças, na frente do braço. A cabeça curta vem do processo coracoide; a longa, da borda superior da cavidade glenoidal, e seu tendão percorre o sulco intertubercular do úmero.
+d.en Fusiform muscle with two heads on the front of the arm. The short head comes from the coracoid process; the long head from the upper margin of the glenoid cavity, its tendon running in the intertubercular groove of the humerus.
+f.pt Flete o antebraço e, com o cotovelo fletido, é o supinador mais potente. Auxilia a flexão do ombro.
+f.en Flexes the forearm and, with the elbow flexed, is its most powerful supinator. Assists flexion of the shoulder.
+o.pt Cabeça curta: processo coracoide. Cabeça longa: tubérculo supraglenoidal da escápula e lábio glenoidal.
+o.en Short head: coracoid process. Long head: supraglenoid tubercle of the scapula and glenoid labrum.
+i.pt Tuberosidade do rádio e, pela aponeurose bicipital, fáscia do antebraço.
+i.en Radial tuberosity and, through the bicipital aponeurosis, the fascia of the forearm.
+n.pt Nervo musculocutâneo (C5, C6).
+n.en Musculocutaneous nerve (C5, C6).
+v.pt Cerca de 30% dos adultos têm alguma variação de origem. Cabeças supranumerárias aparecem em 2% a 5% das pessoas.
+v.en About 30% of adults have some variation in its origin. Supernumerary heads occur in 2% to 5% of people.
+c.pt A artéria braquial pode ser palpada profundamente ao bíceps. A ruptura do tendão da cabeça longa retrai o ventre muscular e produz a chamada deformidade de Popeye.
+c.en The brachial artery can be palpated deep to the biceps. Rupture of the long head tendon lets the muscle belly retract and gives the so-called Popeye deformity.
+r innervated-by: musculocutaneous-n | supplied-by: brachial-a | attached-to: scapula, radius | posterior: brachialis-m
+s SP:NBK519538; GR:443-444
+k supinator; popeye deformity
+
+@ brachialis-m
+d.pt Músculo que cobre a frente da articulação do cotovelo e a metade inferior do úmero, profundamente ao bíceps. O nervo musculocutâneo passa entre os dois.
+d.en Muscle that covers the front of the elbow joint and the lower half of the humerus, deep to the biceps. The musculocutaneous nerve passes between the two.
+f.pt Flete o antebraço no cotovelo.
+f.en Flexes the forearm at the elbow.
+o.pt Metade inferior da face anterior do úmero e septos intermusculares.
+o.en Lower half of the front of the humerus and intermuscular septa.
+i.pt Tuberosidade da ulna e processo coronoide.
+i.en Tuberosity of the ulna and coronoid process.
+n.pt Nervo musculocutâneo; com frequência, também o nervo radial na parte lateral.
+n.en Musculocutaneous nerve; often also the radial nerve in the lateral part.
+v.pt Um braquial acessório, descrito em estudos anatômicos, pode cruzar o nervo mediano e a artéria braquial.
+v.en An accessory brachialis, described in anatomical studies, may cross the median nerve and the brachial artery.
+c.pt O braquial costuma ser dividido nos acessos anterior e anterolateral ao úmero. A divisão anterolateral pode lesar ramos nervosos laterais.
+c.en The brachialis is typically split in the anterior and anterolateral approaches to the humerus. An anterolateral split may damage its lateral nerve branches.
+r innervated-by: musculocutaneous-n, radial-n | attached-to: humerus, ulna | anterior: biceps-brachii-m | lateral: brachioradialis-m
+s SP:NBK551630; GR:444
+k anterolateral; dual innervation
+
+@ triceps-brachii-m
+d.pt Grande músculo do compartimento posterior do braço, ao longo de toda a face dorsal do úmero. As cabeças longa, lateral e medial se unem em um tendão. O nervo radial e a artéria braquial profunda descem no sulco do nervo radial, entre as cabeças lateral e medial.
+d.en Large muscle of the posterior compartment of the arm, extending along the whole dorsal surface of the humerus. Its long, lateral and medial heads join in a single tendon. The radial nerve and the deep brachial artery descend in the radial groove, between the lateral and medial heads.
+f.pt Estende o antebraço. A cabeça longa também ajuda a estender e aduzir o braço.
+f.en Extends the forearm. The long head also assists extension and adduction of the arm.
+o.pt Cabeça longa: tubérculo infraglenoidal da escápula. Cabeça lateral: úmero, acima do sulco do nervo radial. Cabeça medial: úmero, abaixo do sulco.
+o.en Long head: infraglenoid tubercle of the scapula. Lateral head: humerus, above the radial groove. Medial head: humerus, below the groove.
+i.pt Olécrano da ulna.
+i.en Olecranon of the ulna.
+n.pt Nervo radial.
+n.en Radial nerve.
+v.pt Uma cabeça acessória é rara e pode vir do úmero, da cápsula do ombro ou do processo coracoide.
+v.en An accessory head is rare and may come from the humerus, the shoulder capsule or the coracoid process.
+c.pt A lesão do nervo radial no sulco ocorre mais na parte distal, além da origem dos ramos para o tríceps.
+c.en Injury of the radial nerve in the groove occurs mostly in its distal part, beyond the origin of the nerves to the triceps.
+r innervated-by: radial-n | supplied-by: deep-brachial-a | attached-to: scapula, humerus, ulna | adjacent: anconeus-m
+s SP:NBK536996; SP:NBK554420; GR:444
+k radial groove; olecranon
+
+@ anconeus-m
+d.pt Pequeno músculo triangular atrás da articulação do cotovelo, que parece uma continuação do tríceps braquial.
+d.en Small triangular muscle on the back of the elbow joint that appears to be a continuation of the triceps brachii.
+f.pt Auxilia o tríceps na extensão do antebraço.
+f.en Assists the triceps in extending the forearm.
+o.pt Face posterior do epicôndilo lateral do úmero.
+o.en Back of the lateral epicondyle of the humerus.
+i.pt Lateral do olécrano e quarto superior da face posterior da ulna.
+i.en Side of the olecranon and upper fourth of the dorsal surface of the ulna.
+n.pt Nervo radial.
+n.en Radial nerve.
+r innervated-by: radial-n | attached-to: humerus, ulna | adjacent: triceps-brachii-m, extensor-carpi-ulnaris
+s SP:NBK554514; SP:NBK539760; GR:453-454
+k continuation of triceps
+
+@ pronator-teres
+d.pt Músculo superficial da frente do antebraço, com uma cabeça umeral maior e uma ulnar profunda. Forma o limite medial da fossa cubital. O nervo mediano entra no antebraço entre as duas cabeças.
+d.en Superficial muscle of the front of the forearm with a larger humeral head and a deep ulnar head. It forms the medial border of the cubital fossa. The median nerve enters the forearm between the two heads.
+f.pt Prona o antebraço e auxilia a flexão do cotovelo.
+f.en Pronates the forearm and assists flexion of the elbow.
+o.pt Cabeça umeral: logo acima do epicôndilo medial. Cabeça ulnar: processo coronoide da ulna.
+o.en Humeral head: just above the medial epicondyle. Ulnar head: coronoid process of the ulna.
+i.pt Meio da face lateral do rádio.
+i.en Middle of the lateral surface of the radius.
+n.pt Nervo mediano.
+n.en Median nerve.
+v.pt A cabeça ulnar pode faltar. Em um estudo com 60 membros, ela estava presente em 78,3%.
+v.en The ulnar head may be absent. In a study of 60 limbs it was present in 78.3%.
+c.pt A compressão do nervo mediano entre as duas cabeças é uma das causas da síndrome do pronador.
+c.en Compression of the median nerve between the two heads is one of the causes of pronator syndrome.
+r innervated-by: median-n | attached-to: humerus, ulna, radius | medial: flexor-carpi-radialis
+s SP:NBK580564; GR:446
+k cubital fossa; pronator syndrome
+
+@ flexor-carpi-radialis
+d.pt Músculo superficial da frente do antebraço, medial ao pronador redondo e lateral ao palmar longo. O tendão ocupa mais da metade inferior do comprimento do músculo.
+d.en Superficial muscle of the front of the forearm, medial to the pronator teres and lateral to the palmaris longus. Its tendon occupies more than the lower half of its length.
+f.pt Flete e abduz a mão no punho.
+f.en Flexes and abducts the hand at the wrist.
+o.pt Epicôndilo medial do úmero, pelo tendão comum.
+o.en Medial epicondyle of the humerus, by the common tendon.
+i.pt Base do segundo metacarpal, com expansão para o terceiro.
+i.en Base of the second metacarpal bone, with a slip to the third.
+n.pt Nervo mediano.
+n.en Median nerve.
+c.pt No acesso volar ao rádio, o plano internervoso distal fica entre o braquiorradial e o flexor radial do carpo.
+c.en In the volar approach to the radius, the distal internervous plane lies between the brachioradialis and the flexor carpi radialis.
+r innervated-by: median-n | attached-to: humerus | lateral: pronator-teres | medial: palmaris-longus-m
+s SP:NBK554514; SP:NBK526110; OS:11.5; GR:446
+k internervous plane
+
+@ palmaris-longus-m
+d.pt Músculo delgado e fusiforme, medial ao flexor radial do carpo. O tendão fino e achatado passa sobre o retináculo dos músculos flexores.
+d.en Slender, fusiform muscle medial to the flexor carpi radialis. Its slim, flattened tendon passes over the flexor retinaculum.
+f.pt Flexor fraco da mão; tensiona a aponeurose palmar.
+f.en Weak flexor of the hand; tightens the palmar aponeurosis.
+o.pt Epicôndilo medial do úmero.
+o.en Medial epicondyle of the humerus.
+i.pt Retináculo dos músculos flexores e aponeurose palmar.
+i.en Flexor retinaculum and palmar aponeurosis.
+n.pt Nervo mediano.
+n.en Median nerve.
+v.pt É considerado vestigial. Falta, em um ou nos dois lados, em cerca de 14% da população.
+v.en It is considered vestigial. It is absent, on one or both sides, in about 14% of the population.
+r innervated-by: median-n | attached-to: humerus, palmar-aponeurosis | lateral: flexor-carpi-radialis | medial: flexor-carpi-ulnaris
+s SP:NBK536975; SP:NBK554514; SP:NBK519516; GR:446
+k vestigial
+
+@ flexor-carpi-ulnaris
+d.pt Músculo do lado ulnar do antebraço, com cabeças umeral e ulnar unidas por um arco tendíneo. O nervo ulnar entra no antebraço entre as duas cabeças. No punho, o nervo fica lateral ao tendão.
+d.en Muscle of the ulnar side of the forearm, with humeral and ulnar heads joined by a tendinous arch. The ulnar nerve enters the forearm between the two heads. At the wrist the nerve lies lateral to the tendon.
+f.pt Flete e aduz a mão no punho.
+f.en Flexes and adducts the hand at the wrist.
+o.pt Epicôndilo medial do úmero; olécrano e margem posterior da ulna.
+o.en Medial epicondyle of the humerus; olecranon and dorsal border of the ulna.
+i.pt Pisiforme e, por ligamentos, hamato e quinto metacarpal.
+i.en Pisiform and, through ligaments, hamate and fifth metacarpal bone.
+n.pt Nervo ulnar.
+n.en Ulnar nerve.
+c.pt A artéria ulnar corre lateral ao tendão e ao nervo ulnar; ambos ficam expostos a lesão nas dissecções da região.
+c.en The ulnar artery runs lateral to the tendon and the ulnar nerve; both are exposed to injury in dissections of this area.
+r innervated-by: ulnar-n | attached-to: humerus, ulna, pisiform-bone | lateral: ulnar-a, palmaris-longus-m
+s SP:NBK526051; GR:447-448
+k tendinous arch
+
+@ flexor-digitorum-superficialis
+d.pt O maior músculo do grupo superficial da frente do antebraço, sob os demais flexores superficiais e à frente do flexor profundo. O nervo mediano e a artéria ulnar passam entre as cabeças umeroulnar e radial.
+d.en Largest muscle of the superficial group of the front of the forearm, beneath the other superficial flexors and in front of the deep flexor. The median nerve and the ulnar artery pass between the humero-ulnar and radial heads.
+f.pt Flete a articulação interfalângica proximal dos quatro dedos mediais; auxilia a flexão da mão.
+f.en Flexes the proximal interphalangeal joint of the four medial fingers; assists flexion of the hand.
+o.pt Epicôndilo medial do úmero, processo coronoide da ulna e linha oblíqua do rádio.
+o.en Medial epicondyle of the humerus, coronoid process of the ulna and oblique line of the radius.
+i.pt Falanges médias dos quatro dedos mediais.
+i.en Middle phalanges of the four medial fingers.
+n.pt Nervo mediano (C7, C8, T1).
+n.en Median nerve (C7, C8, T1).
+v.pt O tendão para o quinto dedo pode faltar.
+v.en The tendon to the fifth digit may be absent.
+r innervated-by: median-n | supplied-by: ulnar-a | attached-to: humerus, ulna, radius | posterior: flexor-digitorum-profundus, flexor-pollicis-longus | anterior: palmaris-longus-m, flexor-carpi-radialis
+s SP:NBK539723; GR:447-448
+k proximal interphalangeal joint
+
+@ flexor-digitorum-profundus
+d.pt Músculo profundo do lado ulnar do antebraço. Seus quatro tendões atravessam o túnel do carpo atrás dos tendões do flexor superficial.
+d.en Deep muscle of the ulnar side of the forearm. Its four tendons cross the carpal tunnel behind those of the superficial flexor.
+f.pt Flete as articulações interfalângicas distais dos quatro dedos mediais.
+f.en Flexes the distal interphalangeal joints of the four medial fingers.
+o.pt Três quartos superiores da ulna e membrana interóssea do antebraço.
+o.en Upper three-fourths of the ulna and interosseous membrane of the forearm.
+i.pt Bases das falanges distais dos quatro dedos mediais.
+i.en Bases of the distal phalanges of the four medial fingers.
+n.pt Nervo interósseo anterior, do mediano (dedos 2 e 3); nervo ulnar (dedos 4 e 5).
+n.en Anterior interosseous nerve, from the median (digits 2 and 3); ulnar nerve (digits 4 and 5).
+c.pt O flexor profundo e o flexor ulnar do carpo são os únicos músculos da frente do antebraço que não dependem só do nervo mediano.
+c.en The deep flexor and the flexor carpi ulnaris are the only muscles of the anterior forearm not exclusively innervated by the median nerve.
+r innervated-by: anterior-interosseous-nerve-of-forearm, ulnar-n | supplied-by: common-interosseous-a | attached-to: ulna | anterior: flexor-digitorum-superficialis | adjacent: flexor-pollicis-longus
+s SP:NBK526046; SP:NBK554514; GR:447-448
+k carpal tunnel
+
+@ flexor-pollicis-longus
+d.pt Músculo profundo do lado radial do antebraço. O tendão passa sob o retináculo dos músculos flexores, dentro da bolsa radial, até o polegar.
+d.en Deep muscle of the radial side of the forearm. Its tendon passes beneath the flexor retinaculum, inside the radial bursa, to the thumb.
+f.pt Flete as falanges do polegar.
+f.en Flexes the phalanges of the thumb.
+o.pt Face anterior do rádio e membrana interóssea.
+o.en Volar surface of the radius and interosseous membrane.
+i.pt Base da falange distal do polegar.
+i.en Base of the distal phalanx of the thumb.
+n.pt Nervo interósseo anterior, ramo do mediano.
+n.en Anterior interosseous nerve, a branch of the median nerve.
+v.pt Uma cabeça acessória pode vir do flexor superficial, do processo coronoide ou do epicôndilo medial.
+v.en An accessory head may arise from the superficial flexor, the coronoid process or the medial epicondyle.
+c.pt O nervo e a artéria interósseos anteriores descem sobre a membrana interóssea, entre este músculo e o flexor profundo dos dedos.
+c.en The anterior interosseous nerve and artery descend on the interosseous membrane, between this muscle and the flexor digitorum profundus.
+r innervated-by: anterior-interosseous-nerve-of-forearm | attached-to: radius | medial: flexor-digitorum-profundus | posterior: pronator-quadratus
+s SP:NBK538490; GR:449
+k radial bursa
+
+@ pronator-quadratus
+d.pt Pequeno músculo plano e quadrilátero que se estende diante das partes inferiores do rádio e da ulna, sob os tendões flexores longos.
+d.en Small, flat, quadrilateral muscle that extends across the front of the lower parts of the radius and ulna, deep to the long flexor tendons.
+f.pt Prona o antebraço.
+f.en Pronates the forearm.
+o.pt Quarto inferior da face anterior da ulna.
+o.en Lower fourth of the volar surface of the ulna.
+i.pt Quarto inferior da face anterior do rádio.
+i.en Lower fourth of the volar surface of the radius.
+n.pt Nervo interósseo anterior, ramo do mediano.
+n.en Anterior interosseous nerve, a branch of the median nerve.
+c.pt O espaço de Parona fica entre este músculo e os tendões flexores longos.
+c.en The space of Parona lies between this muscle and the long flexor tendons.
+r innervated-by: anterior-interosseous-nerve-of-forearm | attached-to: ulna, radius | anterior: flexor-pollicis-longus, flexor-digitorum-profundus
+s SP:NBK538490; SP:NBK536975; GR:449-450
+k parona
+
+@ brachioradialis-m
+d.pt Músculo mais superficial do lado radial do antebraço. Pertence ao compartimento extensor, mas atua como flexor. Forma o limite lateral da fossa cubital; o nervo radial passa entre ele e o braquial.
+d.en Most superficial muscle on the radial side of the forearm. It belongs to the extensor compartment but acts as a flexor. It forms the lateral boundary of the cubital fossa; the radial nerve lies between it and the brachialis.
+f.pt Flete o antebraço no cotovelo.
+f.en Flexes the forearm at the elbow.
+o.pt Dois terços superiores da crista supraepicondilar lateral do úmero.
+o.en Upper two-thirds of the lateral supracondylar ridge of the humerus.
+i.pt Base do processo estiloide do rádio, no lado lateral.
+i.en Lateral side of the base of the styloid process of the radius.
+n.pt Nervo radial.
+n.en Radial nerve.
+c.pt É referência no acesso volar ao rádio (Henry). O ramo superficial do nervo radial emerge entre ele e o extensor radial longo do carpo.
+c.en It is a landmark in the volar (Henry) approach to the radius. The superficial branch of the radial nerve emerges between it and the extensor carpi radialis longus.
+r innervated-by: radial-n | attached-to: humerus, radius | medial: brachialis-m | adjacent: extensor-carpi-radialis-longus
+s SP:NBK526110; SP:NBK554514; GR:451
+k henry approach; cubital fossa
+
+@ extensor-carpi-radialis-longus
+d.pt Músculo do lado radial do antebraço, em parte coberto pelo braquiorradial. O tendão corre pela margem lateral do rádio e passa sob o retináculo dos músculos extensores.
+d.en Muscle of the radial side of the forearm, partly covered by the brachioradialis. Its tendon runs along the lateral border of the radius and passes beneath the extensor retinaculum.
+f.pt Estende e abduz a mão no punho.
+f.en Extends and abducts the hand at the wrist.
+o.pt Terço inferior da crista supraepicondilar lateral do úmero.
+o.en Lower third of the lateral supracondylar ridge of the humerus.
+i.pt Base do segundo metacarpal.
+i.en Base of the second metacarpal bone.
+n.pt Nervo radial.
+n.en Radial nerve.
+r innervated-by: radial-n | attached-to: humerus | adjacent: brachioradialis-m | posterior: extensor-carpi-radialis-brevis
+s SP:NBK554514; SP:NBK539719; SP:NBK534805; GR:452
+k second metacarpal
+
+@ extensor-carpi-radialis-brevis
+d.pt Músculo mais curto e espesso que o extensor radial longo do carpo, que o cobre. Os tendões do abdutor longo e do extensor curto do polegar cruzam sobre o seu tendão.
+d.en Shorter and thicker than the extensor carpi radialis longus, which covers it. The tendons of the abductor pollicis longus and extensor pollicis brevis cross over its tendon.
+f.pt Estende e abduz a mão no punho, junto com o extensor radial longo do carpo.
+f.en Extends and abducts the hand at the wrist, together with the extensor carpi radialis longus.
+o.pt Epicôndilo lateral do úmero, pelo tendão extensor comum.
+o.en Lateral epicondyle of the humerus, by the common extensor tendon.
+i.pt Base do terceiro metacarpal.
+i.en Base of the third metacarpal bone.
+n.pt Ramo profundo do nervo radial (C7, C8).
+n.en Deep branch of the radial nerve (C7, C8).
+c.pt Sua origem no epicôndilo lateral é a mais associada à epicondilite lateral, o cotovelo de tenista.
+c.en Its origin at the lateral epicondyle is the one most often linked to lateral epicondylitis, or tennis elbow.
+r innervated-by: deep-branch-of-radial-n | supplied-by: radial-a | attached-to: humerus | anterior: extensor-carpi-radialis-longus
+s SP:NBK539719; GR:452
+k lateral epicondylitis; tennis elbow
+
+@ extensor-digitorum
+d.pt Músculo do dorso do antebraço que se divide em quatro tendões. Eles passam sob o retináculo dos músculos extensores e divergem no dorso da mão.
+d.en Muscle of the back of the forearm that divides into four tendons. They pass beneath the extensor retinaculum and diverge on the back of the hand.
+f.pt Estende os quatro dedos mediais e auxilia a extensão da mão.
+f.en Extends the four medial fingers and assists extension of the hand.
+o.pt Epicôndilo lateral do úmero, pelo tendão extensor comum.
+o.en Lateral epicondyle of the humerus, by the common extensor tendon.
+i.pt Falanges médias e distais dos quatro dedos mediais.
+i.en Second and third phalanges of the four medial fingers.
+n.pt Nervo interósseo posterior, ramo do radial.
+n.en Posterior interosseous nerve, from the radial nerve.
+r innervated-by: posterior-interosseous-nerve-of-forearm | attached-to: humerus | lateral: extensor-carpi-radialis-brevis | medial: extensor-digiti-minimi
+s SP:NBK534805; SP:NBK534840; GR:452
+k extensor retinaculum
+
+@ extensor-digiti-minimi
+d.pt Músculo delgado situado medialmente ao extensor dos dedos, ao qual costuma estar unido. O tendão passa atrás da articulação radiulnar distal.
+d.en Slender muscle on the medial side of the extensor digitorum, with which it is generally connected. Its tendon runs behind the distal radio-ulnar joint.
+f.pt Estende o dedo mínimo.
+f.en Extends the little finger.
+o.pt Tendão extensor comum.
+o.en Common extensor tendon.
+i.pt Expansão extensora do dedo mínimo.
+i.en Extensor expansion of the little finger.
+n.pt Nervo interósseo posterior, ramo do radial.
+n.en Posterior interosseous nerve, from the radial nerve.
+r innervated-by: posterior-interosseous-nerve-of-forearm | lateral: extensor-digitorum | medial: extensor-carpi-ulnaris
+s SP:NBK534840; SP:NBK534805; GR:453-454
+k distal radio-ulnar joint
+
+@ extensor-carpi-ulnaris
+d.pt Músculo alongado, o mais medial do compartimento extensor do antebraço. O tendão corre em um sulco entre a cabeça e o processo estiloide da ulna.
+d.en Elongated muscle, the most medial of the extensor compartment of the forearm. Its tendon runs in a groove between the head and the styloid process of the ulna.
+f.pt Estende e aduz a mão no punho e contribui para a estabilidade medial do punho.
+f.en Extends and adducts the hand at the wrist and contributes to its medial stability.
+o.pt Epicôndilo lateral do úmero e margem posterior da ulna.
+o.en Lateral epicondyle of the humerus and dorsal border of the ulna.
+i.pt Base do quinto metacarpal.
+i.en Base of the fifth metacarpal bone.
+n.pt Nervo interósseo posterior (C7, C8), ramo do radial.
+n.en Posterior interosseous nerve (C7, C8), from the radial nerve.
+c.pt A subluxação do tendão é uma das lesões que podem exigir intervenção cirúrgica.
+c.en Subluxation of the tendon is one of the injuries that may require surgical intervention.
+r innervated-by: posterior-interosseous-nerve-of-forearm | supplied-by: posterior-interosseous-a | attached-to: humerus, ulna | lateral: extensor-digiti-minimi | adjacent: anconeus-m
+s SP:NBK539760; GR:453-454
+k subluxation; medial stability
+
+@ supinator
+d.pt Músculo largo que envolve o terço superior do rádio, com dois planos de fibras. O ramo profundo do nervo radial passa entre eles e dali segue como nervo interósseo posterior.
+d.en Broad muscle curved around the upper third of the radius, with two planes of fibres. The deep branch of the radial nerve passes between them and continues as the posterior interosseous nerve.
+f.pt Supina o antebraço.
+f.en Supinates the forearm.
+o.pt Epicôndilo lateral do úmero, ligamentos colateral radial e anular e ulna, abaixo da incisura radial.
+o.en Lateral epicondyle of the humerus, radial collateral and annular ligaments and ulna, below the radial notch.
+i.pt Face lateral do terço superior do rádio.
+i.en Lateral surface of the upper third of the radius.
+n.pt Ramo profundo do nervo radial.
+n.en Deep branch of the radial nerve.
+r innervated-by: deep-branch-of-radial-n | attached-to: humerus, ulna, radius | inferior: abductor-pollicis-longus
+s SP:NBK534840; SP:NBK534805; GR:453-455
+k posterior interosseous nerve
+
+@ abductor-pollicis-longus
+d.pt Músculo profundo do dorso do antebraço, logo abaixo do supinador. Com o extensor curto do polegar, forma o limite lateral da tabaqueira anatômica.
+d.en Deep muscle of the back of the forearm, immediately below the supinator. With the extensor pollicis brevis it forms the lateral border of the anatomical snuffbox.
+f.pt Abduz o polegar e a mão.
+f.en Abducts the thumb and the hand.
+o.pt Faces posteriores da ulna e do rádio e membrana interóssea.
+o.en Dorsal surfaces of the ulna and radius and interosseous membrane.
+i.pt Base do primeiro metacarpal.
+i.en Base of the first metacarpal bone.
+n.pt Nervo interósseo posterior, ramo do radial.
+n.en Posterior interosseous nerve, from the radial nerve.
+r innervated-by: posterior-interosseous-nerve-of-forearm | attached-to: ulna, radius, first-metacarpal-bone | superior: supinator | adjacent: extensor-pollicis-brevis
+s SP:NBK482228; SP:NBK534840; GR:455
+k snuffbox
+
+@ extensor-pollicis-brevis
+d.pt Músculo profundo do dorso do antebraço, medial ao abdutor longo do polegar e unido a ele. Os dois tendões passam no mesmo sulco, no lado lateral da extremidade distal do rádio.
+d.en Deep muscle of the back of the forearm, medial to the abductor pollicis longus and closely connected with it. Both tendons pass in the same groove on the lateral side of the lower end of the radius.
+f.pt Estende a falange proximal do polegar.
+f.en Extends the proximal phalanx of the thumb.
+o.pt Face posterior do rádio e membrana interóssea.
+o.en Dorsal surface of the radius and interosseous membrane.
+i.pt Base da falange proximal do polegar.
+i.en Base of the first phalanx of the thumb.
+n.pt Nervo interósseo posterior, ramo do radial.
+n.en Posterior interosseous nerve, from the radial nerve.
+r innervated-by: posterior-interosseous-nerve-of-forearm | attached-to: radius | lateral: abductor-pollicis-longus
+s SP:NBK534840; SP:NBK482228; GR:455-456
+k same groove
+
+@ extensor-pollicis-longus
+d.pt Músculo profundo do dorso do antebraço, maior que o extensor curto do polegar. O tendão cruza obliquamente os dos extensores radiais do carpo e forma o limite medial da tabaqueira anatômica.
+d.en Deep muscle of the back of the forearm, larger than the extensor pollicis brevis. Its tendon obliquely crosses those of the radial extensors of the carpus and forms the medial border of the anatomical snuffbox.
+f.pt Estende a falange distal do polegar.
+f.en Extends the distal phalanx of the thumb.
+o.pt Terço médio da face posterior da ulna e membrana interóssea.
+o.en Middle third of the dorsal surface of the ulna and interosseous membrane.
+i.pt Base da falange distal do polegar.
+i.en Base of the last phalanx of the thumb.
+n.pt Nervo interósseo posterior, ramo do radial.
+n.en Posterior interosseous nerve, from the radial nerve.
+c.pt Dor à palpação da tabaqueira anatômica após queda sobre a mão pode indicar fratura do escafoide; a artéria radial e a veia cefálica atravessam essa região.
+c.en Tenderness over the anatomical snuffbox after a fall on the hand may indicate a scaphoid fracture; the radial artery and the cephalic vein course through this region.
+r innervated-by: posterior-interosseous-nerve-of-forearm | attached-to: ulna | adjacent: extensor-pollicis-brevis, scaphoid-bone, radial-a
+s SP:NBK482228; SP:NBK544294; SP:NBK534840; GR:455-456
+k scaphoid fracture; snuffbox
+
+@ extensor-indicis
+d.pt Músculo estreito e alongado, medial e paralelo ao extensor longo do polegar. O tendão passa sob o retináculo dos músculos extensores no mesmo compartimento dos tendões do extensor dos dedos.
+d.en Narrow, elongated muscle, medial and parallel to the extensor pollicis longus. Its tendon passes beneath the extensor retinaculum in the same compartment as the tendons of the extensor digitorum.
+f.pt Estende o indicador.
+f.en Extends the index finger.
+o.pt Face posterior da ulna e membrana interóssea.
+o.en Dorsal surface of the ulna and interosseous membrane.
+i.pt Tendão do extensor dos dedos para o indicador.
+i.en Tendon of the extensor digitorum to the index finger.
+n.pt Nervo interósseo posterior, ramo do radial.
+n.en Posterior interosseous nerve, from the radial nerve.
+r innervated-by: posterior-interosseous-nerve-of-forearm | attached-to: ulna | lateral: extensor-pollicis-longus
+s SP:NBK534840; GR:456
+k index finger

@@ -1,0 +1,284 @@
+@ tongue
+d.pt Órgão muscular do assoalho da boca. O sulco terminal, em forma de V, separa os dois terços anteriores do terço posterior, que fica na parte oral da faringe.
+d.en Muscular organ of the floor of the mouth. The V-shaped terminal sulcus separates the anterior two-thirds from the posterior third, which lies in the oropharynx.
+f.pt Move o alimento, participa da fala e da deglutição e abriga os botões gustatórios.
+f.en Moves food, takes part in speech and swallowing and holds the taste buds.
+c.pt A inervação é mista: o nervo lingual dá a sensibilidade dos dois terços anteriores; o facial, o paladar; e o glossofaríngeo, ambos no terço posterior.
+c.en Its nerve supply is mixed: the lingual nerve gives sensation to the anterior two-thirds, the facial nerve taste, and the glossopharyngeal nerve both to the posterior third.
+r innervated-by: hypoglossal-n, lingual-n, glossopharyngeal-n | attached-to: hyoid-b, mandible | supplied-by: lingual-artery | posterior: oropharynx, epiglottis
+s SP:NBK507782; OS:23.3; SP:NBK554513; GR:1125-1131
+k sulcus terminalis; taste buds
+
+@ soft-palate
+d.pt Parte posterior e móvel do palato, formada por músculos e mucosa, com a úvula na margem livre. Separa a parte nasal da parte oral da faringe.
+d.en Posterior, mobile part of the palate, formed of muscles and mucosa, with the uvula on its free border. It lies between the nasal and oral parts of the pharynx.
+f.pt Fecha a parte nasal da faringe durante a deglutição.
+f.en Closes off the nasopharynx during swallowing.
+r superior: nasopharynx | inferior: oropharynx, tongue | contains: uvula-of-palate | attached-to: palatine-b
+s OS:23.3; SP:NBK557817; GR:1112-1113
+k swallowing; uvula
+
+@ parotid-gland
+d.pt A maior glândula salivar, à frente e abaixo da orelha, entre o ramo da mandíbula e o processo mastoide. O nervo facial a atravessa e a divide em partes superficial e profunda. O ducto cruza o masseter e se abre junto ao segundo molar superior.
+d.en Largest salivary gland, in front of and below the ear, between the ramus of the mandible and the mastoid process. The facial nerve crosses it and divides it into superficial and deep lobes. Its duct crosses the masseter and opens by the upper second molar.
+f.pt Produz saliva serosa.
+f.en Produces serous saliva.
+c.pt O nervo facial corre risco na parotidectomia.
+c.en The facial nerve is at risk in parotidectomy.
+r contains: facial-n, external-carotid-a | anterior: masseter-m | adjacent: mandible, sternocleidomastoid-m | innervated-by: glossopharyngeal-n
+s SP:NBK534225; OS:23.3; SP:NBK539877; SP:NBK538325; GR:1132-1134
+k parotidectomies; serous; second
+
+@ submandibular-gland
+d.pt Glândula salivar sob a mandíbula. O músculo milo-hióideo a separa em partes superficial, maior, e profunda. O ducto se abre no assoalho da boca, ao lado do frênulo da língua.
+d.en Salivary gland beneath the mandible. The mylohyoid muscle separates it into a larger superficial lobe and a deep lobe. Its duct opens in the floor of the mouth, beside the frenulum of the tongue.
+f.pt Produz cerca de 70% da saliva em repouso.
+f.en Produces about 70% of the saliva in the unstimulated state.
+c.pt O ramo marginal da mandíbula do nervo facial corre risco na retirada da glândula.
+c.en The marginal mandibular branch of the facial nerve is at risk when the gland is removed.
+r lateral: mandible | superior: mylohyoid-m | adjacent: lingual-n, hypoglossal-n, facial-a
+s SP:NBK542272; SP:NBK546652; SP:NBK536932; OS:23.3; GR:1135
+k marginal mandibular; 70%
+
+@ sublingual-gland
+d.pt A menor das três grandes glândulas salivares, sob a mucosa do assoalho da boca, acima do milo-hióideo e medial à mandíbula.
+d.en Smallest of the three major salivary glands, beneath the mucosa of the floor of the mouth, above the mylohyoid and medial to the mandible.
+f.pt Contribui com cerca de 5% da saliva.
+f.en Contributes about 5% of the saliva.
+r lateral: mandible | inferior: mylohyoid-m | adjacent: submandibular-duct, tongue
+s SP:NBK535426; OS:23.3; GR:1136
+k 5%
+
+@ oesophagus
+d.pt Tubo muscular que vai da faringe, ao nível da cartilagem cricóidea, ao estômago (T11). Desce atrás da traqueia e atravessa o hiato esofágico do diafragma ao nível de T10.
+d.en Muscular tube that runs from the pharynx, at the level of the cricoid cartilage, to the stomach (T11). It descends behind the trachea and passes through the oesophageal hiatus of the diaphragm at the level of T10.
+f.pt Leva o alimento da faringe ao estômago por movimentos peristálticos.
+f.en Carries food from the pharynx to the stomach by peristalsis.
+c.pt O refluxo do conteúdo ácido do estômago causa inflamação da mucosa. As varizes esofágicas surgem na hipertensão portal.
+c.en Reflux of acid from the stomach causes inflammation of the mucosa. Oesophageal varices arise in portal hypertension.
+r anterior: trachea, left-main-bronchus | posterior: thoracic-vertebrae | continues-as: stomach | passes-through: diaphragm | adjacent: vagus-n, thoracic-aorta, thoracic-duct
+s SP:NBK482513; OS:23.3; SP:NBK554589; GR:1144-1146
+k reflux; varices; peristalsis
+
+@ stomach
+d.pt Parte dilatada do tubo digestório, no alto do abdome, à esquerda, entre o esôfago e o duodeno. Tem cárdia, fundo, corpo e parte pilórica, e as curvaturas maior e menor. A bolsa omental fica atrás dele.
+d.en Dilated part of the digestive tract in the upper left abdomen, between the oesophagus and the duodenum. It has a cardia, fundus, body and pyloric part, and greater and lesser curvatures. The lesser sac lies behind it.
+f.pt Armazena o alimento, mistura-o ao suco gástrico e inicia a digestão das proteínas.
+f.en Stores food, mixes it with gastric juice and begins the digestion of protein.
+c.pt A infecção por Helicobacter pylori é causa comum de úlcera péptica.
+c.en Infection with Helicobacter pylori is a common cause of peptic ulcer.
+r continues-as: duodenum | superior: diaphragm | posterior: pancreas, spleen, transverse-colon | anterior: liver | attached-to: greater-omentum, lesser-omentum | supplied-by: left-gastric-a, splenic-a | innervated-by: vagus-n
+s SP:NBK482334; OS:23.4; SP:NBK459241; GR:1161-1164
+k pylori; curvature
+
+@ duodenum
+d.pt Primeira parte do intestino delgado, com 25 a 30 cm, em forma de C em torno da cabeça do pâncreas. A maior parte é retroperitoneal. O ducto colédoco e o ducto pancreático se abrem na segunda parte.
+d.en First part of the small intestine, 25 to 30 cm long, C-shaped around the head of the pancreas. Most of it is retroperitoneal. The bile duct and the pancreatic duct open into its second part.
+f.pt Recebe o quimo, a bile e o suco pancreático e participa da digestão e da absorção.
+f.en Receives chyme, bile and pancreatic juice and takes part in digestion and absorption.
+c.pt A úlcera da parede posterior do duodeno pode erodir a artéria gastroduodenal e sangrar.
+c.en A posterior duodenal ulcer may erode the gastroduodenal artery and bleed.
+r continues-as: jejunum | medial: pancreas | posterior: inferior-vena-cava, abdominal-aorta, gastroduodenal-a | anterior: superior-mesenteric-a, liver | contains: bile-duct
+s SP:NBK482390; OS:23.5; SP:NBK459246; SP:NBK519560; GR:1168-1171
+k ulcer; retroperitoneal
+
+@ jejunum
+d.pt Segunda parte do intestino delgado, entre a flexura duodenojejunal e o íleo. Prende-se à parede posterior pelo mesentério.
+d.en Second part of the small intestine, between the duodenojejunal flexure and the ileum. It is anchored to the posterior abdominal wall by the mesentery.
+f.pt Absorve nutrientes.
+f.en Absorbs nutrients.
+r continues-as: ileum | superior: duodenum | supplied-by: superior-mesenteric-a
+s SP:NBK459366; OS:23.5; SP:NBK519560; GR:1172
+k mesentery
+
+@ ileum
+d.pt Última e mais longa parte do intestino delgado. Termina no ceco, na papila ileal (valva ileocecal).
+d.en Last and longest part of the small intestine. It ends at the caecum, at the ileocaecal valve.
+f.pt Absorve vitamina B12, sais biliares e os nutrientes restantes.
+f.en Absorbs vitamin B12, bile salts and the remaining nutrients.
+v.pt O divertículo de Meckel, resto do ducto vitelino, está presente em cerca de 2% das pessoas.
+v.en Meckel diverticulum, a remnant of the vitelline duct, is present in about 2% of people.
+r continues-as: caecum | superior: jejunum | supplied-by: superior-mesenteric-a
+s SP:NBK459366; OS:23.5; SP:NBK519560; GR:1172
+k Meckel; B12
+
+@ caecum
+d.pt Bolsa inicial do intestino grosso, na fossa ilíaca direita, abaixo da junção com o íleo. O apêndice vermiforme sai da sua parede posteromedial.
+d.en Blind pouch at the start of the large intestine, in the right iliac fossa, below the junction with the ileum. The vermiform appendix arises from its posteromedial wall.
+f.pt Recebe o conteúdo do íleo e absorve água e sais.
+f.en Receives the contents of the ileum and absorbs water and salts.
+r continues-as: ascending-colon | attached-to: vermiform-appendix, ileum | posterior: iliopsoas-m
+s SP:NBK470577; SP:NBK459205; OS:23.5; GR:1178
+k ileocecal
+
+@ vermiform-appendix
+d.pt Tubo fino e cego, com 9 cm em média, que sai da parede posteromedial do ceco, onde as tênias do colo se encontram.
+d.en Thin blind tube, 9 cm long on average, that arises from the posteromedial wall of the caecum, where the taeniae coli converge.
+f.pt Contém tecido linfático; pode servir de reserva de bactérias intestinais.
+f.en Contains lymphoid tissue and may act as a reservoir of gut bacteria.
+v.pt A posição varia: a retrocecal é a mais comum, e a pélvica também ocorre.
+v.en Its position varies: retrocaecal is the most common, and a pelvic position also occurs.
+c.pt A inflamação é a apendicite; os sintomas variam conforme a posição.
+c.en Its inflammation is appendicitis; the symptoms vary with its position.
+r attached-to: caecum, meso-appendix | supplied-by: appendicular-a
+s SP:NBK459205; SP:NBK470577; OS:23.5; GR:1178-1179
+k appendicitis; bacteria; retrocecal
+
+@ ascending-colon
+d.pt Parte do intestino grosso que sobe do ceco, no lado direito do abdome, até a flexura direita do colo, sob o fígado. É retroperitoneal.
+d.en Part of the large intestine that ascends from the caecum, on the right side of the abdomen, to the right colic flexure, beneath the liver. It is retroperitoneal.
+f.pt Absorve água e sais do conteúdo intestinal.
+f.en Absorbs water and salts from the intestinal contents.
+r inferior: caecum | superior: liver | continues-as: transverse-colon | posterior: kidney | supplied-by: right-colic-a, ileocolic-a
+s SP:NBK470577; OS:23.5; GR:1180; GR:607-609
+k flexure; retroperitoneal
+
+@ transverse-colon
+d.pt Parte do intestino grosso que cruza o abdome da flexura direita, sob o fígado, à flexura esquerda, junto ao baço. É suspensa pelo mesocolo transverso.
+d.en Part of the large intestine that crosses the abdomen from the right flexure, beneath the liver, to the left flexure, near the spleen. It is suspended by the transverse mesocolon.
+f.pt Absorve água e sais e conduz as fezes.
+f.en Absorbs water and salts and conveys the faeces.
+r continues-as: descending-colon | superior: stomach, liver, spleen | attached-to: greater-omentum | supplied-by: middle-colic-a
+s SP:NBK470577; OS:23.5; GR:1180-1181; GR:608
+k mesocolon
+
+@ descending-colon
+d.pt Parte do intestino grosso que desce no lado esquerdo do abdome, da flexura esquerda do colo até o colo sigmoide. É retroperitoneal.
+d.en Part of the large intestine that descends on the left side of the abdomen, from the left colic flexure to the sigmoid colon. It is retroperitoneal.
+f.pt Conduz e armazena as fezes.
+f.en Conveys and stores the faeces.
+r continues-as: sigmoid-colon | posterior: kidney | supplied-by: left-colic-a
+s SP:NBK470577; OS:23.5; SP:NBK482156; GR:1181
+k retroperitoneal
+
+@ sigmoid-colon
+d.pt Parte em S do intestino grosso, com 25 a 40 cm, entre o colo descendente e o reto. Tem mesentério próprio e por isso é móvel.
+d.en S-shaped part of the large intestine, 25 to 40 cm long, between the descending colon and the rectum. It has its own mesentery and is therefore mobile.
+f.pt Armazena as fezes até a evacuação.
+f.en Stores the faeces until evacuation.
+c.pt A diverticulite é comum neste segmento. Por ser móvel, o colo pode sofrer torção (vólvulo).
+c.en Diverticulitis is common in this segment. Its mobility allows twisting (volvulus).
+r continues-as: rectum | supplied-by: sigmoid-as
+s SP:NBK549824; SP:NBK470577; OS:23.5; SP:NBK482156; GR:1182
+k diverticulitis; volvulus
+
+@ rectum
+d.pt Parte do intestino grosso entre o colo sigmoide, ao nível de S3, e o canal anal, à frente do sacro. No homem fica atrás da bexiga, das glândulas seminais e da próstata; na mulher, atrás do útero e da vagina.
+d.en Part of the large intestine between the sigmoid colon, at the level of S3, and the anal canal, in front of the sacrum. In the male it lies behind the bladder, the seminal vesicles and the prostate; in the female, behind the uterus and the vagina.
+f.pt Armazena as fezes antes da defecação.
+f.en Holds the faeces before defecation.
+c.pt O toque retal permite palpar a próstata.
+c.en A digital rectal examination allows the prostate to be felt.
+r continues-as: anal-canal | posterior: sacrum | anterior: urinary-bladder, prostate, seminal-gland, uterus, vagina | supplied-by: superior-anorectal-a
+s SP:NBK537245; OS:23.5; SP:NBK540987; SP:NBK482156; GR:1183-1184
+k digital rectal
+
+@ anal-canal
+d.pt Parte final do intestino grosso, com 2,5 a 4 cm, entre o reto e o ânus. A linha pectinada divide-a em duas partes, com inervação e vasos diferentes.
+d.en Last part of the large intestine, 2.5 to 4 cm long, between the rectum and the anus. The dentate line divides it into two parts with different nerves and vessels.
+f.pt Mantém a continência e permite a defecação, com um esfíncter interno involuntário e um externo voluntário.
+f.en Maintains continence and allows defecation, with an involuntary internal sphincter and a voluntary external one.
+c.pt As hemorroidas internas surgem acima da linha pectinada, e as externas, abaixo.
+c.en Internal haemorrhoids arise above the dentate line, external ones below it.
+r superior: rectum | adjacent: external-anal-sphincter, levator-ani | innervated-by: pudendal-n
+s SP:NBK554531; OS:23.5; SP:NBK554736; GR:1184-1185
+k hemorrhoid; involuntary
+
+@ liver
+d.pt O maior órgão interno, no alto do abdome, à direita, sob o diafragma. O ligamento falciforme marca, na frente, a divisão em lobos direito e esquerdo; na face visceral ficam os lobos caudado e quadrado e o hilo.
+d.en Largest internal organ, in the upper right abdomen, beneath the diaphragm. The falciform ligament marks, in front, the division into right and left lobes; the caudate and quadrate lobes and the porta hepatis lie on its visceral surface.
+f.pt Produz a bile, processa os nutrientes e as toxinas trazidos pela veia porta e fabrica proteínas do sangue.
+f.en Produces bile, processes the nutrients and toxins brought by the portal vein and makes blood proteins.
+c.pt A divisão de Couinaud em oito segmentos orienta as ressecções do fígado.
+c.en The Couinaud division into eight segments guides liver resection.
+r superior: diaphragm | inferior: gallbladder, stomach, duodenum | posterior: inferior-vena-cava | supplied-by: proper-hepatic-a, hepatic-portal-v | drained-by: hepatic-vs | attached-to: lesser-omentum
+s SP:NBK500014; OS:23.6; SP:NBK459241; SP:NBK554589; SP:NBK482353; SP:NBK539858; GR:1188-1194
+k Couinaud; falciform; bile
+
+@ gallbladder
+d.pt Órgão em forma de pera, com 7 a 10 cm, preso à face visceral do fígado, entre os segmentos IV e V. Continua-se com o ducto cístico.
+d.en Pear-shaped organ, 7 to 10 cm long, attached to the visceral surface of the liver between segments IV and V. It continues as the cystic duct.
+f.pt Armazena e concentra a bile e a lança no duodeno depois das refeições.
+f.en Stores and concentrates bile and releases it into the duodenum after meals.
+c.pt Na colecistectomia, a artéria cística é procurada no trígono de Calot.
+c.en In cholecystectomy, the cystic artery is identified in the triangle of Calot.
+r superior: liver | continues-as: cystic-duct | inferior: duodenum, transverse-colon
+s SP:NBK459288; OS:23.6; SP:NBK459246; GR:1197
+k Calot; cholecystectomy; concentrated
+
+@ common-hepatic-duct
+d.pt Ducto formado pela união dos ductos hepáticos direito e esquerdo. Desce no ligamento hepatoduodenal até se unir ao ducto cístico.
+d.en Duct formed by the union of the right and left hepatic ducts. It descends in the hepatoduodenal ligament until it joins the cystic duct.
+f.pt Conduz a bile para fora do fígado.
+f.en Carries bile out of the liver.
+c.pt É um dos limites do trígono de Calot, com o ducto cístico e o fígado.
+c.en It is one of the borders of the triangle of Calot, with the cystic duct and the liver.
+r continues-as: bile-duct | adjacent: cystic-duct, liver, proper-hepatic-a
+s SP:NBK459246; SP:NBK459288; OS:23.6; SP:NBK554488
+k Calot
+
+@ cystic-duct
+d.pt Ducto que liga a vesícula biliar ao ducto hepático comum. A mucosa forma pregas espirais.
+d.en Duct that connects the gallbladder with the common hepatic duct. Its mucosa forms spiral folds.
+f.pt Conduz a bile para dentro e para fora da vesícula.
+f.en Carries bile into and out of the gallbladder.
+v.pt O trajeto e a união com o ducto hepático comum variam.
+v.en Its course and its junction with the common hepatic duct vary.
+c.pt É ligado na colecistectomia.
+c.en It is divided in cholecystectomy.
+r continues-as: bile-duct | adjacent: gallbladder, common-hepatic-duct
+s SP:NBK459288; SP:NBK459246; OS:23.6; GR:1198
+k cholecystectomy; spiral; variants
+
+@ bile-duct
+d.pt Ducto formado pela união dos ductos hepático comum e cístico (ducto colédoco). Desce no omento menor, à direita da artéria hepática e à frente da veia porta, atrás do duodeno, e se abre com o ducto pancreático na segunda parte do duodeno.
+d.en Duct formed by the union of the common hepatic and cystic ducts. It descends in the lesser omentum, to the right of the hepatic artery and in front of the portal vein, behind the duodenum, and opens with the pancreatic duct into the second part of the duodenum.
+f.pt Leva a bile ao duodeno.
+f.en Carries bile to the duodenum.
+c.pt Um cálculo neste ducto pode causar icterícia.
+c.en A stone in this duct may cause jaundice.
+r drains-to: duodenum | posterior: hepatic-portal-v | adjacent: proper-hepatic-a, pancreas, pancreatic-duct
+s SP:NBK459246; SP:NBK459288; OS:23.6; GR:1198-1199
+k jaundice; ampulla
+
+@ pancreas
+d.pt Glândula alongada, retroperitoneal, à altura de L1 e L2, entre o duodeno, à direita, e o baço, à esquerda, atrás do estômago. Tem cabeça, colo, corpo e cauda.
+d.en Elongated, retroperitoneal gland, at the level of L1 and L2, between the duodenum, on the right, and the spleen, on the left, behind the stomach. It has a head, neck, body and tail.
+f.pt Produz enzimas digestivas, lançadas no duodeno, e os hormônios insulina e glucagon.
+f.en Produces digestive enzymes, released into the duodenum, and the hormones insulin and glucagon.
+v.pt No pâncreas dividido, os dois ductos não se unem.
+v.en In pancreas divisum, the two ducts fail to fuse.
+c.pt Um tumor da cabeça pode comprimir o ducto colédoco e causar icterícia.
+c.en A tumour of the head may compress the bile duct and cause jaundice.
+r anterior: stomach | posterior: inferior-vena-cava, superior-mesenteric-a, superior-mesenteric-v, splenic-v | adjacent: duodenum, spleen | contains: pancreatic-duct | supplied-by: splenic-a, gastroduodenal-a
+s SP:NBK532912; OS:23.6; OS:17.9; GR:1199-1203
+k divisum; jaundice; glucagon
+
+@ pancreatic-duct
+d.pt Ducto que percorre o pâncreas da cauda à cabeça e se une ao ducto colédoco na ampola hepatopancreática.
+d.en Duct that runs through the pancreas from the tail to the head and joins the bile duct at the hepatopancreatic ampulla.
+f.pt Leva o suco pancreático ao duodeno.
+f.en Carries pancreatic juice to the duodenum.
+r passes-through: pancreas | drains-to: duodenum | adjacent: bile-duct
+s SP:NBK532912; SP:NBK459246; OS:23.6; GR:1202
+k ampulla
+
+@ greater-omentum
+d.pt Prega dupla do peritônio que desce da curvatura maior do estômago, à frente do intestino delgado, e volta para cima até o colo transverso.
+d.en Double fold of the peritoneum that hangs from the greater curvature of the stomach, in front of the small intestine, and turns up to the transverse colon.
+f.pt Armazena gordura e ajuda a limitar infecções na cavidade peritoneal.
+f.en Stores fat and helps to limit infection in the peritoneal cavity.
+r attached-to: stomach, transverse-colon | posterior: jejunum, ileum
+s OS:23.1; SP:NBK534788; GR:1156-1157; SP:NBK482334
+k greater curvature
+
+@ lesser-omentum
+d.pt Prega do peritônio que vai do fígado à curvatura menor do estômago e à primeira parte do duodeno. Na margem livre passam o ducto colédoco, a artéria hepática própria e a veia porta.
+d.en Fold of the peritoneum that runs from the liver to the lesser curvature of the stomach and the first part of the duodenum. The bile duct, the hepatic artery proper and the portal vein run in its free margin.
+f.pt Suspende o estômago ao fígado e conduz os vasos hepáticos.
+f.en Suspends the stomach from the liver and carries the hepatic vessels.
+c.pt O pinçamento da margem livre (manobra de Pringle) interrompe o fluxo de sangue ao fígado.
+c.en Clamping its free margin (Pringle manoeuvre) stops the blood flow to the liver.
+r attached-to: liver, stomach, duodenum | contains: bile-duct, proper-hepatic-a, hepatic-portal-v
+s OS:23.1; SP:NBK482334; SP:NBK554488; SP:NBK554589; GR:1156
+k Pringle; lesser curvature

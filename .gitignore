@@ -1,0 +1,18 @@
+# Generated
+node_modules/
+dist/
+.dev/
+.DS_Store
+*.zip
+
+# Original files and passages of the sources, never published
+work/
+raw/
+
+# Internal process
+/produto/
+/HANDOFF.md
+/CLAUDE.md
+/.claude/
+/entrega-*
+/teste-simulador-*

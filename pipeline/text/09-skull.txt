@@ -1,0 +1,191 @@
+@ frontal-b
+d.pt Osso ímpar da fronte. A escama forma a testa, e a parte orbital, o teto das órbitas. Contém os seios frontais, situados acima do teto das órbitas.
+d.en Single bone of the forehead. Its squamous part forms the forehead and its orbital part the roofs of the orbits. It contains the frontal sinuses, which lie above the orbital roofs.
+f.pt Protege o lobo frontal do cérebro e forma o teto das órbitas.
+f.en Protects the frontal lobe of the brain and forms the roofs of the orbits.
+c.pt Pela proximidade com o seio frontal, o encéfalo e a órbita, suas fraturas podem causar fístula liquórica, lesões orbitais e acometimento intracraniano.
+c.en Because of its proximity to the frontal sinus, brain and orbit, its fractures can lead to cerebrospinal fluid leaks, orbital injuries and intracranial involvement.
+r articulates-with: parietal-b, sphenoid-b, ethmoid-b, nasal-b, maxilla, lacrimal-b, zygomatic-b
+s SP:NBK535424; OS:7.2; GR:135-138
+k frontal sinuses; cerebrospinal fluid
+
+@ parietal-b
+d.pt Osso par, quadrilátero, que forma com o do outro lado os lados e o teto do crânio. Os dois se encontram na sutura sagital.
+d.en Paired, quadrilateral bone that forms, with its fellow of the opposite side, the sides and roof of the skull. The two meet at the sagittal suture.
+f.pt Protege o encéfalo.
+f.en Protects the brain.
+c.pt O ptério é a região em que se encontram o frontal, o parietal, o temporal e o esfenoide. Um golpe pode fraturá-lo e lesar o ramo arterial meníngeo que passa logo abaixo.
+c.en The pterion is the region where the frontal, parietal, temporal and sphenoid bones meet. A blow may fracture it and injure the meningeal artery branch that lies immediately deep to it.
+r articulates-with: frontal-b, occipital-b, temporal-b, sphenoid-b
+s OS:7.2; SP:NBK499834; SP:NBK519545; GR:133-135
+k pterion
+
+@ occipital-b
+d.pt Osso da parte posterior e inferior do crânio, perfurado pelo forame magno, que une a cavidade do crânio ao canal vertebral.
+d.en Bone at the back and lower part of the skull, pierced by the foramen magnum, through which the cranial cavity communicates with the vertebral canal.
+f.pt Protege o encéfalo e apoia o crânio no atlas pelos côndilos occipitais.
+f.en Protects the brain and supports the skull on the atlas through the occipital condyles.
+c.pt Pelo forame magno passam o bulbo, os nervos acessórios, as artérias vertebrais e as artérias espinais anterior e posteriores. O traumatismo occipital pode fraturar a base do crânio.
+c.en The foramen magnum transmits the medulla oblongata, the accessory nerves, the vertebral arteries and the anterior and posterior spinal arteries. Occipital trauma may fracture the base of the skull.
+r articulates-with: parietal-b, temporal-b, sphenoid-b, atlas | contains: medulla-oblongata
+s SP:NBK541093; OS:7.2; GR:129-133
+k accessory nerves
+
+@ temporal-b
+d.pt Osso par do lado e da base do crânio, com partes escamosa, petrosa e timpânica, processo mastoide e processo estiloide. A parte petrosa abriga as orelhas média e interna.
+d.en Paired bone at the side and base of the skull, with squamous, petrous and tympanic parts and the mastoid and styloid processes. The petrous part houses the middle and inner ear.
+f.pt Abriga os órgãos da audição e do equilíbrio e articula-se com a mandíbula na fossa mandibular.
+f.en Houses the organs of hearing and equilibrium and articulates with the mandible at the mandibular fossa.
+c.pt O canal carótico atravessa a parte petrosa e dá passagem à artéria carótida interna. Os nervos facial e vestibulococlear entram pelo poro acústico interno.
+c.en The carotid canal crosses the petrous part and transmits the internal carotid artery. The facial and vestibulocochlear nerves enter through the internal acoustic meatus.
+r articulates-with: parietal-b, occipital-b, sphenoid-b, zygomatic-b, mandible | contains: malleus, incus, stapes, facial-n, internal-carotid-a
+s OS:7.2; SP:NBK546621; GR:138-147; GR:1044
+k internal acoustic meatus; carotid canal
+
+@ sphenoid-b
+d.pt Osso ímpar no centro da base do crânio, à frente dos temporais. Tem um corpo, duas asas maiores, duas menores e dois processos pterigoides. A sela turca aloja a hipófise.
+d.en Single bone in the centre of the base of the skull, in front of the temporal bones. It has a body, two greater wings, two lesser wings and two pterygoid processes. The sella turcica holds the pituitary gland.
+f.pt Une os ossos do neurocrânio aos da face e dá passagem a vários nervos cranianos.
+f.en Joins the bones of the braincase to those of the face and transmits several cranial nerves.
+c.pt Pela fissura orbital superior passam os nervos oculomotor, troclear, oftálmico e abducente. A via transesfenoidal dá acesso cirúrgico aos tumores da hipófise.
+c.en The superior orbital fissure transmits the oculomotor, trochlear, ophthalmic and abducens nerves. The trans-sphenoidal route gives surgical access to pituitary tumours.
+r articulates-with: frontal-b, parietal-b, temporal-b, occipital-b, ethmoid-b, zygomatic-b, palatine-b, vomer | contains: hypophysis, optic-n
+s SP:NBK544308; OS:7.2; GR:147-153
+k trans sphenoidal; sella turcica
+
+@ ethmoid-b
+d.pt Osso leve e esponjoso, de forma cúbica, situado entre as órbitas, no teto do nariz. Tem a lâmina cribriforme, a lâmina perpendicular e dois labirintos com as células etmoidais.
+d.en Light, spongy, cube-shaped bone between the orbits, at the roof of the nose. It consists of the cribriform plate, the perpendicular plate and two labyrinths with the ethmoidal cells.
+f.pt Forma parte do septo nasal, da órbita e do teto do nariz; as conchas nasais superior e média pertencem a ele.
+f.en Forms part of the nasal septum, of the orbit and of the roof of the nose; the superior and middle nasal conchae belong to it.
+v.pt A profundidade da lâmina cribriforme varia; a classificação de Keros a divide em três tipos.
+v.en The depth of the cribriform plate varies; the Keros classification divides it into three types.
+c.pt Os filetes do nervo olfatório atravessam a lâmina cribriforme.
+c.en The filaments of the olfactory nerve cross the cribriform plate.
+r articulates-with: frontal-b, sphenoid-b, nasal-b, maxilla, lacrimal-b, palatine-b, inferior-nasal-concha-b, vomer
+s SP:NBK544328; OS:7.2; GR:153-156
+k olfactory nerve; Keros
+
+@ nasal-b
+d.pt Pequeno osso oblongo que forma, com o do outro lado, o dorso do nariz.
+d.en Small oblong bone that forms, with its fellow of the opposite side, the bridge of the nose.
+f.pt Sustenta a parte superior do dorso do nariz.
+f.en Supports the upper part of the nose.
+c.pt O násio é o ponto em que os ossos nasais encontram o frontal.
+c.en The nasion is the point where the nasal bones meet the frontal bone.
+r articulates-with: frontal-b, ethmoid-b, maxilla
+s SP:NBK541117; OS:7.2; GR:156-157
+k nasion; upper third
+
+@ maxilla
+d.pt Osso par que forma, com o do outro lado, a arcada superior. Contribui para o palato duro, a cavidade nasal e o assoalho da órbita e contém o seio maxilar.
+d.en Paired bone that forms, with its fellow of the opposite side, the upper jaw. It contributes to the hard palate, the nasal cavity and the floor of the orbit and contains the maxillary sinus.
+f.pt Sustenta os dentes superiores e separa a boca da cavidade nasal.
+f.en Holds the upper teeth and separates the mouth from the nasal cavity.
+c.pt O nervo infraorbital sai pelo forame infraorbital, abaixo da margem da órbita.
+c.en The infra-orbital nerve emerges through the infra-orbital foramen, below the margin of the orbit.
+r articulates-with: frontal-b, ethmoid-b, nasal-b, zygomatic-b, lacrimal-b, palatine-b, inferior-nasal-concha-b, vomer
+s SP:NBK538527; OS:7.2; GR:157-163
+k hard palate; upper teeth
+
+@ lacrimal-b
+d.pt O menor e mais frágil osso da face, na parte anterior da parede medial da órbita.
+d.en Smallest and most fragile bone of the face, at the front part of the medial wall of the orbit.
+f.pt Aloja, com a maxila, o saco lacrimal.
+f.en Lodges the lacrimal sac together with the maxilla.
+r articulates-with: frontal-b, ethmoid-b, maxilla, inferior-nasal-concha-b
+s OS:7.2; GR:163-164
+k lacrimal sac
+
+@ zygomatic-b
+d.pt Osso par da maçã do rosto. Forma parte da parede lateral e do assoalho da órbita. Seu processo temporal se une ao processo zigomático do temporal no arco zigomático.
+d.en Paired cheekbone. It forms part of the lateral wall and floor of the orbit. Its temporal process joins the zygomatic process of the temporal bone in the zygomatic arch.
+f.pt Dá forma à face, protege a órbita e fixa o músculo masseter.
+f.en Shapes the cheek, protects the orbit and gives attachment to the masseter.
+v.pt O forame zigomaticofacial pode ser duplo ou faltar.
+v.en The zygomaticofacial foramen may be double or absent.
+c.pt Suas fraturas se associam a lesões oculares com mais frequência que a maioria das outras lesões do terço médio da face.
+c.en Its fractures are associated with ocular injuries more often than most other midfacial injuries.
+r articulates-with: frontal-b, sphenoid-b, temporal-b, maxilla
+s SP:NBK544257; OS:7.2; GR:164-166
+k ocular injuries
+
+@ palatine-b
+d.pt Osso par da parte posterior da cavidade nasal, entre a maxila e o processo pterigoide do esfenoide. A lâmina horizontal forma a parte posterior do palato duro.
+d.en Paired bone at the back of the nasal cavity, between the maxilla and the pterygoid process of the sphenoid. Its horizontal plate forms the posterior part of the hard palate.
+f.pt Contribui para o palato duro, a parede lateral da cavidade nasal e o assoalho da órbita.
+f.en Contributes to the hard palate, the lateral wall of the nasal cavity and the floor of the orbit.
+r articulates-with: maxilla, sphenoid-b, ethmoid-b, inferior-nasal-concha-b, vomer
+s OS:7.2; SP:NBK557817; GR:166-169
+k horizontal plate
+
+@ inferior-nasal-concha-b
+d.pt Osso par e independente, enrolado como um pergaminho ao longo da parede lateral da cavidade nasal. É a maior das conchas nasais.
+d.en Paired, separate bone, curled like a scroll along the lateral wall of the nasal cavity. It is the largest of the nasal conchae.
+f.pt Aumenta a área da mucosa que aquece e umidifica o ar.
+f.en Increases the area of mucosa that warms and humidifies the air.
+c.pt Abaixo dela, no meato nasal inferior, abre-se o ducto lacrimonasal.
+c.en The nasolacrimal duct opens below it, in the inferior nasal meatus.
+r articulates-with: maxilla, palatine-b, ethmoid-b, lacrimal-b
+s SP:NBK546636; SP:NBK482213; OS:7.2; GR:169-170
+k nasolacrimal duct; inferior meatus
+
+@ vomer
+d.pt Osso ímpar, fino e quadrilátero, no plano mediano. Forma a parte posterior e inferior do septo nasal; muitas vezes se desvia para um dos lados.
+d.en Single, thin, quadrilateral bone in the median plane. It forms the posterior and inferior part of the nasal septum and is often bent to one side.
+f.pt Separa as duas metades da cavidade nasal.
+f.en Separates the two halves of the nasal cavity.
+r articulates-with: sphenoid-b, ethmoid-b, maxilla, palatine-b | anterior: nasal-septal-cartilage
+s OS:7.2; SP:NBK541117; GR:170-171
+k nasal septum
+
+@ mandible
+d.pt O maior e mais forte osso da face, com um corpo curvo e dois ramos quase perpendiculares a ele. O processo coronoide e a cabeça da mandíbula ficam no topo de cada ramo.
+d.en Largest and strongest bone of the face, with a curved body and two rami almost at right angles to it. The coronoid process and the head of the mandible lie at the top of each ramus.
+f.pt Sustenta os dentes inferiores e se move na mastigação e na fala.
+f.en Holds the lower teeth and moves in chewing and speech.
+v.pt Forames mandibulares acessórios podem conter ramos do nervo alveolar inferior, com risco de anestesia incompleta.
+v.en Accessory foramina may carry branches of the inferior alveolar nerve, with a risk of inadequate anaesthesia.
+c.pt O nervo e os vasos alveolares inferiores entram pelo forame da mandíbula, na face interna do ramo.
+c.en The inferior alveolar nerve and vessels enter through the mandibular foramen, on the internal surface of the ramus.
+r articulates-with: temporal-b | contains: inferior-alveolar-n
+s SP:NBK532292; OS:7.2; GR:172-176
+k inadequate anesthesia; lower teeth
+
+@ hyoid-b
+d.pt Osso em forma de U na linha mediana do pescoço, abaixo da mandíbula e à frente da quarta vértebra cervical. Tem um corpo, dois cornos maiores e dois menores e não se articula com outro osso.
+d.en U-shaped bone in the midline of the neck, below the mandible and in front of the fourth cervical vertebra. It has a body, two greater horns and two lesser horns and does not articulate with any other bone.
+f.pt Sustenta a língua e fixa músculos do pescoço usados na deglutição e na fala.
+f.en Supports the tongue and gives attachment to neck muscles used in swallowing and speech.
+c.pt O nervo laríngeo superior se divide atrás do corno maior, e a artéria tireóidea superior nasce abaixo do nível dele.
+c.en The superior laryngeal nerve divides behind the greater horn, and the superior thyroid artery arises below its level.
+r inferior: thyroid-cartilage | superior: mandible | adjacent: superior-laryngeal-nerve, superior-thyroid-artery
+s SP:NBK539726; OS:7.2; GR:177
+k independent bone
+
+@ malleus
+d.pt O mais lateral dos três ossículos da audição. O cabo está preso à membrana timpânica, e a cabeça se articula com a bigorna.
+d.en Most lateral of the three auditory ossicles. Its handle is attached to the tympanic membrane and its head articulates with the incus.
+f.pt Transmite à bigorna as vibrações da membrana timpânica.
+f.en Transmits the vibrations of the tympanic membrane to the incus.
+r articulates-with: incus | attached-to: tympanic-membrane
+s OS:14.1; GR:1044-1045
+k hammer
+
+@ incus
+d.pt Ossículo da audição situado entre o martelo e o estribo, com um corpo e dois ramos.
+d.en Auditory ossicle between the malleus and the stapes, with a body and two limbs.
+f.pt Transmite ao estribo as vibrações do martelo.
+f.en Transmits the vibrations of the malleus to the stapes.
+r articulates-with: malleus, stapes
+s OS:14.1; GR:1044-1045
+k anvil
+
+@ stapes
+d.pt Ossículo da audição em forma de estribo, com cabeça, dois ramos e uma base que se encaixa na janela do vestíbulo.
+d.en Stirrup-shaped auditory ossicle, with a head, two limbs and a base that fits into the oval window.
+f.pt Transmite as vibrações sonoras à cóclea.
+f.en Transmits sound vibrations to the cochlea.
+r articulates-with: incus | medial: cochlea
+s OS:14.1; GR:1045-1046
+k oval window; stirrup

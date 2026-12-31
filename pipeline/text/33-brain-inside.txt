@@ -1,0 +1,116 @@
+@ subthalamic-nucleus
+y.pt núcleo de Luys
+y.en nucleus of Luys
+d.pt Pequeno núcleo em forma de lente, no diencéfalo, junto ao limite com o mesencéfalo. Fica abaixo do tálamo, medial à cápsula interna e acima da substância negra. Forma a maior parte do subtálamo.
+d.en Small lens-shaped nucleus in the diencephalon, near the junction with the midbrain. It lies below the thalamus, medial to the internal capsule and above the substantia nigra. It makes up most of the subthalamus.
+f.pt Regula o movimento junto com os núcleos da base. Seus neurônios excitam o segmento interno do globo pálido, que inibe o tálamo e, com isso, contém movimentos indesejados.
+f.en Regulates movement together with the basal nuclei. Its neurons excite the internal segment of the globus pallidus, which inhibits the thalamus and so prevents unwanted movements.
+c.pt A lesão do núcleo pode causar hemibalismo: movimentos bruscos e involuntários de um membro do lado oposto. A causa mais comum é o acidente vascular cerebral.
+c.en Damage to the nucleus may cause hemiballismus: involuntary flailing movements of a limb on the opposite side. The most common cause is stroke.
+m.pt Falta no modelo de origem. O atlas desenhou uma lente na posição descrita pelas fontes; tamanho e contorno são aproximados.
+m.en Missing from the source model. The atlas drew a lens in the position given by the sources; its size and outline are approximate.
+r superior: thalamus | lateral: internal-capsule
+s SP:NBK559002; GR:812; OS:13.2
+k lens-shaped; substantia nigra; contralaterally; stroke; unwanted movements; nucleus of Luys
+
+@ claustrum
+d.pt Lâmina fina de substância cinzenta entre a cápsula externa e a cápsula extrema, medial à ínsula. Em corte transversal é triangular, com o ápice para cima. A face medial é lisa; a lateral tem cristas e sulcos que acompanham os giros da ínsula.
+d.en Thin layer of grey matter between the external capsule and the extreme capsule, medial to the insula. Its transverse section is triangular, with the apex directed upwards. The medial surface is smooth; the lateral one has ridges and furrows that follow the gyri of the insula.
+f.pt As fontes deste atlas não descrevem a sua função. O Gray o considera uma parte destacada da substância cinzenta da ínsula.
+f.en The sources of this atlas do not describe its function. Gray regards it as a detached portion of the grey matter of the insula.
+m.pt Falta no modelo de origem. O atlas o desenhou entre o putame e a ínsula, na ordem e na forma que o Gray descreve; a espessura é aproximada e as cristas da face lateral não aparecem.
+m.en Missing from the source model. The atlas drew it between the putamen and the insula, in the order and shape described by Gray; the thickness is approximate and the ridges of the lateral surface are not shown.
+r medial: external-capsule | lateral: extreme-capsule
+s GR:835
+k thin layer of gray substance; apex directed upward; ridges and furrows; detached portion; capsula extrema
+
+@ internal-capsule
+d.pt Faixa de substância branca entre o globo pálido e o putame, de um lado, e o núcleo caudado e o tálamo, do outro. Em corte horizontal tem forma de V, com perna anterior, joelho e perna posterior. Acima se abre na coroa radiada; abaixo continua na base do pedúnculo cerebral.
+d.en Band of white matter between the globus pallidus and the putamen on one side and the caudate nucleus and the thalamus on the other. In horizontal section it is V-shaped, with an anterior limb, a genu and a posterior limb. Above, it opens into the corona radiata; below, it continues into the base of the cerebral peduncle.
+f.pt Leva as fibras que ligam o córtex cerebral ao tálamo, ao tronco encefálico e à medula espinal. O joelho conduz fibras para os núcleos motores dos nervos cranianos. A perna posterior conduz o trato corticospinal e, atrás dele, fibras sensitivas do tálamo.
+f.en Carries the fibres that connect the cerebral cortex with the thalamus, the brainstem and the spinal cord. The genu conveys fibres for the motor nuclei of the cranial nerves. The posterior limb conveys the corticospinal tract and, behind it, sensory fibres from the thalamus.
+c.pt As artérias perfurantes que a irrigam são finas e podem se fechar ou romper. Um infarto na perna posterior pode causar fraqueza da face, do braço e da perna do lado oposto.
+c.en The perforating arteries that supply it are small and may become blocked or rupture. An infarct in the posterior limb may cause weakness of the face, arm and leg on the opposite side.
+m.pt Esta malha se chama “Lentiform nucleus” no modelo de origem, mas a posição e a forma são as da cápsula interna: fica entre o caudado e o tálamo, de um lado, e o globo pálido e o putame, do outro, e desce até o pedúnculo cerebral. A coroa radiada não foi separada da substância branca.
+m.en This mesh is called “Lentiform nucleus” in the source model, but its position and shape are those of the internal capsule: it lies between the caudate nucleus and the thalamus on one side and the globus pallidus and the putamen on the other, and it descends to the cerebral peduncle. The corona radiata was not separated from the white matter.
+r medial: caudate-nucleus, thalamus | lateral: globus-pallidus, putamen | supplied-by: anterior-cerebral-a, middle-cerebral-a
+s SP:NBK542181; GR:836-837; OS:13.2
+k corona radiata; genu; posterior limb; perforating arteries; occlusion or rupture; hemiparesis; corticospinal tract; base of the cerebral peduncle
+
+@ external-capsule
+d.pt Lâmina de substância branca entre o núcleo lentiforme e o claustro. Abaixo e atrás do núcleo lentiforme, continua-se com a cápsula interna.
+d.en Lamina of white matter between the lentiform nucleus and the claustrum. Below and behind the lentiform nucleus it is continuous with the internal capsule.
+f.pt É formada por fibras nervosas. Segundo o Gray, elas provavelmente vêm do tálamo, da comissura anterior e da região subtalâmica.
+f.en It is made of nerve fibres. According to Gray, they probably come from the thalamus, the anterior commissure and the subthalamic region.
+m.pt Falta no modelo de origem. O atlas a desenhou entre o putame e o claustro, na ordem que o Gray descreve; a espessura é aproximada.
+m.en Missing from the source model. The atlas drew it between the putamen and the claustrum, in the order described by Gray; the thickness is approximate.
+r lateral: claustrum | adjacent: internal-capsule
+s GR:837
+k lamina of white substance; subthalamic region; below and behind the lentiform nucleus
+
+@ extreme-capsule
+d.pt Camada fina de fibras brancas entre o claustro e a substância cinzenta da ínsula.
+d.en Thin layer of white fibres between the claustrum and the grey matter of the insula.
+f.pt Separa o claustro da ínsula. As fontes deste atlas não descrevem de onde vêm nem para onde vão as suas fibras.
+f.en Separates the claustrum from the insula. The sources of this atlas do not describe where its fibres come from or go to.
+m.pt Falta no modelo de origem. O atlas a desenhou entre o claustro e o córtex da ínsula, na ordem que o Gray descreve; a espessura é aproximada.
+m.en Missing from the source model. The atlas drew it between the claustrum and the cortex of the insula, in the order described by Gray; the thickness is approximate.
+r medial: claustrum
+s GR:835
+k layer of white fibers; capsula extrema; gray substance of the insula
+
+@ dentate-gyrus
+y.pt giro dentado; fáscia denteada
+y.en fascia dentata
+d.pt Faixa estreita de substância cinzenta, de margem dentada, acima do giro para-hipocampal e separada dele pela fissura do hipocampo. A fímbria do fórnice a cobre em parte. É uma das três zonas do hipocampo, com o hipocampo propriamente dito e o subículo.
+d.en Narrow band of grey matter with a notched margin, above the parahippocampal gyrus and separated from it by the hippocampal fissure. The fimbria of the fornix overlaps it. It is one of the three zones of the hippocampus, with the hippocampus proper and the subiculum.
+f.pt Suas células granulares enviam fibras ao campo CA3 do hipocampo, estrutura essencial para a memória.
+f.en Its granule cells send fibres to field CA3 of the hippocampus, a structure essential for memory.
+m.pt Falta no modelo de origem. O atlas desenhou uma faixa dentada ao longo do hipocampo, sob a fímbria, como o Gray descreve; a espessura é aproximada.
+m.en Missing from the source model. The atlas drew a notched band along the hippocampus, under the fimbria, as described by Gray; the thickness is approximate.
+r inferior: parahippocampal-gyrus | adjacent: hippocampus
+s GR:827; SP:NBK482171
+k narrow band; notched; hippocampal fissure; three distinct zones; granule cells; subiculum; essential for memory
+
+@ vermis-of-cerebellum
+y.pt vermis; vérmis
+y.en vermis
+d.pt Parte mediana e estreita do cerebelo, entre os dois hemisférios. O verme superior forma uma crista na face de cima; o inferior fica no fundo da valécula. Vai da língula ao nódulo, que encosta no teto do quarto ventrículo. No corte mediano, a sua substância branca se ramifica na árvore da vida.
+d.en Narrow median part of the cerebellum, between the two hemispheres. The superior vermis forms a ridge on the upper surface; the inferior vermis lies at the bottom of the vallecula. It runs from the lingula to the nodule, which abuts against the roof of the fourth ventricle. In the median section its white matter branches into the arbor vitae.
+f.pt O córtex do verme coordena os movimentos do tronco, do pescoço, dos ombros e dos quadris.
+f.en The cortex of the vermis coordinates the movements of the trunk, the neck, the shoulders and the hips.
+c.pt Na síndrome do verme, falha a coordenação da cabeça e do tronco, e a pessoa pode não conseguir se manter ereta. A causa mais comum é o meduloblastoma, em crianças.
+c.en In vermis syndrome the coordination of the head and trunk fails, and the person may be unable to stay upright. The most common cause is medulloblastoma, in children.
+m.pt O modelo de origem traz os nove lóbulos do verme em malhas separadas: língula, lóbulo central, cúlmen, declive, fólio, túber, pirâmide, úvula e nódulo. Aqui eles formam uma só peça.
+m.en The source model holds the nine lobules of the vermis as separate meshes: lingula, central lobule, culmen, declive, folium, tuber, pyramid, uvula and nodule. Here they form a single piece.
+r anterior: fourth-ventricle | supplied-by: superior-cerebellar-a, posterior-inferior-cerebellar-a
+s GR:788-791; SP:NBK538167
+k raised median ridge; vallecula; arbor vitae; roof of the fourth ventricle; vermis syndrome; medulloblastoma; straight posture
+
+@ dentate-nucleus
+y.pt núcleo dentado
+y.en nucleus dentatus
+d.pt O maior e mais lateral dos núcleos profundos do cerebelo, na substância branca de cada hemisfério. É uma lâmina cinzenta dobrada, com uma abertura na face anteromedial, o hilo.
+d.en Largest and most lateral of the deep nuclei of the cerebellum, in the white matter of each hemisphere. It is a folded grey lamina with an opening on its anteromedial aspect, the hilum.
+f.pt Regula os movimentos voluntários finos e participa da cognição e da linguagem. Do seu hilo sai a maior parte das fibras do pedúnculo cerebelar superior, que vão ao núcleo vermelho e ao tálamo do lado oposto.
+f.en Regulates the fine control of voluntary movement and takes part in cognition and language. Most fibres of the superior cerebellar peduncle leave through its hilum and run to the red nucleus and the thalamus of the opposite side.
+c.pt A inativação do núcleo causa ataxia cerebelar, a perda dos movimentos de coordenação fina. Ele se atrofia na ataxia de Friedreich.
+c.en Inactivation of the nucleus causes cerebellar ataxia, a loss of finely coordinated movements. It undergoes atrophy in Friedreich ataxia.
+m.pt Falta no modelo de origem. O atlas desenhou uma lâmina dobrada na substância branca do hemisfério do cerebelo, com o hilo voltado para a frente e para o centro, como o Gray descreve; dobras e tamanho são aproximados.
+m.en Missing from the source model. The atlas drew a folded lamina in the white matter of the cerebellar hemisphere, with the hilum facing forwards and medially, as described by Gray; its folds and size are approximate.
+r adjacent: vermis-of-cerebellum, fourth-ventricle | supplied-by: superior-cerebellar-a, posterior-inferior-cerebellar-a
+s SP:NBK554381; GR:796
+k most lateral; folded lamina; hilus; language; contralateral red nucleus; Friedreich ataxia; loss of finely coordinated movements
+
+@ middle-cerebellar-peduncle
+y.pt braço da ponte
+y.en brachium pontis
+d.pt Feixe de fibras que liga a ponte ao cerebelo, um de cada lado. Reúne fibras transversais da ponte em três fascículos: superior, inferior e profundo.
+d.en Bundle of fibres that connects the pons with the cerebellum, one on each side. It gathers transverse fibres of the pons in three fasciculi: superior, inferior and deep.
+f.pt Leva ao córtex do cerebelo as fibras que nascem nos núcleos da ponte do lado oposto.
+f.en Carries to the cortex of the cerebellum the fibres that arise from the nuclei of the pons on the opposite side.
+m.pt A parte da frente vem da malha da ponte, separada na linha de saída do nervo trigêmeo, o limite que o Gray dá na p. 785. O trecho entre a ponte e a substância branca do cerebelo falta no modelo de origem e foi desenhado pelo atlas.
+m.en The front part comes from the mesh of the pons, divided at the line where the trigeminal nerve emerges, the boundary given by Gray on p. 785. The stretch between the pons and the white matter of the cerebellum is missing from the source model and was drawn by the atlas.
+r attached-to: pons | supplied-by: anterior-inferior-cerebellar-a
+s GR:793; SP:NBK538167
+k transverse fibers; nuclei pontis; opposite side; three fasciculi; deep fasciculus

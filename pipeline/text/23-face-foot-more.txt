@@ -1,0 +1,859 @@
+@ zygomaticus-minor-m
+d.pt Músculo delgado da face, medial ao zigomático maior. Vai do osso zigomático ao lábio superior.
+d.en Slender muscle of the face, medial to the zygomaticus major. It runs from the zygomatic bone to the upper lip.
+f.pt Eleva o lábio superior e participa do sorriso.
+f.en Raises the upper lip and takes part in smiling.
+o.pt Osso zigomático.
+o.en Zygomatic bone.
+i.pt Lábio superior.
+i.en Upper lip.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | lateral: zygomaticus-major-m | medial: levator-labii-superioris | attached-to: zygomatic-b
+s SP:NBK493209; GR:382-383
+k zygomatic
+
+@ levator-labii-superioris
+d.pt Músculo da face que desce da margem inferior da órbita, acima do forame infraorbital, até o lábio superior.
+d.en Muscle of the face that descends from the lower margin of the orbit, above the infra-orbital foramen, to the upper lip.
+f.pt Eleva o lábio superior.
+f.en Raises the upper lip.
+o.pt Margem inferior da órbita, na maxila e no osso zigomático.
+o.en Lower margin of the orbit, on the maxilla and the zygomatic bone.
+i.pt Lábio superior.
+i.en Upper lip.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | posterior: levator-anguli-oris | attached-to: maxilla, zygomatic-b
+s SP:NBK493209; GR:382-383
+k upper lip; infraorbital foramen
+
+@ levator-nasolabialis
+d.pt Faixa muscular ao lado do nariz, do processo frontal da maxila à asa do nariz e ao lábio superior.
+d.en Muscular strip beside the nose, from the frontal process of the maxilla to the ala of the nose and the upper lip.
+f.pt Eleva o lábio superior e dilata a narina.
+f.en Raises the upper lip and dilates the nostril.
+o.pt Processo frontal da maxila.
+o.en Frontal process of the maxilla.
+i.pt Asa do nariz e lábio superior.
+i.en Ala of the nose and upper lip.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | lateral: levator-labii-superioris | attached-to: maxilla
+s SP:NBK493209; GR:382-383
+k ala of the nose
+
+@ levator-anguli-oris
+d.pt Músculo profundo da face. Nasce na fossa canina, logo abaixo do forame infraorbital, e desce até o ângulo da boca, sob o levantador do lábio superior.
+d.en Deep muscle of the face. It arises from the canine fossa, just below the infra-orbital foramen, and descends to the angle of the mouth, deep to the levator labii superioris.
+f.pt Eleva o ângulo da boca.
+f.en Raises the angle of the mouth.
+o.pt Fossa canina da maxila.
+o.en Canine fossa of the maxilla.
+i.pt Ângulo da boca.
+i.en Angle of the mouth.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | anterior: levator-labii-superioris | attached-to: maxilla | adjacent: orbicularis-oris-m
+s SP:NBK493209; GR:383
+k canine fossa
+
+@ depressor-anguli-oris
+d.pt Músculo da face cujas fibras convergem da mandíbula para o ângulo da boca. Na origem é contínuo com o platisma.
+d.en Muscle of the face whose fibres converge from the mandible to the angle of the mouth. At its origin it is continuous with the platysma.
+f.pt Abaixa o ângulo da boca.
+f.en Pulls down the angle of the mouth.
+o.pt Linha oblíqua da mandíbula.
+o.en Oblique line of the mandible.
+i.pt Ângulo da boca.
+i.en Angle of the mouth.
+n.pt Nervo facial (ramo marginal da mandíbula).
+n.en Facial nerve (marginal mandibular branch).
+r innervated-by: facial-n | attached-to: mandible | adjacent: platysma | medial: depressor-labii-inferioris
+s SP:NBK493209; GR:383
+k marginal mandibular; oblique line
+
+@ depressor-labii-inferioris
+d.pt Pequeno músculo quadrilátero do queixo, da linha oblíqua da mandíbula ao lábio inferior.
+d.en Small quadrilateral muscle of the chin, from the oblique line of the mandible to the lower lip.
+f.pt Abaixa o lábio inferior.
+f.en Lowers the lower lip.
+o.pt Linha oblíqua da mandíbula, entre a sínfise e o forame mentual.
+o.en Oblique line of the mandible, between the symphysis and the mental foramen.
+i.pt Pele do lábio inferior.
+i.en Skin of the lower lip.
+n.pt Nervo facial (ramo marginal da mandíbula).
+n.en Facial nerve (marginal mandibular branch).
+r innervated-by: facial-n | attached-to: mandible | lateral: depressor-anguli-oris | adjacent: orbicularis-oris-m
+s SP:NBK493209; GR:383
+k lower lip; marginal mandibular
+
+@ mentalis-m
+d.pt Pequeno feixe cônico ao lado do frênulo do lábio inferior, da mandíbula à pele do queixo.
+d.en Small conical bundle beside the frenulum of the lower lip, from the mandible to the skin of the chin.
+f.pt Eleva e projeta o lábio inferior e enruga a pele do queixo.
+f.en Raises and protrudes the lower lip and wrinkles the skin of the chin.
+o.pt Fossa incisiva da mandíbula.
+o.en Incisive fossa of the mandible.
+i.pt Pele do queixo.
+i.en Skin of the chin.
+n.pt Nervo facial (ramo marginal da mandíbula).
+n.en Facial nerve (marginal mandibular branch).
+r innervated-by: facial-n | attached-to: mandible
+s SP:NBK493209; GR:383-385
+k chin; marginal mandibular
+
+@ risorius-m
+d.pt Feixe estreito que vai da fáscia sobre o masseter ao ângulo da boca. Varia muito em tamanho e forma.
+d.en Narrow bundle that runs from the fascia over the masseter to the angle of the mouth. It varies much in size and form.
+f.pt Puxa o ângulo da boca para o lado.
+f.en Pulls the corner of the mouth outward.
+o.pt Fáscia sobre o masseter.
+o.en Fascia over the masseter.
+i.pt Pele do ângulo da boca.
+i.en Skin at the angle of the mouth.
+n.pt Nervo facial.
+n.en Facial nerve.
+v.pt Está ausente com frequência.
+v.en It is frequently absent.
+r innervated-by: facial-n | posterior: masseter, platysma
+s SP:NBK493209; GR:385
+k absent
+
+@ nasalis-m
+d.pt Músculo do nariz com uma parte transversa, que cobre o dorso, e uma parte alar.
+d.en Muscle of the nose with a transverse part, which covers the bridge, and an alar part.
+f.pt A parte transversa comprime a narina; a alar a alarga.
+f.en The transverse part compresses the nostril; the alar part widens it.
+o.pt Maxila.
+o.en Maxilla.
+i.pt Aponeurose do dorso do nariz e cartilagens da asa do nariz.
+i.en Aponeurosis on the bridge of the nose and alar cartilages.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | attached-to: maxilla | superior: procerus-m
+s SP:NBK493209; GR:382
+k bridge of the nose; transverse
+
+@ procerus-m
+d.pt Pequeno músculo sobre a raiz do nariz, do osso nasal à pele entre os supercílios.
+d.en Small muscle over the root of the nose, from the nasal bone to the skin between the eyebrows.
+f.pt Abaixa a pele entre os supercílios e forma rugas transversais na raiz do nariz.
+f.en Draws down the skin between the eyebrows and produces horizontal wrinkles at the root of the nose.
+o.pt Fáscia sobre a parte inferior do osso nasal.
+o.en Fascia over the lower part of the nasal bone.
+i.pt Pele da fronte entre os supercílios.
+i.en Skin of the forehead between the eyebrows.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | attached-to: nasal-b | inferior: nasalis-m
+s SP:NBK493209; GR:382
+k eyebrows
+
+@ corrugator-supercilii
+d.pt Pequeno músculo na extremidade medial do supercílio, sob o orbicular do olho.
+d.en Small muscle at the medial end of the eyebrow, beneath the orbicularis oculi.
+f.pt Puxa o supercílio para baixo e para dentro e forma rugas verticais na fronte.
+f.en Draws the eyebrow down and medially and produces vertical wrinkles in the forehead.
+o.pt Extremidade medial do arco superciliar.
+o.en Medial end of the superciliary arch.
+i.pt Pele do supercílio.
+i.en Skin of the eyebrow.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | attached-to: frontal-b | anterior: orbicularis-oculi-m
+s SP:NBK493209; GR:381
+k vertical; eyebrow
+
+@ depressor-septi-nasi
+d.pt Pequeno músculo que sobe da maxila ao septo do nariz.
+d.en Small muscle that ascends from the maxilla to the septum of the nose.
+f.pt Abaixa a ponta do nariz.
+f.en Pulls down the tip of the nose.
+o.pt Fossa incisiva da maxila.
+o.en Incisive fossa of the maxilla.
+i.pt Septo e parte posterior da asa do nariz.
+i.en Septum and back part of the ala of the nose.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | attached-to: maxilla
+s SP:NBK493209; GR:382
+k septum
+
+@ abductor-digiti-minimi-of-foot
+d.pt Músculo da margem lateral da planta, do calcâneo ao dedo mínimo. Os vasos e nervos plantares laterais ficam junto à sua margem medial.
+d.en Muscle of the lateral border of the sole, from the calcaneus to the little toe. The lateral plantar vessels and nerves lie along its medial margin.
+f.pt Afasta e flete o dedo mínimo.
+f.en Abducts and flexes the little toe.
+o.pt Tuberosidade do calcâneo e aponeurose plantar.
+o.en Calcaneal tuberosity and plantar aponeurosis.
+i.pt Lado lateral da base da falange proximal do dedo mínimo.
+i.en Lateral side of the base of the proximal phalanx of the fifth toe.
+n.pt Nervo plantar lateral.
+n.en Lateral plantar nerve.
+a.pt Abdução e flexão do quinto dedo.
+a.en Abduction and flexion of the fifth toe.
+r innervated-by: lateral-plantar-n | medial: lateral-plantar-a, flexor-digitorum-brevis | attached-to: calcaneus
+s SP:NBK537028; SP:NBK539705; GR:492-493
+k calcaneal tuberosity
+
+@ flexor-digiti-minimi-of-foot
+d.pt Pequeno músculo sob o quinto metatarsal.
+d.en Small muscle beneath the fifth metatarsal bone.
+f.pt Flete a falange proximal do dedo mínimo.
+f.en Flexes the proximal phalanx of the little toe.
+o.pt Base do quinto metatarsal e bainha do fibular longo.
+o.en Base of the fifth metatarsal bone and sheath of the fibularis longus.
+i.pt Lado lateral da base da falange proximal do quinto dedo.
+i.en Lateral side of the base of the proximal phalanx of the fifth toe.
+n.pt Nervo plantar lateral.
+n.en Lateral plantar nerve.
+r innervated-by: lateral-plantar-n | superior: fifth-metatarsal-b | attached-to: fifth-metatarsal-b
+s GR:494-495; SP:NBK539705; SP:NBK546698
+k base of the fifth metatarsal
+
+@ lumbrical-ms-of-foot
+d.pt Quatro pequenos músculos da planta, ligados aos tendões do flexor longo dos dedos.
+d.en Four small muscles of the sole, attached to the tendons of the flexor digitorum longus.
+f.pt Fletem as articulações metatarsofalângicas e estendem as interfalângicas dos dedos 2 a 5.
+f.en Flex the metatarsophalangeal joints and extend the interphalangeal joints of toes 2 to 5.
+o.pt Tendões do flexor longo dos dedos.
+o.en Tendons of the flexor digitorum longus.
+i.pt Expansões dos extensores nos dedos 2 a 5.
+i.en Extensor expansions of toes 2 to 5.
+n.pt O primeiro, pelo nervo plantar medial; os outros três, pelo plantar lateral.
+n.en The first by the medial plantar nerve; the other three by the lateral plantar nerve.
+r innervated-by: medial-plantar-n, lateral-plantar-n | attached-to: flexor-digitorum-longus
+s SP:NBK539705; SP:NBK537292; SP:NBK546698; GR:493-494
+k first lumbrical
+
+@ dorsal-interossei-ms-of-foot
+d.pt Quatro músculos bipenados entre os metatarsais. O segundo dedo é o eixo do seu movimento.
+d.en Four bipennate muscles between the metatarsal bones. The second toe is the axis of their movement.
+f.pt Afastam os dedos do eixo do segundo dedo.
+f.en Abduct the toes from the axis of the second toe.
+o.pt Faces adjacentes dos metatarsais.
+o.en Adjacent sides of the metatarsal bones.
+i.pt Bases das falanges proximais.
+i.en Bases of the proximal phalanges.
+n.pt Nervo plantar lateral.
+n.en Lateral plantar nerve.
+r innervated-by: lateral-plantar-n | attached-to: metatarsal-bones | inferior: plantar-interossei-ms
+s GR:495-497; SP:NBK587361; SP:NBK546698; SP:NBK539705
+k second toe
+
+@ plantar-interossei-ms
+d.pt Três músculos sob os metatarsais; cada um se liga a um só osso, do terceiro ao quinto.
+d.en Three muscles beneath the metatarsal bones; each is attached to only one bone, from the third to the fifth.
+f.pt Aproximam os três dedos laterais do segundo dedo.
+f.en Adduct the three lateral toes towards the second toe.
+o.pt Bases e lados mediais do terceiro, quarto e quinto metatarsais.
+o.en Bases and medial sides of the third, fourth and fifth metatarsal bones.
+i.pt Lados mediais das bases das falanges proximais dos mesmos dedos.
+i.en Medial sides of the bases of the proximal phalanges of the same toes.
+n.pt Nervo plantar lateral.
+n.en Lateral plantar nerve.
+r innervated-by: lateral-plantar-n | attached-to: metatarsal-bones | superior: dorsal-interossei-ms-of-foot
+s GR:495-497; SP:NBK537028; SP:NBK587361; SP:NBK539705
+k third, fourth
+
+@ extensor-hallucis-brevis
+d.pt Pequeno músculo do dorso do pé, do calcâneo à base do hálux. É a parte medial do extensor curto dos dedos.
+d.en Small muscle of the dorsum of the foot, from the calcaneus to the base of the great toe. It is the medial part of the extensor digitorum brevis.
+f.pt Estende o hálux.
+f.en Extends the great toe.
+o.pt Face dorsal do calcâneo.
+o.en Dorsal aspect of the calcaneus.
+i.pt Base da falange proximal do hálux.
+i.en Base of the proximal phalanx of the great toe.
+n.pt Nervo fibular profundo.
+n.en Deep fibular nerve.
+r innervated-by: deep-fibular-n | lateral: extensor-digitorum-brevis-m | supplied-by: dorsalis-pedis-a | attached-to: calcaneus
+s SP:NBK519544; SP:NBK560912; SP:NBK546698; GR:491; SP:NBK539705
+k hallux
+
+@ splenius-colli-m
+d.pt Músculo do dorso do pescoço, das vértebras torácicas superiores às primeiras cervicais, abaixo do esplênio da cabeça.
+d.en Muscle of the back of the neck, from the upper thoracic vertebrae to the first cervical ones, below the splenius capitis.
+f.pt Estende o pescoço e, de um lado, gira a cabeça para o mesmo lado.
+f.en Extends the neck and, acting on one side, rotates the head to the same side.
+o.pt Processos espinhosos da terceira à sexta vértebra torácica.
+o.en Spinous processes of the third to the sixth thoracic vertebra.
+i.pt Processos transversos das duas ou três primeiras vértebras cervicais.
+i.en Transverse processes of the upper two or three cervical vertebrae.
+n.pt Ramos posteriores dos nervos cervicais inferiores.
+n.en Posterior rami of the lower cervical nerves.
+r superior: splenius-capitis-m | attached-to: cervical-vertebrae, thoracic-vertebrae
+s GR:397; OS:11.3; SP:NBK537074
+k upper two or three
+
+@ semispinalis-colli-m
+d.pt Músculo profundo do dorso do pescoço, dos processos transversos torácicos aos processos espinhosos cervicais.
+d.en Deep muscle of the back of the neck, from the thoracic transverse processes to the cervical spinous processes.
+f.pt Estende a coluna cervical.
+f.en Extends the cervical part of the vertebral column.
+o.pt Processos transversos das cinco ou seis vértebras torácicas superiores.
+o.en Transverse processes of the upper five or six thoracic vertebrae.
+i.pt Processos espinhosos cervicais, do áxis à quinta vértebra.
+i.en Cervical spinous processes, from the axis to the fifth vertebra.
+n.pt Ramos posteriores dos nervos espinais.
+n.en Posterior rami of the spinal nerves.
+r attached-to: cervical-vertebrae, thoracic-vertebrae
+s GR:400-401; SP:NBK537074; SP:NBK459200
+k axis
+
+@ longus-capitis-m
+d.pt Músculo pré-vertebral, à frente das vértebras cervicais superiores, dos processos transversos de C3 a C6 ao occipital.
+d.en Prevertebral muscle, in front of the upper cervical vertebrae, from the transverse processes of C3 to C6 to the occipital bone.
+f.pt Flete a cabeça.
+f.en Flexes the head.
+o.pt Tubérculos anteriores dos processos transversos de C3 a C6.
+o.en Anterior tubercles of the transverse processes of C3 to C6.
+i.pt Parte basilar do occipital.
+i.en Basilar part of the occipital bone.
+n.pt Ramos anteriores de C1 a C3.
+n.en Anterior rami of C1 to C3.
+r medial: longus-colli-m | attached-to: occipital-b, cervical-vertebrae | posterior: rectus-anterior-capitis-m
+s SP:NBK560569; GR:394-396
+k basilar
+
+@ rectus-anterior-capitis-m
+d.pt Músculo curto e plano, logo atrás da parte superior do longo da cabeça, do atlas ao occipital.
+d.en Short, flat muscle, immediately behind the upper part of the longus capitis, from the atlas to the occipital bone.
+f.pt Flete a cabeça.
+f.en Flexes the head.
+o.pt Massa lateral e raiz do processo transverso do atlas.
+o.en Lateral mass and root of the transverse process of the atlas.
+i.pt Parte basilar do occipital, à frente do forame magno.
+i.en Basilar part of the occipital bone, in front of the foramen magnum.
+n.pt Primeiro e segundo nervos cervicais.
+n.en First and second cervical nerves.
+r anterior: longus-capitis-m | attached-to: atlas, occipital-b
+s GR:395-396; SP:NBK560569; SP:NBK538136
+k foramen magnum
+
+@ rectus-lateralis-capitis-m
+d.pt Músculo curto e plano entre o processo transverso do atlas e o occipital.
+d.en Short, flat muscle between the transverse process of the atlas and the occipital bone.
+f.pt Inclina a cabeça para o lado.
+f.en Bends the head laterally.
+o.pt Face superior do processo transverso do atlas.
+o.en Upper surface of the transverse process of the atlas.
+i.pt Processo jugular do occipital.
+i.en Jugular process of the occipital bone.
+n.pt Primeiro e segundo nervos cervicais.
+n.en First and second cervical nerves.
+r attached-to: atlas, occipital-b
+s GR:395-396; SP:NBK560569; SP:NBK538136
+k jugular process
+
+@ transversus-thoracis-m
+d.pt Lâmina fina na face interna da parede anterior do tórax, atrás do esterno e das cartilagens costais.
+d.en Thin sheet on the inner surface of the front wall of the chest, behind the sternum and the costal cartilages.
+f.pt Abaixa as costelas na expiração.
+f.en Depresses the ribs in expiration.
+o.pt Face posterior da parte inferior do esterno e do processo xifoide.
+o.en Posterior surface of the lower sternum and of the xiphoid process.
+i.pt Face interna das cartilagens costais, da segunda à sexta.
+i.en Inner surface of the costal cartilages, from the second to the sixth.
+n.pt Nervos intercostais.
+n.en Intercostal nerves.
+r anterior: sternum, costal-cartilages, internal-thoracic-a | innervated-by: intercostal-ns
+s GR:403-405; SP:NBK539819; SP:NBK538321; SP:NBK537337
+k xiphoid
+
+@ palatopharyngeus-m
+d.pt Músculo longo e fino que forma, com a mucosa, o arco palatofaríngeo, atrás da tonsila palatina.
+d.en Long, thin muscle that forms, with the mucosa, the palatopharyngeal arch, behind the palatine tonsil.
+f.pt Eleva a faringe e a laringe na deglutição.
+f.en Raises the pharynx and the larynx in swallowing.
+o.pt Aponeurose palatina.
+o.en Palatine aponeurosis.
+i.pt Cartilagem tireóidea e parede da faringe.
+i.en Thyroid cartilage and wall of the pharynx.
+n.pt Nervo vago, pelo plexo faríngeo.
+n.en Vagus nerve, through the pharyngeal plexus.
+r innervated-by: vagus-n | anterior: palatine-tonsil | attached-to: thyroid-cartilage
+s SP:NBK538202; SP:NBK557817; SP:NBK538296; GR:1139; SP:NBK545265
+k pharyngeal plexus
+
+@ transverse-arytenoid-m
+d.pt Músculo ímpar da laringe, na face posterior das cartilagens aritenóideas, que une uma à outra.
+d.en Unpaired muscle of the larynx, on the back of the arytenoid cartilages, which it joins to each other.
+f.pt Aproxima as aritenóideas e fecha a rima da glote.
+f.en Brings the arytenoid cartilages together and closes the rima glottidis.
+o.pt Margem lateral e face posterior de uma aritenóidea.
+o.en Lateral border and posterior surface of one arytenoid cartilage.
+i.pt As mesmas partes da aritenóidea oposta.
+i.en The same parts of the opposite arytenoid cartilage.
+n.pt Nervo laríngeo recorrente.
+n.en Recurrent laryngeal nerve.
+r innervated-by: recurrent-laryngeal-nerve | attached-to: arytenoid-cartilage
+s SP:NBK545265; SP:NBK557742; GR:1083
+k arytenoid
+
+@ teeth
+d.pt O adulto tem 32 dentes permanentes, 16 em cada arcada: incisivos, caninos, pré-molares e molares. As raízes ficam nos alvéolos da maxila e da mandíbula. A dentição decídua tem 20 dentes.
+d.en The adult has 32 permanent teeth, 16 in each arch: incisors, canines, premolars and molars. Their roots lie in the sockets of the maxilla and the mandible. The deciduous dentition has 20 teeth.
+f.pt Os incisivos cortam o alimento, os caninos o rasgam, e os pré-molares e molares o trituram.
+f.en The incisors bite food, the canines tear it, and the premolars and molars crush it.
+v.pt Os terceiros molares nascem dos 17 aos 21 anos, se houver espaço para eles.
+v.en The third molars erupt between 17 and 21 years of age, if there is room for them.
+r attached-to: maxilla, mandible | adjacent: gingiva | innervated-by: maxillary-n, mandibular-n
+s SP:NBK557543; OS:23.3; GR:1117-1119; SP:NBK570590
+k 32; third molar; deciduous
+
+@ palmar-aponeurosis
+d.pt Lâmina fibrosa espessa no centro da palma. Continua o tendão do palmar longo e se divide em quatro faixas para os dedos.
+d.en Thick fibrous sheet in the centre of the palm. It continues the tendon of the palmaris longus and divides into four slips for the fingers.
+f.pt Protege os vasos, nervos e tendões da palma e firma a pele.
+f.en Protects the vessels, nerves and tendons of the palm and anchors its skin.
+r attached-to: palmaris-longus-m | posterior: superficial-palmar-arch, median-n
+s GR:460-461; SP:NBK519516; SP:NBK546619; SP:NBK448084
+k four slips
+
+@ fascia-lata
+d.pt Fáscia profunda da coxa, que a envolve em todo o comprimento. É mais espessa no lado lateral, onde forma o trato iliotibial.
+d.en Deep fascia of the thigh, which invests its entire length. It is thickest on the lateral side, where it forms the iliotibial tract.
+f.pt Contém os músculos da coxa e dá inserção ao tensor da fáscia lata e ao glúteo máximo.
+f.en Encloses the thigh muscles and gives attachment to the tensor fasciae latae and the gluteus maximus.
+m.pt No modelo de origem, a fáscia é uma superfície sem espessura. Na exploração interna da coxa, o atlas lhe deu 1 mm para que apareça no corte. A abertura do lado lateral é do modelo: ali passa o trato iliotibial, que é uma peça à parte e não está nesta exploração.
+m.en In the source model, the fascia is a surface without thickness. In the internal exploration of the thigh, the atlas made it 1 mm thick so that it shows in the section. The gap on the lateral side is that of the model: the iliotibial tract runs there, a separate piece that is not in this exploration.
+r contains: iliotibial-tract | attached-to: inguinal-l, hip-b, tensor-fasciae-latae-m, gluteus-maximus-m | adjacent: great-saphenous-v
+s SP:NBK557497; GR:468-470
+k entire length; deep fascia
+
+@ transversalis-fascia
+d.pt Membrana fina entre a face interna do músculo transverso do abdome e a gordura extraperitoneal. Forma parte da parede posterior do canal inguinal.
+d.en Thin membrane between the inner surface of the transversus abdominis and the extraperitoneal fat. It forms part of the posterior wall of the inguinal canal.
+f.pt Reveste por dentro a parede do abdome.
+f.en Lines the abdominal wall from within.
+c.pt As hérnias inguinais indiretas passam pelo anel inguinal profundo, uma abertura nesta fáscia.
+c.en Indirect inguinal hernias pass through the deep inguinal ring, an opening in this fascia.
+r anterior: transversus-abdominis-m | adjacent: inferior-epigastric-a
+s GR:418-419; SP:NBK470204; SP:NBK549772; SP:NBK542321
+k deep inguinal ring; indirect
+
+@ clavipectoral-fascia
+d.pt Fáscia resistente sob a parte clavicular do peitoral maior, entre o subclávio e o peitoral menor.
+d.en Strong fascia beneath the clavicular part of the pectoralis major, between the subclavius and the pectoralis minor.
+f.pt Protege os vasos e os nervos axilares.
+f.en Protects the axillary vessels and nerves.
+r anterior: pectoralis-major-m | superior: subclavius-m | inferior: pectoralis-minor-m | posterior: axillary-a, axillary-v | attached-to: clavicle
+s GR:437; SP:NBK482174
+k subclavius
+
+@ flexor-retinaculum-of-ankle
+d.pt Faixa fibrosa entre o maléolo medial e o calcâneo, que fecha o túnel do tarso.
+d.en Fibrous band between the medial malleolus and the calcaneus, which roofs the tarsal tunnel.
+f.pt Mantém no lugar os tendões dos flexores, os vasos tibiais posteriores e o nervo tibial.
+f.en Holds in place the flexor tendons, the posterior tibial vessels and the tibial nerve.
+c.pt A compressão do nervo tibial sob ela é a síndrome do túnel do tarso.
+c.en Compression of the tibial nerve beneath it is tarsal tunnel syndrome.
+r attached-to: tibia, calcaneus | adjacent: tibial-n, posterior-tibial-a, flexor-digitorum-longus, flexor-hallucis-longus
+s GR:489; SP:NBK537028; SP:NBK537292; SP:NBK546698
+k tarsal tunnel syndrome
+
+@ thoraco-acromial-a
+d.pt Tronco curto da segunda parte da artéria axilar. Perfura a fáscia clavipeitoral e se divide nos ramos acromial, peitoral, clavicular e deltóideo.
+d.en Short trunk from the second part of the axillary artery. It pierces the clavipectoral fascia and divides into acromial, pectoral, clavicular and deltoid branches.
+f.pt Irriga os músculos peitorais e o deltoide.
+f.en Supplies the pectoral muscles and the deltoid.
+r branch-of: axillary-a | passes-through: clavipectoral-fascia
+s SP:NBK482174; GR:588; SP:NBK537148
+k deltoid branch
+
+@ lateral-thoracic-a
+d.pt Ramo da segunda parte da artéria axilar que segue a margem inferior do peitoral menor.
+d.en Branch of the second part of the axillary artery that follows the lower border of the pectoralis minor.
+f.pt Irriga os músculos peitorais, o serrátil anterior e a mama.
+f.en Supplies the pectoral muscles, the serratus anterior and the mammary gland.
+r branch-of: axillary-a | superior: pectoralis-minor-m | adjacent: serratus-anterior-m
+s SP:NBK482174; SP:NBK538321; GR:588
+k mammary gland
+
+@ posterior-circumflex-humeral-a
+d.pt Ramo da terceira parte da artéria axilar. Passa pelo espaço quadrangular com o nervo axilar e contorna o colo cirúrgico do úmero.
+d.en Branch of the third part of the axillary artery. It passes through the quadrangular space with the axillary nerve and winds round the surgical neck of the humerus.
+f.pt Irriga o deltoide e a articulação do ombro.
+f.en Supplies the deltoid and the shoulder joint.
+c.pt Pode ser lesada, com o nervo axilar, nas fraturas do colo cirúrgico do úmero.
+c.en It may be injured, with the axillary nerve, in fractures of the surgical neck of the humerus.
+r branch-of: axillary-a | adjacent: axillary-n, humerus, teres-minor-m, teres-major-m
+s SP:NBK537324; SP:NBK526056; SP:NBK537148; GR:589; SP:NBK557892; SP:NBK493212
+k quadrangular space; surgical neck
+
+@ anterior-circumflex-humeral-a
+d.pt Pequeno ramo da terceira parte da artéria axilar. Passa à frente do colo cirúrgico do úmero e se une à circunflexa posterior.
+d.en Small branch of the third part of the axillary artery. It passes in front of the surgical neck of the humerus and anastomoses with the posterior circumflex artery.
+f.pt Irriga a cabeça do úmero e a articulação do ombro.
+f.en Supplies the head of the humerus and the shoulder joint.
+r branch-of: axillary-a | posterior: humerus | adjacent: posterior-circumflex-humeral-a
+s SP:NBK557892; GR:589; SP:NBK526056
+k head of the humerus
+
+@ suprascapular-a
+d.pt Ramo do tronco tireocervical. Passa atrás da clavícula e por cima do ligamento transverso superior da escápula, enquanto o nervo supraescapular passa por baixo.
+d.en Branch of the thyrocervical trunk. It passes behind the clavicle and above the superior transverse scapular ligament, while the suprascapular nerve passes below it.
+f.pt Irriga os músculos supraespinal e infraespinal.
+f.en Supplies the supraspinatus and the infraspinatus.
+v.pt Pode nascer diretamente da artéria subclávia.
+v.en It may arise directly from the subclavian artery.
+r branch-of: thyrocervical-trunk | anterior: clavicle | adjacent: suprascapular-n | inferior: superior-transverse-scapular-l
+s GR:581-582; SP:NBK537148; SP:NBK482174
+k supraspinatus
+
+@ common-interosseous-a
+d.pt Ramo curto da artéria ulnar, logo abaixo da tuberosidade do rádio. Divide-se nas artérias interósseas anterior e posterior.
+d.en Short branch of the ulnar artery, just below the tuberosity of the radius. It divides into the anterior and posterior interosseous arteries.
+f.pt Irriga os músculos profundos do antebraço.
+f.en Supplies the deep muscles of the forearm.
+r branch-of: ulnar-a | adjacent: interosseous-membrane-of-forearm
+s SP:NBK546619; GR:595-596
+k anterior and posterior interosseous
+
+@ anterior-interosseous-a
+d.pt Ramo da artéria interóssea comum. Desce à frente da membrana interóssea com o nervo interósseo anterior e, junto ao pronador quadrado, perfura a membrana.
+d.en Branch of the common interosseous artery. It descends in front of the interosseous membrane with the anterior interosseous nerve and, at the pronator quadratus, pierces the membrane.
+f.pt Irriga os músculos profundos do compartimento anterior do antebraço.
+f.en Supplies the deep muscles of the anterior compartment of the forearm.
+r branch-of: common-interosseous-a | posterior: interosseous-membrane-of-forearm | adjacent: anterior-interosseous-n-of-forearm, pronator-quadratus-m
+s SP:NBK546619; GR:595-596
+k deep, volar
+
+@ posterior-interosseous-a
+d.pt Ramo da interóssea comum que passa para trás da membrana interóssea e desce entre as camadas superficial e profunda dos extensores.
+d.en Branch of the common interosseous artery that passes behind the interosseous membrane and descends between the superficial and deep layers of the extensors.
+f.pt Irriga os músculos extensores do antebraço.
+f.en Supplies the extensor muscles of the forearm.
+r branch-of: common-interosseous-a | anterior: interosseous-membrane-of-forearm
+s SP:NBK546619; GR:596
+k extensor muscles
+
+@ inferior-alveolar-a
+d.pt Ramo da artéria maxilar que entra no forame da mandíbula com o nervo alveolar inferior e percorre o canal da mandíbula.
+d.en Branch of the maxillary artery that enters the mandibular foramen with the inferior alveolar nerve and runs along the mandibular canal.
+f.pt Irriga os dentes inferiores, a mandíbula e o queixo.
+f.en Supplies the lower teeth, the mandible and the chin.
+r branch-of: maxillary-a | passes-through: mandible | adjacent: inferior-alveolar-n
+s SP:NBK570590; GR:561; SP:NBK570625
+k mandibular foramen; chin
+
+@ central-retinal-a
+d.pt Ramo da artéria oftálmica que corre dentro do nervo óptico até a retina.
+d.en Branch of the ophthalmic artery that runs within the optic nerve to the retina.
+f.pt Irriga a retina.
+f.en Supplies the retina.
+c.pt Sua oclusão causa perda súbita e indolor da visão.
+c.en Its occlusion causes sudden, painless loss of vision.
+r branch-of: ophthalmic-a | passes-through: optic-n | adjacent: retina
+s SP:NBK482428; SP:NBK470534; SP:NBK537063; GR:570
+k painless; occlusion
+
+@ anterior-communicating-a
+d.pt Artéria curta que une as duas artérias cerebrais anteriores, acima do quiasma óptico.
+d.en Short artery that joins the two anterior cerebral arteries, above the optic chiasm.
+f.pt Liga as circulações carotídeas dos dois lados.
+f.en Links the carotid circulations of the two sides.
+c.pt É, com a artéria cerebral anterior, o local mais comum de aneurisma cerebral.
+c.en It is, with the anterior cerebral artery, the most common site of cerebral aneurysm.
+r adjacent: anterior-cerebral-a, optic-chiasm
+s OS:20.5; SP:NBK549789; SP:NBK545213; SP:NBK538189; GR:571
+k aneurysm
+
+@ posterior-communicating-a
+d.pt Artéria que une a carótida interna à artéria cerebral posterior, na base do encéfalo, junto ao nervo oculomotor.
+d.en Artery that joins the internal carotid artery to the posterior cerebral artery, at the base of the brain, close to the oculomotor nerve.
+f.pt Liga as circulações carotídea e vertebrobasilar.
+f.en Links the carotid and vertebrobasilar circulations.
+c.pt Um aneurisma desta artéria pode comprimir o nervo oculomotor.
+c.en An aneurysm of this artery may compress the oculomotor nerve.
+r adjacent: internal-carotid-a, posterior-cerebral-a, oculomotor-n
+s OS:20.5; SP:NBK549919; SP:NBK537126; SP:NBK538189; SP:NBK540995; GR:571
+k aneurysm; compress
+
+@ posterior-inferior-cerebellar-a
+d.pt Maior ramo da artéria vertebral. Contorna o bulbo até a parte inferior do cerebelo.
+d.en Largest branch of the vertebral artery. It winds round the medulla oblongata to the lower part of the cerebellum.
+f.pt Irriga a parte lateral do bulbo e a parte inferior do cerebelo.
+f.en Supplies the lateral medulla and the lower part of the cerebellum.
+c.pt Sua oclusão pode causar a síndrome bulbar lateral (de Wallenberg).
+c.en Its occlusion may cause the lateral medullary (Wallenberg) syndrome.
+r branch-of: vertebral-a | medial: medulla-oblongata | adjacent: cerebellum
+s SP:NBK538167; SP:NBK547744; SP:NBK507824; SP:NBK544297; GR:579-580
+k Wallenberg; lateral medullary
+
+@ anterior-inferior-cerebellar-a
+d.pt Ramo par da artéria basilar que segue para o lado pela face anterior da ponte até o cerebelo.
+d.en Paired branch of the basilar artery that runs laterally along the front of the pons to the cerebellum.
+f.pt Irriga a parte lateral da ponte, o pedúnculo cerebelar médio e a parte anterior e inferior do cerebelo.
+f.en Supplies the lateral pons, the middle cerebellar peduncle and the anterior inferior part of the cerebellum.
+r branch-of: basilar-a | posterior: pons | adjacent: cerebellum, facial-n
+s SP:NBK448167; GR:580; SP:NBK538167
+k ventral pons
+
+@ superior-cerebellar-a
+d.pt Ramo da artéria basilar, perto da sua terminação. Contorna o tronco encefálico abaixo do nervo oculomotor e acima do trigêmeo até a face superior do cerebelo.
+d.en Branch of the basilar artery, near its end. It winds round the brainstem below the oculomotor nerve and above the trigeminal nerve to the upper surface of the cerebellum.
+f.pt Irriga a parte superior do cerebelo.
+f.en Supplies the upper part of the cerebellum.
+r branch-of: basilar-a | superior: oculomotor-n, posterior-cerebral-a | inferior: trigeminal-n | adjacent: cerebellum, trochlear-n
+s SP:NBK538167; GR:580; SP:NBK544297
+k oculomotor
+
+@ ileocolic-a
+d.pt Ramo mais baixo da artéria mesentérica superior. Desce para a fossa ilíaca direita.
+d.en Lowest branch of the superior mesenteric artery. It descends towards the right iliac fossa.
+f.pt Irriga a parte final do íleo, o ceco, o apêndice e o início do colo ascendente.
+f.en Supplies the distal ileum, the caecum, the appendix and the first part of the ascending colon.
+r branch-of: superior-mesenteric-a | adjacent: ileum, caecum, ascending-colon
+s SP:NBK544262; SP:NBK525959; GR:607
+k distal ileum
+
+@ appendicular-a
+d.pt Ramo da artéria ileocólica. Desce atrás do íleo terminal e corre no mesoapêndice até o apêndice vermiforme.
+d.en Branch of the ileocolic artery. It descends behind the end of the ileum and runs in the meso-appendix to the vermiform appendix.
+f.pt Irriga o apêndice vermiforme.
+f.en Supplies the vermiform appendix.
+c.pt É ligada na apendicectomia.
+c.en It is ligated in appendectomy.
+r branch-of: ileocolic-a | adjacent: vermiform-appendix, meso-appendix | anterior: ileum
+s SP:NBK544262; SP:NBK470577; GR:607
+k appendectomy
+
+@ right-colic-a
+d.pt Ramo da artéria mesentérica superior que corre atrás do peritônio até o colo ascendente.
+d.en Branch of the superior mesenteric artery that runs behind the peritoneum to the ascending colon.
+f.pt Irriga o colo ascendente.
+f.en Supplies the ascending colon.
+r branch-of: superior-mesenteric-a | adjacent: ascending-colon | posterior: ureter
+s SP:NBK519560; GR:609; SP:NBK482156
+k ascending colon
+
+@ middle-colic-a
+d.pt Ramo da artéria mesentérica superior, logo abaixo do pâncreas. Corre no mesocolo transverso e se divide em ramos direito e esquerdo.
+d.en Branch of the superior mesenteric artery, just below the pancreas. It runs in the transverse mesocolon and divides into right and left branches.
+f.pt Irriga o colo transverso.
+f.en Supplies the transverse colon.
+r branch-of: superior-mesenteric-a | adjacent: pancreas, transverse-colon
+s SP:NBK519560; GR:608-609; SP:NBK482156
+k transverse mesocolon
+
+@ left-colic-a
+d.pt Primeiro ramo da artéria mesentérica inferior. Vai para a esquerda, atrás do peritônio, e se divide em ramos ascendente e descendente.
+d.en First branch of the inferior mesenteric artery. It runs to the left, behind the peritoneum, and divides into ascending and descending branches.
+f.pt Irriga o terço distal do colo transverso e o colo descendente.
+f.en Supplies the distal third of the transverse colon and the descending colon.
+r branch-of: inferior-mesenteric-a | adjacent: descending-colon, transverse-colon
+s SP:NBK525959; SP:NBK482156; GR:609-610
+k distal third
+
+@ marginal-a
+d.pt Arcada junto à parede do colo (artéria de Drummond), formada pelos ramos das artérias cólicas.
+d.en Arcade close to the wall of the colon (artery of Drummond), formed by the branches of the colic arteries.
+f.pt Liga os territórios das artérias mesentéricas superior e inferior.
+f.en Connects the territories of the superior and inferior mesenteric arteries.
+c.pt Serve de via colateral entre as artérias mesentéricas.
+c.en It serves as a collateral pathway between the mesenteric arteries.
+r adjacent: colon, middle-colic-a, left-colic-a, right-colic-a
+s SP:NBK482156; SP:NBK519560
+k Drummond; collateral
+
+@ sigmoid-as
+d.pt Dois ou três ramos da artéria mesentérica inferior que descem até o colo sigmoide.
+d.en Two or three branches of the inferior mesenteric artery that descend to the sigmoid colon.
+f.pt Irrigam o colo sigmoide e a parte inferior do colo descendente.
+f.en Supply the sigmoid colon and the lower part of the descending colon.
+r branch-of: inferior-mesenteric-a | adjacent: sigmoid-colon, descending-colon
+s GR:610; SP:NBK525959; SP:NBK482156
+k sigmoid
+
+@ superior-anorectal-a
+d.pt Continuação da artéria mesentérica inferior. Cruza os vasos ilíacos comuns esquerdos e desce na pelve até o reto.
+d.en Continuation of the inferior mesenteric artery. It crosses the left common iliac vessels and descends into the pelvis to the rectum.
+f.pt Irriga o reto e se une às artérias retais média e inferior.
+f.en Supplies the rectum and communicates with the middle and inferior rectal arteries.
+r branch-of: inferior-mesenteric-a | adjacent: rectum | posterior: common-iliac-a
+s SP:NBK525959; SP:NBK482156; GR:610
+k middle and inferior rectal
+
+@ superior-epigastric-a
+d.pt Ramo terminal da artéria torácica interna. Desce dentro da bainha do reto, atrás do músculo reto do abdome, e se une à epigástrica inferior.
+d.en Terminal branch of the internal thoracic artery. It descends in the rectus sheath, behind the rectus abdominis, and joins the inferior epigastric artery.
+f.pt Irriga a parede anterior do abdome acima do umbigo.
+f.en Supplies the anterior abdominal wall above the umbilicus.
+r branch-of: internal-thoracic-a | anterior: rectus-abdominis-m | adjacent: inferior-epigastric-a
+s SP:NBK553104; SP:NBK537337; GR:585
+k umbilicus
+
+@ musculophrenic-a
+d.pt Ramo terminal da artéria torácica interna que segue o rebordo costal, ao longo do diafragma.
+d.en Terminal branch of the internal thoracic artery that follows the costal margin, along the diaphragm.
+f.pt Irriga o diafragma e os espaços intercostais inferiores.
+f.en Supplies the diaphragm and the lower intercostal spaces.
+r branch-of: internal-thoracic-a | adjacent: diaphragm, costal-cartilages
+s SP:NBK537337; SP:NBK519558; GR:585
+k lower intercostal
+
+@ inferior-phrenic-a
+d.pt Artéria par da parte superior da aorta abdominal, que se distribui na face inferior do diafragma.
+d.en Paired artery from the upper part of the abdominal aorta, distributed to the lower surface of the diaphragm.
+f.pt Irriga o diafragma e dá ramos à glândula suprarrenal.
+f.en Supplies the diaphragm and gives branches to the suprarenal gland.
+r branch-of: abdominal-aorta | superior: diaphragm | adjacent: suprarenal-gland
+s OS:20.5; SP:NBK519558; GR:612; SP:NBK482264
+k inferior surface
+
+@ lumbar-as
+d.pt Quatro pares de ramos da parte posterior da aorta abdominal, em série com as artérias intercostais. Passam atrás do músculo psoas maior.
+d.en Four pairs of branches from the back of the abdominal aorta, in series with the intercostal arteries. They pass behind the psoas major.
+f.pt Irrigam a região lombar, a parede do abdome e a medula espinal.
+f.en Supply the lumbar region, the abdominal wall and the spinal cord.
+r branch-of: abdominal-aorta | anterior: psoas-major | adjacent: lumbar-vertebrae, spinal-cord
+s OS:20.5; GR:613
+k four
+
+@ internal-iliac-v
+d.pt Veia da pelve, formada perto do forame isquiático maior. Sobe junto à artéria ilíaca interna e se une à ilíaca externa para formar a ilíaca comum.
+d.en Vein of the pelvis, which begins near the greater sciatic foramen. It ascends beside the internal iliac artery and joins the external iliac vein to form the common iliac vein.
+f.pt Drena os órgãos e a parede da pelve.
+f.en Drains the pelvic organs and walls.
+r drains-to: common-iliac-v | adjacent: internal-iliac-a, external-iliac-v
+s OS:20.5; GR:673; SP:NBK482200
+k pelvic organs
+
+@ retromandibular-v
+d.pt Veia formada na glândula parótida pela união das veias temporal superficial e maxilar. Desce entre a artéria carótida externa e o nervo facial.
+d.en Vein formed in the parotid gland by the union of the superficial temporal and maxillary veins. It descends between the external carotid artery and the facial nerve.
+f.pt Drena a parte lateral da cabeça para as veias jugulares.
+f.en Drains the side of the head into the jugular veins.
+r drains-to: external-jugular-v, internal-jugular-v | medial: external-carotid-a | lateral: facial-n | adjacent: parotid-gland
+s SP:NBK538222; GR:646-647; SP:NBK493209; SP:NBK534225
+k superficial temporal
+
+@ left-testicular-v
+d.pt Veia que sobe do testículo no funículo espermático, a partir do plexo pampiniforme, e termina em ângulo reto na veia renal esquerda.
+d.en Vein that ascends from the testis in the spermatic cord, from the pampiniform plexus, and ends in the left renal vein.
+f.pt Drena o testículo e o epidídimo.
+f.en Drains the testis and the epididymis.
+c.pt A varicocele, dilatação do plexo pampiniforme, é mais comum à esquerda.
+c.en Varicocele, a dilatation of the pampiniform plexus, is more common on the left.
+r drains-to: left-renal-v | posterior: psoas-major, ureter | adjacent: testicular-a, testis
+s OS:20.5; SP:NBK538298; SP:NBK470201; GR:678
+k pampiniform; varicocele
+
+@ right-testicular-v
+d.pt Veia que sobe do testículo no funículo espermático, a partir do plexo pampiniforme, e termina na veia cava inferior.
+d.en Vein that ascends from the testis in the spermatic cord, from the pampiniform plexus, and ends in the inferior vena cava.
+f.pt Drena o testículo e o epidídimo.
+f.en Drains the testis and the epididymis.
+r drains-to: inferior-vena-cava | posterior: psoas-major, ureter | adjacent: testicular-a, testis
+s OS:20.5; SP:NBK470201; GR:678; SP:NBK538298
+k pampiniform
+
+@ chorda-tympani
+d.pt Ramo do nervo facial que nasce logo acima do forame estilomastóideo, cruza a membrana timpânica entre o martelo e a bigorna e se une ao nervo lingual.
+d.en Branch of the facial nerve that arises just above the stylomastoid foramen, crosses the tympanic membrane between the malleus and the incus and joins the lingual nerve.
+f.pt Leva o paladar dos dois terços anteriores da língua e fibras parassimpáticas para as glândulas submandibular e sublingual.
+f.en Carries taste from the anterior two-thirds of the tongue and parasympathetic fibres to the submandibular and sublingual glands.
+r branch-of: facial-n | adjacent: lingual-n, tympanic-membrane, malleus, incus | passes-through: temporal-b
+s SP:NBK546586; SP:NBK574498; GR:904-905
+k stylomastoid; taste
+
+@ anterior-interosseous-n-of-forearm
+d.pt Ramo do nervo mediano na parte proximal do antebraço. Desce à frente da membrana interóssea até o pronador quadrado.
+d.en Branch of the median nerve in the proximal forearm. It descends in front of the interosseous membrane to the pronator quadratus.
+f.pt Inerva o flexor longo do polegar, a parte lateral do flexor profundo dos dedos e o pronador quadrado.
+f.en Supplies the flexor pollicis longus, the lateral part of the flexor digitorum profundus and the pronator quadratus.
+c.pt Sua lesão impede a flexão das pontas do polegar e do indicador.
+c.en Its injury prevents flexion of the tips of the thumb and the index finger.
+r branch-of: median-n | posterior: interosseous-membrane-of-forearm | adjacent: flexor-pollicis-longus-m, pronator-quadratus-m, flexor-digitorum-profundus-m
+s SP:NBK532280; GR:938; SP:NBK526056
+k radiohumeral
+
+@ posterior-interosseous-n-of-forearm
+d.pt Continuação do ramo profundo do nervo radial depois do músculo supinador. Desce atrás da membrana interóssea até o punho.
+d.en Continuation of the deep branch of the radial nerve beyond the supinator. It descends behind the interosseous membrane to the wrist.
+f.pt Inerva músculos do compartimento posterior do antebraço.
+f.en Supplies muscles of the posterior compartment of the forearm.
+r anterior: interosseous-membrane-of-forearm | passes-through: supinator
+s GR:944; SP:NBK534840; SP:NBK535382; SP:NBK482228
+k supinator
+
+@ deep-branch-of-ulnar-n
+d.pt Ramo terminal do nervo ulnar na mão. Separa-se do ramo superficial no canal de Guyon e cruza a palma com o arco palmar profundo.
+d.en Terminal branch of the ulnar nerve in the hand. It separates from the superficial branch in the Guyon canal and crosses the palm with the deep palmar arch.
+f.pt Inerva os músculos da eminência hipotenar, os interósseos, os dois lumbricais mediais e o adutor do polegar.
+f.en Supplies the hypothenar muscles, the interossei, the two medial lumbricals and the adductor pollicis.
+c.pt Pode ser comprimido no canal de Guyon.
+c.en It may be compressed in the Guyon canal.
+r branch-of: ulnar-n | adjacent: deep-palmar-arch, hamate-b, adductor-pollicis-m
+s SP:NBK544247; SP:NBK526059; SP:NBK534814; GR:940; SP:NBK539810
+k hypothenar; Guyon canal
+
+@ superficial-branch-of-ulnar-n
+d.pt Ramo terminal do nervo ulnar na mão, sob o músculo palmar curto.
+d.en Terminal branch of the ulnar nerve in the hand, beneath the palmaris brevis.
+f.pt Inerva o palmar curto e dá sensibilidade ao dedo mínimo e ao lado vizinho do anular.
+f.en Supplies the palmaris brevis and gives sensation to the little finger and the adjacent side of the ring finger.
+r branch-of: ulnar-n
+s SP:NBK526056; SP:NBK499892; GR:940; SP:NBK544247
+k ring
+
+@ renal-pelvis
+d.pt Funil no hilo do rim, formado pela união dos cálices maiores. Continua-se com o ureter e fica atrás da artéria e da veia renais.
+d.en Funnel at the hilum of the kidney, formed by the union of the calyces. It continues as the ureter and lies behind the renal artery and vein.
+f.pt Recolhe a urina dos cálices e a conduz ao ureter.
+f.en Collects the urine from the calyces and conveys it to the ureter.
+c.pt A junção com o ureter é um dos pontos estreitos onde os cálculos podem parar.
+c.en Its junction with the ureter is one of the narrow points where stones may lodge.
+r continues-as: ureter | anterior: renal-a | adjacent: kidney
+s OS:25.2; OS:25.3; SP:NBK532980; GR:1225; SP:NBK482385
+k calyces; ureteropelvic
+
+@ parotid-duct
+d.pt Ducto da glândula parótida. Cruza o masseter, perfura o bucinador e se abre junto ao segundo molar superior.
+d.en Duct of the parotid gland. It crosses the masseter, pierces the buccinator and opens opposite the upper second molar.
+f.pt Leva a saliva da parótida à boca.
+f.en Carries saliva from the parotid gland to the mouth.
+r medial: masseter | passes-through: bucinator | adjacent: parotid-gland
+s SP:NBK534225; OS:23.3; GR:1133-1134; SP:NBK538325
+k second
+
+@ submandibular-duct
+d.pt Ducto que sai da parte profunda da glândula submandibular, sob a mucosa do assoalho da boca, e se abre ao lado do frênulo da língua.
+d.en Duct that leaves the deep part of the submandibular gland, beneath the mucosa of the floor of the mouth, and opens beside the frenulum of the tongue.
+f.pt Leva a saliva da glândula submandibular à boca.
+f.en Carries saliva from the submandibular gland to the mouth.
+r adjacent: submandibular-gland, sublingual-gland, lingual-n
+s SP:NBK538325; SP:NBK542272; GR:1135; SP:NBK535426
+k caruncle
+
+@ uvula-of-palate
+d.pt Projeção cônica na margem livre do palato mole, na linha mediana.
+d.en Conical projection from the free border of the soft palate, in the midline.
+f.pt Move-se para cima com o palato mole e ajuda a fechar a parte nasal da faringe na deglutição.
+f.en Moves upwards with the soft palate and helps to close off the nasopharynx in swallowing.
+c.pt Desvia-se para o lado oposto ao da lesão do nervo vago.
+c.en It deviates to the side opposite a vagus nerve lesion.
+r adjacent: soft-palate, oropharynx
+s OS:23.3; SP:NBK519577; GR:1112; SP:NBK557817
+k opposite
+
+@ meso-appendix
+d.pt Prega triangular do peritônio que prende o apêndice vermiforme.
+d.en Triangular fold of the peritoneum that holds the vermiform appendix.
+f.pt Contém a artéria apendicular.
+f.en Contains the appendicular artery.
+r contains: appendicular-a | attached-to: vermiform-appendix
+s SP:NBK470577; GR:1179; SP:NBK544262; GR:607
+k triangular
+
+@ anterior-papillary-muscle-of-right-ventricle
+d.pt O maior músculo papilar do ventrículo direito. Nasce da parede anterior e recebe a trabécula septomarginal, com parte do sistema de condução.
+d.en Largest papillary muscle of the right ventricle. It arises from the anterior wall and receives the moderator band, with part of the conduction system.
+f.pt Traciona as cordas tendíneas da valva tricúspide e impede que ela se vire para o átrio.
+f.en Pulls on the chordae tendineae of the tricuspid valve and prevents it from everting into the atrium.
+r attached-to: right-atrioventricular-valve, right-ventricle
+s SP:NBK557802; OS:19.1; OS:19.2; GR:532
+k moderator band; tricuspid

@@ -1,0 +1,310 @@
+@ conducting-system-of-heart
+d.pt Conjunto de células musculares especializadas que geram e conduzem o impulso elétrico do coração: os nós sinoatrial e atrioventricular, o fascículo atrioventricular, seus dois ramos e as fibras subendocárdicas.
+d.en Set of specialised muscle cells that generate and conduct the electrical impulse of the heart: the sinu-atrial and atrioventricular nodes, the atrioventricular bundle, its two branches and the subendocardial fibres.
+f.pt Regula o bombeamento do coração e o momento em que cada câmara se contrai.
+f.en Regulates the pumping of the heart and the moment at which each chamber contracts.
+c.pt O bloqueio cardíaco é uma interrupção da via normal de condução. Pode ocorrer nos nós, no fascículo ou em um dos ramos.
+c.en Heart block is an interruption in the normal conduction pathway. It may occur in the nodes, in the bundle or in one of its branches.
+s OS:19.2; SP:NBK470256
+k heart block; impulse; timing of contraction
+
+@ sinu-atrial-node
+y.pt nó sinusal; nó SA
+y.en sinoatrial node; sinus node; SA node
+d.pt Pequeno grupo de células musculares especializadas na parede do átrio direito, junto à desembocadura da veia cava superior.
+d.en Small clump of specialised muscle cells in the wall of the right atrium, next to the opening of the superior vena cava.
+f.pt É o marca-passo do coração. O impulso que ele dispara se espalha pelos átrios e chega ao nó atrioventricular.
+f.en It is the pacemaker of the heart. The impulse it fires spreads through the atria and reaches the atrioventricular node.
+v.pt A artéria do nó vem da coronária direita em 68% das pessoas e, em menos casos, da coronária esquerda ou da circunflexa.
+v.en The artery of the node comes from the right coronary artery in 68% of people and, less often, from the left coronary or the circumflex artery.
+c.pt A falta de sangue no nó pode causar arritmias.
+c.en Loss of the blood supply to the node may cause arrhythmias.
+r contained-in: right-atrium | adjacent: superior-vena-cava | supplied-by: right-coronary-a | innervated-by: cardiac-plexus
+s OS:19.2; SP:NBK459238; SP:NBK470256; SP:NBK541008; OS:19.4; GR:537
+k pacemaker; 68%; arrhythmias
+
+@ atrioventricular-node
+y.pt nó AV
+y.en AV node
+d.pt Grupo de células especializadas na parte inferior do átrio direito. Fica no trígono limitado pela valva atrioventricular direita, pelo tendão de Todaro e pelo óstio do seio coronário.
+d.en Clump of specialised cells in the lower part of the right atrium. It lies in the triangle bounded by the right atrioventricular valve, the tendon of Todaro and the orifice of the coronary sinus.
+f.pt Recebe o impulso dos átrios e o transmite com atraso ao fascículo atrioventricular. O atraso permite que os átrios terminem de bombear o sangue.
+f.en Receives the impulse from the atria and passes it on, after a delay, to the atrioventricular bundle. The delay lets the atria finish pumping their blood.
+c.pt Se o nó sinoatrial parar, o atrioventricular pode assumir como marca-passo, com 40 a 60 contrações por minuto.
+c.en If the sinu-atrial node stops, the atrioventricular node may take over as pacemaker, at 40 to 60 contractions per minute.
+r contained-in: right-atrium | adjacent: coronary-sinus, right-atrioventricular-valve | continues-as: atrioventricular-bundle | supplied-by: right-coronary-a | innervated-by: cardiac-plexus
+s OS:19.2; OS:19.4; SP:NBK470256; SP:NBK482452; SP:NBK470522; GR:537
+k tendon of Todaro; delay; pacemaker
+
+@ atrioventricular-bundle
+y.pt feixe de His
+y.en bundle of His
+d.pt Feixe de fibras especializadas que sai do nó atrioventricular, passa pelo tecido fibroso que separa os átrios dos ventrículos e segue na parte membranácea do septo interventricular, onde se divide nos ramos direito e esquerdo.
+d.en Bundle of specialised fibres that leaves the atrioventricular node, passes through the fibrous tissue that separates the atria from the ventricles and runs in the membranous part of the interventricular septum, where it divides into the right and left branches.
+f.pt É a única ligação muscular direta entre os átrios e os ventrículos. Leva a estes o impulso da contração.
+f.en It is the only direct muscular connection between the atria and the ventricles, to which it carries the impulse to contract.
+c.pt Quando o nó atrioventricular é bloqueado, o fascículo dispara em ritmo próprio, de 30 a 40 impulsos por minuto.
+c.en When the atrioventricular node is blocked, the bundle fires at its own rate, of 30 to 40 impulses per minute.
+r passes-through: interventricular-septum | supplied-by: septal-branches-of-anterior-interventricular-artery
+s GR:537-538; SP:NBK531498; OS:19.2; SP:NBK470522
+k membranous septum; fibrous tissue; annulus fibrosus
+
+@ right-bundle-branch
+y.pt ramo direito do feixe de His
+y.en right branch of bundle of His
+d.pt Ramo do fascículo atrioventricular que desce pelo lado direito do septo interventricular, coberto pelo endocárdio. Parte de suas fibras segue na trabécula septomarginal (banda moderadora).
+d.en Branch of the atrioventricular bundle that descends on the right side of the interventricular septum, covered by endocardium. Part of its fibres run in the moderator band.
+f.pt Conduz o impulso ao ventrículo direito e aos seus músculos papilares.
+f.en Conducts the impulse to the right ventricle and its papillary muscles.
+c.pt No bloqueio de ramo, a condução falha no ramo direito ou no esquerdo.
+c.en In bundle branch block, conduction fails in the right or in the left branch.
+r branch-of: atrioventricular-bundle | adjacent: interventricular-septum, right-ventricle | continues-as: subendocardial-branches
+s OS:19.2; GR:537; SP:NBK482452
+k moderator band; bundle branch block
+
+@ left-bundle-branch
+y.pt ramo esquerdo do feixe de His
+y.en left branch of bundle of His
+d.pt Ramo do fascículo atrioventricular que desce pelo lado esquerdo do septo interventricular, coberto pelo endocárdio. É bem maior que o direito e se divide em dois fascículos.
+d.en Branch of the atrioventricular bundle that descends on the left side of the interventricular septum, covered by endocardium. It is considerably larger than the right one and has two fascicles.
+f.pt Conduz o impulso ao ventrículo esquerdo.
+f.en Conducts the impulse to the left ventricle.
+c.pt O bloqueio parcial, em um ou mais fascículos, chama-se hemibloqueio.
+c.en A partial block, within one or more fascicles, is called a hemiblock.
+m.pt O esquema traz três ramos, como a Terminologia Anatomica: anterior, posterior e um intermédio, que vai para o ápice.
+m.en The drawing shows three branches, as in Terminologia Anatomica: anterior, posterior and an intermediate one that runs to the apex.
+r branch-of: atrioventricular-bundle | adjacent: interventricular-septum, left-ventricle | continues-as: subendocardial-branches
+s OS:19.2; GR:537; SP:NBK482452
+k fascicles; hemiblocks
+
+@ subendocardial-branches
+y.pt fibras de Purkinje
+y.en Purkinje fibres
+d.pt Rede final do sistema de condução. Nasce das pontas dos ramos direito e esquerdo, na parte inferior dos ventrículos, e termina nos músculos papilares e no miocárdio.
+d.en Final network of the conducting system. It arises from the ends of the right and left branches, in the lower part of the ventricles, and ends in the papillary muscles and in the myocardium.
+f.pt Espalha o impulso com rapidez do ápice para a base, e os dois ventrículos se contraem quase ao mesmo tempo.
+f.en Spreads the impulse rapidly from the apex towards the base, so that the two ventricles contract almost at the same time.
+r adjacent: right-ventricle, left-ventricle
+s OS:19.2; GR:537; SP:NBK470256; SP:NBK482452
+k Purkinje fibers; subendocardial branches; apex
+
+@ myocardium
+y.pt músculo cardíaco
+y.en cardiac muscle
+d.pt Camada média e mais espessa da parede do coração, formada de músculo cardíaco. Fica entre o epicárdio e o endocárdio. No ventrículo esquerdo é bem mais grossa que no direito.
+d.en Middle and thickest layer of the wall of the heart, made of cardiac muscle. It lies between the epicardium and the endocardium. In the left ventricle it is much thicker than in the right.
+f.pt Sua contração bombeia o sangue pelo coração e para as grandes artérias.
+f.en Its contraction pumps blood through the heart and into the major arteries.
+c.pt A obstrução de uma artéria coronária pode matar parte do miocárdio: é o infarto.
+c.en Blockage of a coronary artery may kill part of the myocardium: this is myocardial infarction.
+m.pt O modelo não separa as camadas da parede. O atlas acende as quatro câmaras e os dois septos.
+m.en The model does not separate the layers of the wall. The atlas highlights the four chambers and the two septa.
+r supplied-by: right-coronary-a, left-coronary-a
+s OS:19.1; SP:NBK535355; GR:535
+k epicardium; endocardium; thickest layer
+
+@ interatrial-septum
+d.pt Parede entre os dois átrios. Do lado direito, na parte inferior, tem uma depressão oval: a fossa oval, resto do forame oval do feto.
+d.en Wall between the two atria. On its right side, in the lower part, it bears an oval depression: the fossa ovalis, a remnant of the foramen ovale of the fetus.
+f.pt Impede que o sangue passe de um átrio para o outro.
+f.en Prevents blood from passing from one atrium to the other.
+v.pt Em cerca de 25% das pessoas o forame oval não se fecha (forame oval patente).
+v.en In about 25% of people the foramen ovale fails to close (patent foramen ovale).
+c.pt A fossa oval é a referência para a punção do septo nos procedimentos por cateter.
+c.en The fossa ovalis is the landmark for septal puncture in catheter procedures.
+m.pt No modelo de origem esta parede faz parte das câmaras. O atlas traçou o limite a meia distância entre as cavidades. A fossa oval não aparece na malha.
+m.en In the source model this wall is part of the chambers. The atlas set the boundary halfway between the cavities. The fossa ovalis does not show in the mesh.
+r adjacent: right-atrium, left-atrium | supplied-by: right-coronary-a, left-coronary-a
+s OS:19.1; SP:NBK538432; SP:NBK545203
+k fossa ovalis; 25%; septal puncture
+
+@ interventricular-septum
+d.pt Parede oblíqua entre os dois ventrículos, com a convexidade voltada para o direito. A maior parte é muscular e espessa. A parte superior e posterior, membranácea, é fina e fibrosa.
+d.en Oblique wall between the two ventricles, with its convexity towards the right one. Most of it is thick and muscular. Its upper and posterior part, the membranous part, is thin and fibrous.
+f.pt Separa as cavidades dos ventrículos e dá passagem ao fascículo atrioventricular.
+f.en Separates the cavities of the ventricles and gives passage to the atrioventricular bundle.
+c.pt Os defeitos do septo entre os ventrículos ocorrem muitas vezes na parte membranácea.
+c.en Defects of the septum between the ventricles often occur in its membranous part.
+m.pt No modelo de origem o septo faz parte dos ventrículos. O atlas traçou o limite a meia distância entre as cavidades e incluiu a parte que separa o átrio direito do ventrículo esquerdo.
+m.en In the source model the septum is part of the ventricles. The atlas set the boundary halfway between the cavities and included the part that separates the right atrium from the left ventricle.
+r adjacent: right-ventricle, left-ventricle | supplied-by: septal-branches-of-anterior-interventricular-artery, inferior-interventricular-artery
+s GR:535; OS:19.1; OS:19.2; SP:NBK470522; SP:NBK482452
+k membranous; muscular
+
+@ chordae-tendineae-of-right-atrioventricular-valve
+y.pt cordas tendíneas da valva tricúspide
+y.en tricuspid chordae tendineae
+d.pt Cordões fibrosos finos que ligam as cúspides da valva atrioventricular direita aos músculos papilares do ventrículo direito. Alguns saem direto do septo interventricular.
+d.en Thin fibrous cords that connect the leaflets of the right atrioventricular valve to the papillary muscles of the right ventricle. Some spring directly from the interventricular septum.
+f.pt Na sístole, os músculos papilares as esticam e elas impedem que as cúspides se invertam para o átrio direito.
+f.en In systole the papillary muscles pull them taut, and they prevent the leaflets from being turned inside out into the right atrium.
+c.pt A ruptura das cordas pode causar prolapso da valva.
+c.en Damaged or broken chordae may cause prolapse of the valve.
+m.pt As cordas das cúspides inferior e septal vêm do modelo. As da cúspide superior são esquemáticas.
+m.en The chordae of the inferior and septal leaflets come from the model. Those of the superior leaflet are schematic.
+r attached-to: right-atrioventricular-valve, anterior-papillary-muscle-of-right-ventricle, inferior-papillary-muscle-of-right-ventricle, septal-papillary-muscle-of-right-ventricle, interventricular-septum
+s OS:19.1; GR:532
+k chordae tendineae; prolapse; ventricular contraction
+
+@ chordae-tendineae-of-left-atrioventricular-valve
+y.pt cordas tendíneas da valva mitral
+y.en mitral chordae tendineae
+d.pt Cordões fibrosos finos que ligam as duas cúspides da valva atrioventricular esquerda aos músculos papilares do ventrículo esquerdo. Cada músculo papilar envia cordas às duas cúspides.
+d.en Thin fibrous cords that connect the two leaflets of the left atrioventricular valve to the papillary muscles of the left ventricle. Each papillary muscle sends cords to both leaflets.
+f.pt Na sístole, os músculos papilares as esticam e elas impedem que as cúspides se invertam para o átrio esquerdo.
+f.en In systole the papillary muscles pull them taut, and they prevent the leaflets from being turned inside out into the left atrium.
+c.pt Na degeneração mixomatosa da valva mitral, a ruptura de cordas leva ao prolapso das cúspides.
+c.en In myxomatous degeneration of the mitral valve, rupture of the chordae leads to prolapse of the leaflets.
+m.pt As cordas da cúspide posterior para o músculo papilar inferior vêm do modelo. As outras são esquemáticas.
+m.en The chordae from the posterior leaflet to the inferior papillary muscle come from the model. The others are schematic.
+r attached-to: left-atrioventricular-valve, superior-papillary-muscle-of-left-ventricle, inferior-papillary-muscle-of-left-ventricle
+s OS:19.1; SP:NBK549884; GR:535
+k chordae tendinae; myxomatous; prolapse
+
+@ superior-papillary-muscle-of-left-ventricle
+y.pt músculo papilar anterolateral; músculo papilar anterior do ventrículo esquerdo
+y.en anterolateral papillary muscle; anterior papillary muscle of left ventricle
+d.pt Um dos dois músculos papilares do ventrículo esquerdo, conhecido na clínica como anterolateral. Nasce da parede esternocostal.
+d.en One of the two papillary muscles of the left ventricle, known clinically as the anterolateral one. It arises from the sternocostal wall.
+f.pt Contrai-se com o ventrículo e estica as cordas tendíneas, o que impede a inversão das cúspides da valva atrioventricular esquerda.
+f.en Contracts with the ventricle and pulls the chordae tendineae taut, which prevents inversion of the leaflets of the left atrioventricular valve.
+v.pt Pode ter de 2 a 20 cordas tendíneas.
+v.en It may carry from 2 to 20 chordae tendineae.
+c.pt Costuma receber sangue de mais de um vaso e se rompe menos que o músculo papilar inferior.
+c.en It is usually supplied by more than one vessel and ruptures less often than the inferior papillary muscle.
+r attached-to: left-ventricle | supplied-by: anterior-interventricular-a, circumflex-artery-of-heart
+s SP:NBK557802; SP:NBK549884; GR:535
+k anterolateral; sternocostal wall; multiple vessels
+
+@ inferior-papillary-muscle-of-left-ventricle
+y.pt músculo papilar posteromedial; músculo papilar posterior do ventrículo esquerdo
+y.en posteromedial papillary muscle; posterior papillary muscle of left ventricle
+d.pt Um dos dois músculos papilares do ventrículo esquerdo, conhecido na clínica como posteromedial. Nasce da parede diafragmática.
+d.en One of the two papillary muscles of the left ventricle, known clinically as the posteromedial one. It arises from the diaphragmatic wall.
+f.pt Contrai-se com o ventrículo e estica as cordas tendíneas, o que impede a inversão das cúspides da valva atrioventricular esquerda.
+f.en Contracts with the ventricle and pulls the chordae tendineae taut, which prevents inversion of the leaflets of the left atrioventricular valve.
+v.pt Em 63% dos pacientes de um estudo, um só vaso o irrigava. Em geral é a coronária direita; às vezes, a circunflexa. O músculo pode ter de 2 a 20 cordas tendíneas.
+v.en In 63% of the patients of one study a single vessel supplied it. It is usually the right coronary artery; sometimes, the circumflex. The muscle may carry from 2 to 20 chordae tendineae.
+c.pt Rompe-se mais que o músculo papilar superior, sobretudo após infarto da parede inferior.
+c.en It ruptures more often than the superior papillary muscle, above all after infarction of the inferior wall.
+r attached-to: left-ventricle | supplied-by: right-coronary-a
+s SP:NBK557802; SP:NBK549884; GR:535
+k posteromedial; diaphragmatic wall; 63%; rupture
+
+@ inferior-papillary-muscle-of-right-ventricle
+y.pt músculo papilar posterior do ventrículo direito
+y.en posterior papillary muscle of right ventricle
+d.pt Músculo papilar que nasce da parede inferior do ventrículo direito. Às vezes tem duas ou três partes.
+d.en Papillary muscle that arises from the inferior wall of the right ventricle. It sometimes has two or three parts.
+f.pt Estica as cordas tendíneas das cúspides inferior e septal da valva atrioventricular direita e impede que elas se invertam para o átrio.
+f.en Pulls taut the chordae tendineae of the inferior and septal leaflets of the right atrioventricular valve and prevents them from everting into the atrium.
+r attached-to: right-ventricle
+s SP:NBK557802; GR:532; OS:19.1
+k inferior wall; two or three parts
+
+@ septal-papillary-muscle-of-right-ventricle
+d.pt O menor dos três músculos papilares do ventrículo direito. Nasce do septo interventricular.
+d.en Smallest of the three papillary muscles of the right ventricle. It arises from the interventricular septum.
+f.pt Estica as cordas tendíneas das cúspides superior e septal da valva atrioventricular direita e impede que elas se invertam para o átrio.
+f.en Pulls taut the chordae tendineae of the superior and septal leaflets of the right atrioventricular valve and prevents them from everting into the atrium.
+r attached-to: interventricular-septum
+s SP:NBK557802; GR:532; OS:19.1
+k smallest; septal
+
+@ superior-leaflet-of-right-atrioventricular-valve
+y.pt cúspide anterior da valva tricúspide
+y.en anterior leaflet of tricuspid valve
+d.pt A maior das três cúspides da valva atrioventricular direita. Fica entre o óstio atrioventricular e o cone arterial.
+d.en Largest of the three leaflets of the right atrioventricular valve. It lies between the atrioventricular orifice and the conus arteriosus.
+f.pt Fecha, com as cúspides inferior e septal, o óstio entre o átrio e o ventrículo direitos.
+f.en With the inferior and septal leaflets, closes the opening between the right atrium and the right ventricle.
+r adjacent: right-ventricle
+s GR:531-532; OS:19.1
+k largest cusp; conus arteriosus
+
+@ inferior-leaflet-of-right-atrioventricular-valve
+y.pt cúspide posterior da valva tricúspide
+y.en posterior leaflet of tricuspid valve
+d.pt Cúspide da valva atrioventricular direita voltada para a margem direita do ventrículo.
+d.en Leaflet of the right atrioventricular valve that faces the right margin of the ventricle.
+f.pt Fecha, com as cúspides superior e septal, o óstio entre o átrio e o ventrículo direitos.
+f.en With the superior and septal leaflets, closes the opening between the right atrium and the right ventricle.
+r adjacent: right-ventricle
+s GR:531-532; OS:19.1
+k right margin
+
+@ septal-leaflet-of-right-atrioventricular-valve
+d.pt Cúspide da valva atrioventricular direita voltada para o septo interventricular.
+d.en Leaflet of the right atrioventricular valve that faces the interventricular septum.
+f.pt Fecha, com as cúspides superior e inferior, o óstio entre o átrio e o ventrículo direitos.
+f.en With the superior and inferior leaflets, closes the opening between the right atrium and the right ventricle.
+r adjacent: interventricular-septum
+s GR:531-532; OS:19.1
+k septal cusp
+
+@ anterior-leaflet-of-left-atrioventricular-valve
+y.pt cúspide aórtica da valva mitral
+y.en aortic leaflet of mitral valve
+d.pt Cúspide semicircular da valva atrioventricular esquerda, maior e mais espessa que a posterior. Fica presa à parte posterior da raiz da aorta. Ocupa cerca de um terço do anel e dois terços do óstio.
+d.en Semicircular leaflet of the left atrioventricular valve, larger and thicker than the posterior one. It is fixed to the posterior part of the aortic root. It takes up about one-third of the annulus and two-thirds of the orifice.
+f.pt Na sístole, encosta na cúspide posterior e fecha o óstio entre o átrio e o ventrículo esquerdos.
+f.en In systole it meets the posterior leaflet and closes the opening between the left atrium and the left ventricle.
+v.pt Pode ter um recorte acessório (2,5%).
+v.en It may have an accessory scallop (2.5%).
+r adjacent: aortic-valve
+s SP:NBK549884; OS:19.1; GR:534
+k semicircular; aortic root; accessory scallop; 2.5%
+
+@ posterior-leaflet-of-left-atrioventricular-valve
+y.pt cúspide mural da valva mitral
+y.en mural leaflet of mitral valve
+d.pt Cúspide da valva atrioventricular esquerda que ocupa dois terços da circunferência do anel. Divide-se em três segmentos, P1, P2 e P3.
+d.en Leaflet of the left atrioventricular valve that takes up two-thirds of the circumference of the annulus. It is divided into three segments, P1, P2 and P3.
+f.pt Na sístole, encosta na cúspide anterior e fecha o óstio entre o átrio e o ventrículo esquerdos.
+f.en In systole it meets the anterior leaflet and closes the opening between the left atrium and the left ventricle.
+c.pt O anel é mais fino na inserção desta cúspide, por isso ali se dilata com mais facilidade.
+c.en The annulus is thinner at the insertion of this leaflet, and so more prone to dilate there.
+r adjacent: left-ventricle
+s SP:NBK549884; OS:19.1
+k two-thirds; P2; dilatation
+
+@ right-marginal-branch-of-right-coronary-artery
+y.pt artéria marginal direita
+y.en right marginal artery
+d.pt Ramo da artéria coronária direita que segue a margem aguda do coração, na borda anteroinferior.
+d.en Branch of the right coronary artery that travels along the acute margin of the heart, its anteroinferior border.
+f.pt Irriga as duas faces do ventrículo direito.
+f.en Supplies both surfaces of the right ventricle.
+v.pt Pode haver mais de uma artéria marginal.
+v.en There may be more than one marginal artery.
+c.pt Na angioplastia, serve para reconhecer a margem inferior do coração.
+c.en In angioplasty it is used to identify the inferior border of the heart.
+r branch-of: right-coronary-a | adjacent: right-ventricle
+s SP:NBK470522; OS:19.1; GR:547
+k acute margin; angioplasty
+
+@ inferior-interventricular-artery
+y.pt artéria interventricular posterior; artéria descendente posterior
+y.en posterior interventricular artery; posterior descending artery; PDA
+d.pt Artéria do sulco interventricular inferior, também chamado posterior, na face diafragmática do coração. Corre em direção ao ápice, ao lado da veia cardíaca média. Na maioria das pessoas é ramo terminal da coronária direita.
+d.en Artery of the inferior interventricular sulcus, also called posterior, on the diaphragmatic surface of the heart. It runs towards the apex, alongside the middle cardiac vein. In most people it is a terminal branch of the right coronary artery.
+f.pt Irriga o terço posterior do septo interventricular e partes dos dois ventrículos.
+f.en Supplies the posterior one-third of the interventricular septum and portions of both ventricles.
+v.pt Vem da coronária direita em pelo menos 70% das pessoas, da esquerda em cerca de 10% e das duas em 20%. Essa origem define a dominância do coração.
+v.en It comes from the right coronary artery in at least 70% of people, from the left in about 10% and from both in 20%. This origin defines the dominance of the heart.
+c.pt Quando ela vem da coronária esquerda, a obstrução desta é mais grave.
+c.en When it comes from the left coronary artery, obstruction of the latter is more critical.
+r branch-of: right-coronary-a | adjacent: middle-cardiac-vein
+s SP:NBK470522; OS:19.1; GR:546-547
+k posterior one-third; 70%; 10%; 20%; dominance
+
+@ cardiac-plexus
+d.pt Rede de nervos e pequenos gânglios na base do coração, formada por ramos dos nervos vagos e dos troncos simpáticos. A parte superficial fica sob o arco da aorta, à frente da artéria pulmonar direita. A profunda fica atrás do arco, à frente da bifurcação da traqueia.
+d.en Network of nerves and small ganglia at the base of the heart, formed by branches of the vagus nerves and of the sympathetic trunks. Its superficial part lies under the arch of the aorta, in front of the right pulmonary artery. The deep part lies behind the arch, in front of the bifurcation of the trachea.
+f.pt Leva ao coração as fibras simpáticas, que aumentam a atividade cardíaca, e as do nervo vago, que a diminuem.
+f.en Carries to the heart sympathetic fibres, which increase cardiac activity, and vagal fibres, which slow it.
+m.pt Os nervos vagos e os troncos simpáticos vêm do modelo. Só o plexo é esquema.
+m.en The vagus nerves and the sympathetic trunks come from the model. Only the plexus is a drawing.
+r formed-by: vagus-nerve, sympathetic-trunk | superior: aortic-arch | posterior: right-pulmonary-artery, trachea
+s GR:984-985; OS:19.4
+k concavity of the aortic arch; bifurcation of the trachea; sympathetic

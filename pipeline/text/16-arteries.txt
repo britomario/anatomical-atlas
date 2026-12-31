@@ -1,0 +1,756 @@
+@ aorta
+d.pt Maior artéria do corpo. Sai do ventrículo esquerdo, sobe, arqueia-se para trás e desce pelo mediastino posterior e pelo abdome até se dividir nas artérias ilíacas comuns.
+d.en Largest artery in the body. It leaves the left ventricle, ascends, arches backwards and descends through the posterior mediastinum and the abdomen until it divides into the common iliac arteries.
+f.pt Distribui o sangue oxigenado a todo o corpo.
+f.en Distributes oxygenated blood to the whole body.
+c.pt Na dissecção, o sangue entra na camada média da parede por uma ruptura da íntima.
+c.en In dissection, blood enters the medial layer of the wall through a tear in the intima.
+r contains: ascending-aorta, aortic-arch, thoracic-aorta, abdominal-aorta | attached-to: left-ventricle | continues-as: common-iliac-a
+s SP:NBK538140; SP:NBK525964; OS:20.5
+k dissection; largest
+
+@ ascending-aorta
+d.pt Primeira parte da aorta, da base do ventrículo esquerdo até o arco, atrás do esterno.
+d.en First part of the aorta, from the left ventricle to the arch, behind the sternum.
+f.pt Recebe o sangue do ventrículo esquerdo e dá as artérias coronárias.
+f.en Receives blood from the left ventricle and gives off the coronary arteries.
+c.pt O seu aneurisma pode ser consequência de doenças do tecido conjuntivo, como a síndrome de Marfan.
+c.en Its aneurysm may result from connective tissue disease, such as Marfan syndrome.
+r branch-of: aorta | continues-as: aortic-arch | anterior: sternum | contains: left-coronary-a, right-coronary-a
+s SP:NBK538140; SP:NBK525964; SP:NBK470522; OS:20.5
+k aneurysm; Marfan
+
+@ aortic-arch
+d.pt Parte da aorta entre as partes ascendente e descendente. Curva-se para trás e para a esquerda, junto à traqueia, e dá origem ao tronco braquiocefálico, à carótida comum esquerda e à subclávia esquerda.
+d.en Part of the aorta between its ascending and descending parts. It curves backwards and to the left, by the trachea, and gives rise to the brachiocephalic trunk, the left common carotid and the left subclavian artery.
+f.pt Leva sangue à cabeça, ao pescoço e aos membros superiores.
+f.en Carries blood to the head, the neck and the upper limbs.
+v.pt O padrão usual dos ramos está presente em cerca de 80% das pessoas.
+v.en The usual branching pattern is present in about 80% of people.
+c.pt O nervo laríngeo recorrente esquerdo contorna o arco e pode ser lesado em cirurgias da região, com rouquidão.
+c.en The left recurrent laryngeal nerve loops around the arch and may be damaged in surgery, with hoarseness.
+r branch-of: aorta | continues-as: thoracic-aorta | adjacent: trachea, recurrent-laryngeal-nerve | contains: brachiocephalic-trunk, left-common-carotid-a, subclavian-a
+s SP:NBK499911; SP:NBK557678; SP:NBK538140; OS:20.5
+k hoarseness; 80%
+
+@ thoracic-aorta
+d.pt Parte descendente da aorta no tórax, de T4 até o hiato aórtico do diafragma, em T12, no mediastino posterior, à esquerda da coluna e do esôfago.
+d.en Descending part of the aorta in the thorax, from T4 to the aortic hiatus of the diaphragm at T12, in the posterior mediastinum, to the left of the vertebral column.
+f.pt Irriga a parede do tórax, os brônquios, o esôfago e o pericárdio.
+f.en Supplies the chest wall, the bronchi, the oesophagus and the pericardium.
+r branch-of: aorta | continues-as: abdominal-aorta | posterior: thoracic-vertebrae | adjacent: oesophagus, diaphragm | contains: posterior-intercostal-as
+s SP:NBK538140; OS:20.5; GR:598-599
+k aortic hiatus
+
+@ abdominal-aorta
+d.pt Continuação da aorta abaixo do diafragma. Desce à frente das vértebras lombares, um pouco à esquerda da linha mediana e ao lado da veia cava inferior, e se divide nas artérias ilíacas comuns ao nível de L4.
+d.en Continuation of the aorta below the diaphragm. It descends in front of the lumbar vertebrae, slightly to the left of the midline, with the inferior vena cava on its right, and divides into the common iliac arteries at L4.
+f.pt Irriga as vísceras do abdome, a parede posterior e, por seus ramos terminais, a pelve e os membros inferiores.
+f.en Supplies the abdominal viscera, the posterior wall and, through its terminal branches, the pelvis and lower limbs.
+c.pt O aneurisma é mais frequente abaixo das artérias renais, onde a parede tem menos vasa vasorum.
+c.en Aneurysms are more frequent below the renal arteries, where its wall has fewer vasa vasorum.
+r branch-of: aorta | posterior: lumbar-vertebrae | anterior: pancreas, left-renal-v, splenic-v, duodenum | adjacent: inferior-vena-cava | contains: coeliac-trunk, superior-mesenteric-a, inferior-mesenteric-a, renal-a | continues-as: common-iliac-a
+s SP:NBK525964; SP:NBK538140; OS:20.5; GR:602
+k vasa vasorum; fourth lumbar
+
+@ left-coronary-a
+d.pt Nasce da base da aorta, passa entre o tronco pulmonar e a aurícula esquerda e se divide nos ramos interventricular anterior e circunflexo.
+d.en It arises from the base of the aorta, passes between the pulmonary trunk and the left auricle and divides into the anterior interventricular and circumflex branches.
+f.pt Irriga o átrio e o ventrículo esquerdos e o septo interventricular.
+f.en Supplies the left atrium, the left ventricle and the interventricular septum.
+c.pt A obstrução é mais grave quando ela também dá origem ao ramo interventricular posterior.
+c.en Its obstruction can be more critical when it also gives off the posterior interventricular branch.
+r branch-of: ascending-aorta | continues-as: anterior-interventricular-a, circumflex-artery-of-heart
+s SP:NBK470522; SP:NBK482375; OS:19.1; GR:547
+k anterior interventricular; circumflex
+
+@ anterior-interventricular-a
+d.pt Ramo da coronária esquerda, chamado na clínica de descendente anterior. Desce no sulco interventricular anterior até o ápice do coração.
+d.en Branch of the left coronary artery, known clinically as the left anterior descending (LAD). It descends in the anterior interventricular sulcus to the apex of the heart.
+f.pt Irriga a parede anterior dos ventrículos e os dois terços anteriores do septo interventricular.
+f.en Supplies the anterior wall of the ventricles and the anterior two-thirds of the interventricular septum.
+v.pt Raramente há duas artérias descendentes anteriores.
+v.en Rarely there are two separate LAD arteries.
+c.pt A oclusão causa infarto da parede anterior.
+c.en Its occlusion causes anterior myocardial infarction.
+r branch-of: left-coronary-a | adjacent: left-ventricle, right-ventricle
+s SP:NBK482375; SP:NBK470522; OS:19.1
+k infarction; sulcus
+
+@ circumflex-artery-of-heart
+d.pt Ramo da coronária esquerda que segue o sulco coronário para a esquerda e para trás, entre o átrio e o ventrículo esquerdos.
+d.en Branch of the left coronary artery that follows the coronary sulcus to the left and backwards, between the left atrium and the left ventricle.
+f.pt Irriga a parede posterolateral do ventrículo esquerdo e o átrio esquerdo.
+f.en Supplies the posterolateral wall of the left ventricle and the left atrium.
+v.pt Em parte das pessoas dá o ramo interventricular posterior (dominância esquerda).
+v.en When it gives rise to the posterior descending artery, the heart is left dominant.
+r branch-of: left-coronary-a | adjacent: left-atrium, left-ventricle
+s SP:NBK470522; OS:19.1; GR:547
+k dominant; coronary sulcus
+
+@ right-coronary-a
+d.pt Nasce da base da aorta e segue o sulco coronário para a direita, entre o átrio e o ventrículo direitos, até a face posterior do coração.
+d.en It arises from the base of the aorta and follows the coronary sulcus to the right, between the right atrium and the right ventricle, to the back of the heart.
+f.pt Irriga o átrio e o ventrículo direitos e partes do sistema de condução.
+f.en Supplies the right atrium, the right ventricle and parts of the conduction system.
+v.pt Dá o ramo interventricular posterior em pelo menos 70% das pessoas (dominância direita).
+v.en It gives off the posterior descending branch in at least 70% of people (right dominance).
+r branch-of: ascending-aorta | adjacent: right-atrium, right-ventricle
+s SP:NBK470522; OS:19.1; GR:547
+k conduction; dominant
+
+@ pulmonary-trunk
+d.pt Vaso que sai do ventrículo direito, sobe à esquerda da aorta ascendente e se divide, ao nível de T4, abaixo do arco da aorta, nas artérias pulmonares direita e esquerda.
+d.en Vessel that leaves the right ventricle, ascends to the left of the ascending aorta and divides, at the level of T4, below the aortic arch, into the right and left pulmonary arteries.
+f.pt Leva o sangue pobre em oxigênio do coração aos pulmões.
+f.en Carries deoxygenated blood from the heart to the lungs.
+c.pt A embolia pulmonar é a obstrução das artérias pulmonares por coágulos.
+c.en Pulmonary embolism is the obstruction of the pulmonary arteries by clots.
+r attached-to: right-ventricle | continues-as: right-pulmonary-a, left-pulmonary-a | superior: aortic-arch | adjacent: ascending-aorta
+s SP:NBK534812; OS:20.5; OS:19.1
+k pulmonary embolism; T4
+
+@ right-pulmonary-a
+d.pt Ramo direito do tronco pulmonar, mais longo que o esquerdo. Passa atrás da aorta ascendente e da veia cava superior e entra no hilo do pulmão direito.
+d.en Right branch of the pulmonary trunk, longer than the left. It passes behind the ascending aorta and the superior vena cava and enters the root of the right lung.
+f.pt Leva o sangue pobre em oxigênio ao pulmão direito.
+f.en Carries deoxygenated blood to the right lung.
+r branch-of: pulmonary-trunk | anterior: ascending-aorta, superior-vena-cava | posterior: right-main-bronchus | adjacent: right-lung
+s SP:NBK534812; OS:20.5; GR:544
+k longer
+
+@ left-pulmonary-a
+d.pt Ramo esquerdo do tronco pulmonar, mais curto que o direito. Passa à frente da aorta descendente e acima do brônquio principal esquerdo até a raiz do pulmão esquerdo.
+d.en Left branch of the pulmonary trunk, shorter than the right. It passes in front of the descending aorta and above the left main bronchus to the root of the left lung.
+f.pt Leva o sangue pobre em oxigênio ao pulmão esquerdo.
+f.en Carries deoxygenated blood to the left lung.
+r branch-of: pulmonary-trunk | posterior: thoracic-aorta | inferior: left-main-bronchus | adjacent: left-lung
+s SP:NBK534812; OS:20.5; GR:544-545
+k shorter
+
+@ brachiocephalic-trunk
+d.pt Primeiro ramo do arco da aorta. Sobe à frente da traqueia e se divide, ao nível da articulação esternoclavicular direita, nas artérias subclávia e carótida comum direitas.
+d.en First branch of the aortic arch. It ascends in front of the trachea and divides, at the level of the right sternoclavicular joint, into the right subclavian and right common carotid arteries.
+f.pt Leva sangue ao membro superior direito e ao lado direito da cabeça e do pescoço.
+f.en Carries blood to the right arm and the right side of the head and neck.
+v.pt A artéria carótida comum esquerda pode partilhar sua origem.
+v.en The left common carotid artery may share its origin.
+c.pt Por passar à frente da traqueia, corre risco na traqueostomia.
+c.en As it lies in front of the trachea, it is vulnerable in tracheostomy.
+r branch-of: aortic-arch | posterior: trachea | continues-as: subclavian-a, right-common-carotid-a | adjacent: sternoclavicular-j
+s SP:NBK557678; SP:NBK499911; OS:20.5
+k tracheostomy; common origin
+
+@ left-common-carotid-a
+d.pt Segundo ramo do arco da aorta. Sobe no pescoço dentro da bainha carótica, com a veia jugular interna e o nervo vago, até se dividir ao nível de C4, junto à margem superior da cartilagem tireóidea.
+d.en Second branch of the aortic arch. It ascends in the neck within the carotid sheath, with the internal jugular vein and the vagus nerve, until it divides at the level of C4, by the upper border of the thyroid cartilage.
+f.pt Leva sangue ao lado esquerdo da cabeça e do pescoço.
+f.en Carries blood to the left side of the head and neck.
+c.pt Na bifurcação ficam o seio carótico, sensível à pressão, e o glomo carótico.
+c.en The carotid sinus and the carotid body lie at its bifurcation.
+r branch-of: aortic-arch | continues-as: internal-carotid-a, external-carotid-a | lateral: internal-jugular-v | adjacent: vagus-n, thyroid-gland | anterior: sternocleidomastoid-m
+s SP:NBK546613; SP:NBK545238; SP:NBK499911; SP:NBK519558; GR:549-550
+k carotid sheath; carotid bodies
+
+@ right-common-carotid-a
+d.pt Ramo do tronco braquiocefálico. Sobe no pescoço dentro da bainha carótica, com a veia jugular interna e o nervo vago, até se dividir ao nível de C4 nas carótidas interna e externa.
+d.en Branch of the brachiocephalic trunk. It ascends in the neck within the carotid sheath, with the internal jugular vein and the vagus nerve, until it divides at the level of C4 into the internal and external carotid arteries.
+f.pt Leva sangue ao lado direito da cabeça e do pescoço.
+f.en Carries blood to the right side of the head and neck.
+c.pt Sua bifurcação tem importância cirúrgica especial na endarterectomia carotídea.
+c.en Its bifurcation is of particular surgical importance in carotid endarterectomy.
+r branch-of: brachiocephalic-trunk | continues-as: internal-carotid-a, external-carotid-a | lateral: internal-jugular-v | adjacent: vagus-n, thyroid-gland | anterior: sternocleidomastoid-m
+s SP:NBK546613; SP:NBK545238; SP:NBK557678; SP:NBK556061; SP:NBK519558; GR:549-550
+k carotid sheath; endarterectomy
+
+@ external-carotid-a
+d.pt Ramo da carótida comum que sobe da altura da cartilagem tireóidea até atrás do colo da mandíbula, onde se divide, na parótida, nas artérias temporal superficial e maxilar.
+d.en Branch of the common carotid that ascends from the level of the thyroid cartilage to behind the neck of the mandible, where it divides, in the parotid gland, into the superficial temporal and maxillary arteries.
+f.pt Irriga a face, o couro cabeludo e o pescoço por oito ramos.
+f.en Supplies the face, scalp and neck through eight branches.
+c.pt A ordem de origem dos ramos varia muito.
+c.en The order of origin of its branches varies greatly.
+r branch-of: left-common-carotid-a, right-common-carotid-a | continues-as: superficial-temporal-a, maxillary-a | contains: superior-thyroid-artery, lingual-artery, facial-a, occipital-a | adjacent: parotid-gland, mandible
+s SP:NBK545238; SP:NBK546613; SP:NBK534225; GR:550-551
+k eight branches; order
+
+@ internal-carotid-a
+d.pt Ramo da carótida comum que sobe na bainha carótica, sem ramos no pescoço, entra no canal carótico do osso temporal, atravessa o seio cavernoso e se divide nas artérias cerebrais anterior e média.
+d.en Branch of the common carotid that ascends in the carotid sheath, without branches in the neck, enters the carotid canal of the temporal bone, passes through the cavernous sinus and divides into the anterior and middle cerebral arteries.
+f.pt Irriga o encéfalo e o olho.
+f.en Supplies the brain and the eye.
+c.pt A endarterectomia da carótida é muito benéfica na estenose sintomática de 70% a 99%.
+c.en Carotid endarterectomy is highly beneficial in symptomatic stenosis of 70% to 99%.
+r branch-of: left-common-carotid-a, right-common-carotid-a | passes-through: temporal-b, cavernous-sinus | continues-as: anterior-cerebral-a, middle-cerebral-a | contains: ophthalmic-a
+s SP:NBK556061; SP:NBK545238; SP:NBK482317; SP:NBK546613; GR:566
+k endarterectomy; carotid canal
+
+@ facial-a
+d.pt Ramo da carótida externa. Passa pela glândula submandibular, cruza o corpo da mandíbula à frente do masseter e sobe ao lado do nariz, onde termina como artéria angular.
+d.en Branch of the external carotid. It passes the submandibular gland, crosses the body of the mandible in front of the masseter and ascends beside the nose, where it ends as the angular artery.
+f.pt Irriga os lábios, o nariz e os músculos da face.
+f.en Supplies the lips, the nose and the muscles of the face.
+c.pt É vulnerável a lesões em cirurgias da face.
+c.en It is vulnerable to injury in surgical procedures of the face.
+r branch-of: external-carotid-a | adjacent: submandibular-gland, mandible | posterior: masseter-m | continues-as: angular-a
+s SP:NBK536932; SP:NBK545238; GR:553-554
+k vulnerable; angular
+
+@ maxillary-a
+d.pt O maior ramo terminal da carótida externa. Nasce atrás do colo da mandíbula, passa entre a mandíbula e o ligamento esfenomandibular e cruza o pterigóideo lateral até a fossa pterigopalatina.
+d.en Largest terminal branch of the external carotid. It arises behind the neck of the mandible, passes between the mandible and the sphenomandibular ligament and crosses the lateral pterygoid to the pterygopalatine fossa.
+f.pt Irriga os maxilares, os dentes, os músculos da mastigação, a cavidade nasal e a dura-máter.
+f.en Supplies the jaws, the teeth, the muscles of mastication, the nasal cavity and the dura mater.
+c.pt Seu ramo esfenopalatino está ligado ao sangramento nasal posterior.
+c.en Its sphenopalatine branch is linked to posterior epistaxis.
+r branch-of: external-carotid-a | lateral: mandible | medial: sphenomandibular-l | contains: middle-meningeal-a, inferior-alveolar-a | adjacent: lateral-pterygoid-m
+s SP:NBK542301; SP:NBK519545; GR:559-562
+k posterior epistaxis
+
+@ superficial-temporal-a
+d.pt O menor ramo terminal da carótida externa. Nasce na parótida, atrás do colo da mandíbula, e cruza a raiz do processo zigomático até o couro cabeludo.
+d.en Smaller terminal branch of the external carotid. It begins in the parotid gland, behind the neck of the mandible, and crosses the root of the zygomatic process to the scalp.
+f.pt Irriga a parótida e a parte lateral do couro cabeludo.
+f.en Supplies the parotid gland and the lateral scalp.
+r branch-of: external-carotid-a | adjacent: parotid-gland, temporal-b, mandible
+s GR:558-559; SP:NBK493209; SP:NBK545238
+k frontal and parietal
+
+@ occipital-a
+d.pt Ramo posterior da carótida externa. Segue a margem inferior do ventre posterior do digástrico, cruza a carótida e a jugular internas e sobe pela parte posterior do couro cabeludo com o nervo occipital maior.
+d.en Posterior branch of the external carotid. It follows the lower margin of the posterior belly of the digastric, crosses the internal carotid artery and the internal jugular vein and ascends in the back of the scalp with the greater occipital nerve.
+f.pt Irriga os músculos da nuca e a parte posterior do couro cabeludo.
+f.en Supplies the muscles of the back of the neck and the posterior scalp.
+r branch-of: external-carotid-a | adjacent: digastric-m, hypoglossal-n, greater-occipital-nerve
+s SP:NBK541093; GR:556; SP:NBK542213; GR:923
+k scalp
+
+@ middle-meningeal-a
+d.pt Ramo da artéria maxilar que entra no crânio pelo forame espinhoso e corre entre o osso e a dura-máter.
+d.en Branch of the maxillary artery that enters the skull through the foramen spinosum and runs between the bone and the dura mater.
+f.pt Irriga a dura-máter e os ossos do crânio.
+f.en Supplies the dura mater and the bones of the skull.
+c.pt A ruptura, em geral na região do ptério, causa hematoma extradural (epidural).
+c.en Rupture, most commonly at the pterion, typically leads to an epidural haematoma.
+r branch-of: maxillary-a | passes-through: sphenoid-b | adjacent: temporal-b, parietal-b
+s SP:NBK519545; SP:NBK542301; GR:560
+k pterion; epidural
+
+@ superior-thyroid-artery
+d.pt Primeiro ramo da carótida externa. Nasce logo abaixo do corno maior do hioide e desce até o polo superior da glândula tireoide.
+d.en First branch of the external carotid. It arises just below the greater horn of the hyoid bone and descends to the upper pole of the thyroid gland.
+f.pt Irriga a glândula tireoide, a laringe e os músculos infra-hióideos.
+f.en Supplies the thyroid gland, the larynx and the infrahyoid muscles.
+c.pt O ramo externo do nervo laríngeo superior a acompanha e corre risco quando ela é ligada na tireoidectomia.
+c.en The external branch of the superior laryngeal nerve is at risk when the artery is ligated in thyroidectomy.
+r branch-of: external-carotid-a | adjacent: superior-laryngeal-nerve, hyoid-b, thyroid-gland
+s SP:NBK560666; SP:NBK537171; SP:NBK545238; SP:NBK470452
+k thyroidectomy; ligation
+
+@ lingual-artery
+d.pt Ramo da carótida externa que nasce na altura do corno maior do hioide, entre as artérias tireóidea superior e facial, e passa sob o músculo hioglosso até a língua.
+d.en Branch of the external carotid that arises at the greater horn of the hyoid bone, between the superior thyroid and facial arteries, and passes deep to the hyoglossus to the tongue.
+f.pt Irriga a língua e o assoalho da boca.
+f.en Supplies the tongue and the floor of the mouth.
+r branch-of: external-carotid-a | lateral: hyoglossus-m | adjacent: hyoid-b, hypoglossal-n
+s SP:NBK554513; SP:NBK545238
+k hyoglossus
+
+@ inferior-thyroid-a
+d.pt O maior ramo do tronco tireocervical. Sobe e passa atrás da bainha carótica até a parte inferior da glândula tireoide.
+d.en Largest branch of the thyrocervical trunk. It ascends and passes behind the carotid sheath to the lower part of the thyroid gland.
+f.pt Irriga a tireoide, as paratireoides, a laringe, a traqueia e o esôfago.
+f.en Supplies the thyroid gland, the parathyroid glands, the larynx, the trachea and the oesophagus.
+c.pt O nervo laríngeo recorrente a cruza junto à glândula.
+c.en The recurrent laryngeal nerve crosses it close to the gland.
+r branch-of: thyrocervical-trunk | adjacent: recurrent-laryngeal-nerve, thyroid-gland | anterior: left-common-carotid-a, right-common-carotid-a
+s SP:NBK555996; SP:NBK560666; SP:NBK470179; GR:581
+k recurrent
+
+@ vertebral-a
+d.pt Ramo da subclávia. Entra no forame transversário de C6, sobe pelos forames das vértebras cervicais, passa sobre o arco posterior do atlas e entra no crânio pelo forame magno.
+d.en Branch of the subclavian artery. It enters the transverse foramen of C6, ascends through the foramina of the cervical vertebrae, passes over the posterior arch of the atlas and enters the skull through the foramen magnum.
+f.pt Irriga a medula cervical, o tronco encefálico e o cerebelo.
+f.en Supplies the cervical spinal cord, the brainstem and the cerebellum.
+v.pt As duas artérias costumam ter calibres diferentes.
+v.en One of the two arteries is often dominant.
+c.pt A dissecção da artéria pode levar a um acidente vascular cerebral da circulação posterior.
+c.en Vertebral artery dissection may lead to posterior circulation stroke.
+r branch-of: subclavian-a | passes-through: cervical-vertebrae, atlas, occipital-b | continues-as: basilar-a
+s SP:NBK540995; SP:NBK539736; GR:578-579
+k dissection; dominant
+
+@ basilar-a
+d.pt Artéria ímpar formada pela união das duas vertebrais na junção entre o bulbo e a ponte. Sobe no sulco basilar da ponte e se divide nas artérias cerebrais posteriores.
+d.en Unpaired artery formed by the union of the two vertebral arteries at the junction of the medulla and the pons. It ascends in the basilar sulcus of the pons and divides into the posterior cerebral arteries.
+f.pt Irriga o tronco encefálico, o cerebelo e a parte posterior do cérebro.
+f.en Supplies the brainstem, the cerebellum and the posterior part of the brain.
+c.pt A oclusão pode causar a síndrome do encarceramento.
+c.en Its occlusion may cause locked-in syndrome.
+r continues-as: posterior-cerebral-a | posterior: pons | contains: anterior-inferior-cerebellar-a, superior-cerebellar-a | adjacent: vertebral-a
+s SP:NBK459137; SP:NBK540995; SP:NBK534861; GR:580
+k locked-in
+
+@ cerebral-arterial-circle
+d.pt Anel arterial na base do encéfalo (círculo de Willis). Une as carótidas internas ao sistema vertebrobasilar pelas artérias comunicantes.
+d.en Arterial ring at the base of the brain (circle of Willis). It joins the internal carotid arteries with the vertebrobasilar system through the communicating arteries.
+f.pt Permite circulação colateral quando uma das artérias é obstruída.
+f.en Allows collateral circulation when one of the arteries is blocked.
+v.pt O círculo completo está presente em uma minoria da população.
+v.en A complete circle is present in a minority of the population.
+c.pt É local frequente de aneurismas cerebrais.
+c.en Cerebral aneurysms often occur within it.
+r contains: anterior-cerebral-a, posterior-cerebral-a, anterior-communicating-a, posterior-communicating-a, internal-carotid-a | adjacent: hypophysis
+s SP:NBK534861; SP:NBK556061; SP:NBK549894
+k aneurysm; minority; collateral
+
+@ anterior-cerebral-a
+d.pt Ramo terminal da carótida interna. Une-se à do outro lado pela artéria comunicante anterior e segue pela fissura longitudinal, sobre o corpo caloso.
+d.en Terminal branch of the internal carotid. It is joined to its fellow by the anterior communicating artery and runs in the longitudinal fissure, over the corpus callosum.
+f.pt Irriga a face medial dos lobos frontal e parietal.
+f.en Supplies the medial surface of the frontal and parietal lobes.
+c.pt O infarto causa fraqueza e perda sensitiva sobretudo na perna do lado oposto.
+c.en Infarction causes weakness and sensory loss mainly in the opposite leg.
+r branch-of: internal-carotid-a | adjacent: anterior-communicating-a, corpus-callosum
+s SP:NBK549894; SP:NBK545238; SP:NBK549825; SP:NBK544218; GR:571
+k contralateral; anterior communicating
+
+@ middle-cerebral-a
+d.pt O maior ramo da carótida interna. Segue pelo sulco lateral, sobre a ínsula, e se ramifica na face lateral do hemisfério.
+d.en Largest branch of the internal carotid. It runs in the lateral sulcus, over the insula, and branches on the lateral surface of the hemisphere.
+f.pt Irriga a face lateral dos lobos frontal, parietal e temporal, os núcleos da base e a cápsula interna.
+f.en Supplies the lateral frontal, parietal and temporal lobes, the basal nuclei and the internal capsule.
+c.pt É a artéria mais atingida nos acidentes vasculares cerebrais isquêmicos.
+c.en It is the vessel most commonly affected in ischaemic stroke.
+r branch-of: internal-carotid-a | adjacent: temporal-lobe, frontal-lobe, parietal-lobe
+s SP:NBK526002; SP:NBK549894; GR:572
+k ischemic stroke; most commonly
+
+@ posterior-cerebral-a
+d.pt Ramo terminal da artéria basilar. Contorna o mesencéfalo sobre o tentório do cerebelo até o lobo occipital.
+d.en Terminal branch of the basilar artery. It winds around the midbrain above the tentorium cerebelli to the occipital lobe.
+f.pt Irriga o lobo occipital, a parte posteromedial do lobo temporal, o mesencéfalo e o tálamo.
+f.en Supplies the occipital lobe, the posteromedial temporal lobe, the midbrain and the thalamus.
+v.pt Em cerca de 20% das pessoas, uma das artérias nasce da carótida interna, pela comunicante posterior.
+v.en In 20% of cases one of the two arises from the internal carotid through the posterior communicating artery.
+c.pt A oclusão causa perda da visão no lado oposto do campo visual.
+c.en Occlusion may cause contralateral homonymous hemianopia.
+r branch-of: basilar-a | inferior: tentorium-cerebelli | adjacent: midbrain, posterior-communicating-a
+s SP:NBK538474; SP:NBK560589; SP:NBK459137; SP:NBK544320
+k hemianopia; internal carotid
+
+@ ophthalmic-a
+d.pt Ramo da carótida interna que entra na órbita pelo canal óptico, ao lado do nervo óptico.
+d.en Branch of the internal carotid that enters the orbit through the optic canal, lateral to the optic nerve.
+f.pt Irriga o olho e a órbita; o primeiro ramo é a artéria central da retina.
+f.en Supplies the eye and the orbit; its first branch is the central retinal artery.
+c.pt A oclusão da artéria central da retina causa perda súbita e indolor da visão.
+c.en Occlusion of the central retinal artery causes sudden, painless loss of vision.
+r branch-of: internal-carotid-a | passes-through: sphenoid-b | contains: central-retinal-a | adjacent: optic-n
+s SP:NBK482317; SP:NBK507907
+k painless
+
+@ subclavian-a
+d.pt Nasce do tronco braquiocefálico, à direita, e do arco da aorta, à esquerda. Passa entre os escalenos anterior e médio e, na margem lateral da primeira costela, torna-se artéria axilar.
+d.en It arises from the brachiocephalic trunk on the right and from the aortic arch on the left. It passes between the anterior and middle scalenes and, at the lateral border of the first rib, becomes the axillary artery.
+f.pt Irriga o membro superior, parte do pescoço, a parede do tórax e o encéfalo.
+f.en Supplies the upper limb, part of the neck, the chest wall and the brain.
+c.pt Pode ser comprimida na síndrome do desfiladeiro torácico.
+c.en It may be compressed in thoracic outlet syndrome.
+r branch-of: brachiocephalic-trunk, aortic-arch | continues-as: axillary-a | anterior: scalenus-anterior-m | posterior: scalenus-medius-m | inferior: first-rib | contains: vertebral-a, internal-thoracic-a, thyrocervical-trunk
+s SP:NBK539736; SP:NBK519058; OS:20.5; GR:575-577
+k thoracic outlet; first rib
+
+@ thyrocervical-trunk
+d.pt Ramo curto da subclávia, junto à margem medial do escaleno anterior.
+d.en Short branch of the subclavian artery, close to the medial border of the scalenus anterior.
+f.pt Dá as artérias tireóidea inferior, supraescapular e cervical transversa.
+f.en Gives off the inferior thyroid, suprascapular and transverse cervical arteries.
+v.pt A artéria supraescapular pode nascer diretamente da artéria subclávia.
+v.en The suprascapular artery may arise directly from the subclavian artery.
+r branch-of: subclavian-a | contains: inferior-thyroid-a, suprascapular-a, transverse-cervical-a | lateral: scalenus-anterior-m
+s SP:NBK555996; SP:NBK539736; GR:581
+k subclavian
+
+@ internal-thoracic-a
+d.pt Ramo da subclávia que desce atrás das cartilagens costais, a dois ou três centímetros do esterno. Ao nível da sexta ou sétima cartilagem costal divide-se nas artérias musculofrênica e epigástrica superior.
+d.en Branch of the subclavian artery that descends behind the costal cartilages, two to three centimetres from the sternum. At the sixth or seventh costal cartilage it divides into the musculophrenic and superior epigastric arteries.
+f.pt Irriga a parede anterior do tórax, a mama e o timo.
+f.en Supplies the anterior chest wall, the breast and the thymus.
+c.pt É muito usada como enxerto na revascularização do miocárdio.
+c.en It is used as a graft in coronary artery bypass.
+r branch-of: subclavian-a | continues-as: superior-epigastric-a, musculophrenic-a | adjacent: sternum | anterior: costal-cartilages
+s SP:NBK537337; SP:NBK539736; GR:584
+k bypass; costal cartilages
+
+@ axillary-a
+d.pt Continuação da subclávia, da margem lateral da primeira costela até a margem inferior do redondo maior. O peitoral menor passa à sua frente e a divide em três partes; os fascículos do plexo braquial a cercam.
+d.en Continuation of the subclavian, from the lateral border of the first rib to the lower border of the teres major. The pectoralis minor crosses in front and divides it into three parts; the cords of the brachial plexus surround it.
+f.pt Irriga a axila, o ombro e a parede lateral do tórax e continua no braço.
+f.en Supplies the axilla, the shoulder and the lateral chest wall and continues into the arm.
+r branch-of: subclavian-a | continues-as: brachial-a | anterior: pectoralis-minor-m | adjacent: brachial-plexus, axillary-v | contains: thoraco-acromial-a, lateral-thoracic-a, subscapular-a, anterior-circumflex-humeral-a, posterior-circumflex-humeral-a
+s SP:NBK482174; SP:NBK539736; GR:586-589
+k three parts
+
+@ brachial-a
+d.pt Continuação da axilar, da margem inferior do redondo maior até a fossa cubital, onde se divide nas artérias radial e ulnar. O nervo mediano a acompanha, primeiro no seu lado lateral.
+d.en Continuation of the axillary artery, from the lower border of the teres major to the cubital fossa, where it divides into the radial and ulnar arteries. The median nerve accompanies it, first on its lateral side.
+f.pt Irriga o braço e, por seus ramos terminais, o antebraço e a mão.
+f.en Supplies the arm and, through its terminal branches, the forearm and hand.
+c.pt Pode ser lesada na fratura supracondilar do úmero.
+c.en It may be injured in supracondylar fracture of the humerus.
+r branch-of: axillary-a | continues-as: radial-a, ulnar-a | contains: deep-brachial-a | adjacent: median-n | lateral: biceps-brachii-m
+s SP:NBK537145; SP:NBK482174; GR:589-590
+k supracondylar; cubital fossa
+
+@ deep-brachial-a
+d.pt Maior ramo da artéria braquial. Passa para trás do úmero, com o nervo radial, entre as cabeças do tríceps.
+d.en Largest branch of the brachial artery. It passes behind the humerus, with the radial nerve, between the heads of the triceps.
+f.pt Irriga o tríceps e participa da rede arterial do cotovelo.
+f.en Supplies the triceps and joins the anastomosis around the elbow.
+r branch-of: brachial-a | adjacent: radial-n, humerus, triceps-brachii-m
+s SP:NBK542225; SP:NBK537145; GR:590-591
+k radial nerve
+
+@ radial-a
+d.pt Ramo da braquial que desce pelo lado lateral do antebraço, sob o braquiorradial. No punho, contorna o carpo pela tabaqueira anatômica e entra na palma, onde forma o arco palmar profundo.
+d.en Branch of the brachial artery that descends on the lateral side of the forearm, deep to the brachioradialis. At the wrist it crosses the anatomical snuffbox and enters the palm, where it forms the deep palmar arch.
+f.pt Irriga o lado lateral do antebraço, o punho e a mão.
+f.en Supplies the lateral forearm, the wrist and the hand.
+c.pt No punho é usada para sentir o pulso e para punção e cateterismo.
+c.en At the wrist it is used for palpating the pulse and for arterial access.
+r branch-of: brachial-a | continues-as: deep-palmar-arch | anterior: brachioradialis-m | medial: flexor-carpi-radialis | lateral: superficial-branch-of-radial-n
+s SP:NBK546626; SP:NBK537145; SP:NBK545377; GR:592-593
+k snuffbox; pulse
+
+@ ulnar-a
+d.pt O maior ramo terminal da artéria braquial. Passa sob o flexor ulnar do carpo, lateral ao nervo ulnar, e entra na mão por cima (superficialmente) do retináculo dos músculos flexores.
+d.en Larger terminal branch of the brachial artery. It runs deep to the flexor carpi ulnaris, lateral to the ulnar nerve, and enters the hand superficial to the flexor retinaculum.
+f.pt Irriga o lado medial do antebraço e forma o arco palmar superficial.
+f.en Supplies the medial forearm and forms the superficial palmar arch.
+r branch-of: brachial-a | continues-as: superficial-palmar-arch | medial: ulnar-n, flexor-carpi-ulnaris | contains: common-interosseous-a
+s SP:NBK546619; SP:NBK537145; SP:NBK545377; GR:595-596
+k larger
+
+@ superficial-palmar-arch
+d.pt Arco arterial da palma, formado sobretudo pela artéria ulnar e completado por um ramo da radial. Fica sob a aponeurose palmar, à frente dos tendões flexores.
+d.en Arterial arch of the palm, formed mainly by the ulnar artery and completed by a branch of the radial artery. It lies beneath the palmar aponeurosis, in front of the flexor tendons.
+f.pt Dá as artérias digitais palmares, que irrigam os dedos.
+f.en Gives off the palmar digital arteries, which supply the fingers.
+v.pt O arco pode ser incompleto.
+v.en The arch may be incomplete.
+c.pt O teste de Allen avalia a circulação colateral entre as artérias radial e ulnar.
+c.en The Allen test assesses collateral flow between the radial and ulnar arteries.
+r branch-of: ulnar-a, radial-a | anterior: palmar-aponeurosis | contains: common-palmar-digital-as
+s SP:NBK545377; SP:NBK546583; SP:NBK546619; GR:598
+k Allen; incomplete
+
+@ deep-palmar-arch
+d.pt Arco arterial da mão, formado pela artéria radial e completado pelo ramo palmar profundo da ulnar. Fica sobre as bases dos metacarpais, atrás dos tendões flexores.
+d.en Arterial arch of the hand, formed by the radial artery and completed by the deep palmar branch of the ulnar artery. It lies on the bases of the metacarpal bones, behind the flexor tendons.
+f.pt Dá as artérias metacarpais palmares.
+f.en Gives off the palmar metacarpal arteries.
+r branch-of: radial-a, ulnar-a | posterior: metacarpal-bones | contains: palmar-metacarpal-as | adjacent: deep-branch-of-ulnar-n
+s SP:NBK545377; SP:NBK546583; GR:595
+k deep palmar branch
+
+@ posterior-intercostal-as
+d.pt Artérias dos espaços intercostais. A maioria nasce da face posterior da aorta torácica. Correm no sulco da costela, entre a veia e o nervo.
+d.en Arteries of the intercostal spaces. Most arise from the back of the thoracic aorta. They run in the costal groove, between the vein and the nerve.
+f.pt Irrigam a parede do tórax, os músculos do dorso e a medula espinal.
+f.en Supply the chest wall, the muscles of the back and the spinal cord.
+r branch-of: thoracic-aorta | inferior: intercostal-ns | adjacent: ribs, internal-thoracic-a
+s GR:600; SP:NBK535414; SP:NBK538140; OS:20.5
+k costal groove
+
+@ coeliac-trunk
+d.pt Ramo curto da face anterior da aorta abdominal, ao nível de T12, logo abaixo do diafragma. Em geral se divide nas artérias gástrica esquerda, esplênica e hepática comum.
+d.en Short branch of the front of the abdominal aorta, at the level of T12, just below the diaphragm. It typically divides into the left gastric, splenic and common hepatic arteries.
+f.pt Irriga o estômago, o fígado, o baço, o pâncreas e a parte superior do duodeno.
+f.en Supplies the stomach, liver, spleen, pancreas and upper duodenum.
+c.pt Pode ser comprimido pelo ligamento arqueado mediano do diafragma.
+c.en It may be compressed by the median arcuate ligament of the diaphragm.
+r branch-of: abdominal-aorta | contains: left-gastric-a, splenic-a, common-hepatic-a | inferior: pancreas, superior-mesenteric-a
+s SP:NBK459241; SP:NBK525959; SP:NBK519560; GR:603
+k median arcuate; compression
+
+@ left-gastric-a
+d.pt O menor ramo do tronco celíaco. Sobe até a junção com o esôfago e desce pela curvatura menor do estômago.
+d.en Smallest branch of the coeliac trunk. It passes upwards to the oesophageal end of the stomach and descends along the lesser curvature.
+f.pt Irriga a parte distal do esôfago e a curvatura menor do estômago.
+f.en Supplies the distal oesophagus and the lesser curvature of the stomach.
+r branch-of: coeliac-trunk | adjacent: stomach, oesophagus
+s SP:NBK459241; GR:603
+k lesser curvature
+
+@ splenic-a
+d.pt O maior ramo do tronco celíaco, de trajeto sinuoso. Segue para a esquerda pela margem superior do pâncreas, atrás do estômago, até o hilo do baço; a veia esplênica fica abaixo dela.
+d.en Largest branch of the coeliac trunk, with a tortuous course. It runs to the left along the upper border of the pancreas, behind the stomach, to the hilum of the spleen; the splenic vein lies below it.
+f.pt Irriga o baço, o pâncreas e parte do estômago.
+f.en Supplies the spleen, the pancreas and part of the stomach.
+r branch-of: coeliac-trunk | anterior: stomach | inferior: splenic-v, pancreas | posterior: kidney | adjacent: spleen
+s SP:NBK459241; GR:605-606; SP:NBK482235
+k tortuosity; upper border of the pancreas
+
+@ common-hepatic-a
+d.pt Ramo do tronco celíaco que segue para a direita até a parte superior do duodeno, onde dá a artéria gastroduodenal e continua como artéria hepática própria.
+d.en Branch of the coeliac trunk that runs to the right to the upper part of the duodenum, where it gives off the gastroduodenal artery and continues as the hepatic artery proper.
+f.pt Irriga o fígado, a vesícula biliar, o estômago, o duodeno e o pâncreas.
+f.en Supplies the liver, the gallbladder, the stomach, the duodenum and the pancreas.
+v.pt As artérias hepáticas variam com frequência na origem.
+v.en The hepatic arteries show frequent variation in origin.
+r branch-of: coeliac-trunk | continues-as: proper-hepatic-a, gastroduodenal-a | adjacent: duodenum
+s SP:NBK459241; SP:NBK525959; GR:603-604
+k variation; gastroduodenal
+
+@ proper-hepatic-a
+d.pt Continuação da artéria hepática comum. Sobe no omento menor, à frente da veia porta e à esquerda do ducto colédoco, até o hilo do fígado.
+d.en Continuation of the common hepatic artery. It ascends in the lesser omentum, in front of the portal vein and to the left of the bile duct, to the porta hepatis.
+f.pt Leva sangue arterial ao fígado e, pela artéria cística, à vesícula biliar.
+f.en Carries arterial blood to the liver and, through the cystic artery, to the gallbladder.
+c.pt O pinçamento conjunto da artéria e da veia porta (manobra de Pringle) interrompe o fluxo de sangue ao fígado.
+c.en Clamping it together with the portal vein (Pringle manoeuvre) stops the inflow to the liver.
+m.pt No modelo, a artéria sobe à direita do ducto colédoco. Pelas fontes, ela fica à esquerda dele.
+m.en In the model, the artery ascends to the right of the bile duct. According to the sources, it lies to its left.
+r branch-of: common-hepatic-a | posterior: hepatic-portal-v | adjacent: liver, bile-duct
+s GR:603-604; SP:NBK500014; SP:NBK459288; SP:NBK554589
+k Pringle; lesser omentum
+
+@ gastroduodenal-a
+d.pt Ramo da artéria hepática comum que desce atrás da primeira parte do duodeno.
+d.en Branch of the common hepatic artery that descends behind the first part of the duodenum.
+f.pt Irriga o duodeno, a cabeça do pâncreas e parte do estômago.
+f.en Supplies the duodenum, the head of the pancreas and part of the stomach.
+c.pt Uma úlcera da parede posterior do duodeno pode atingi-la e sangrar.
+c.en An ulcer in the posterior wall of the duodenum may erode it and bleed.
+m.pt No modelo, a artéria passa à frente do duodeno. Pelas fontes, ela passa atrás da primeira parte.
+m.en In the model, the artery runs in front of the duodenum. According to the sources, it runs behind the first part.
+r branch-of: common-hepatic-a | anterior: duodenum | adjacent: pancreas
+s SP:NBK459241; SP:NBK482390; GR:604
+k posterior; ulcer
+
+@ superior-mesenteric-a
+d.pt Ramo da face anterior da aorta ao nível de L1, logo abaixo do tronco celíaco. Passa atrás do colo do pâncreas e à frente da terceira parte do duodeno e da veia renal esquerda.
+d.en Branch of the front of the aorta at the level of L1, just below the coeliac trunk. It passes behind the neck of the pancreas and in front of the third part of the duodenum and the left renal vein.
+f.pt Irriga o intestino, do duodeno à parte proximal do colo transverso.
+f.en Supplies the intestine, from the duodenum to the proximal transverse colon.
+c.pt Quando o ângulo entre ela e a aorta diminui, o duodeno pode ser comprimido (síndrome da artéria mesentérica superior).
+c.en When the angle between it and the aorta narrows, the duodenum may be compressed (superior mesenteric artery syndrome).
+r branch-of: abdominal-aorta | anterior: pancreas, splenic-v | posterior: left-renal-v, duodenum | superior: coeliac-trunk | contains: middle-colic-a, right-colic-a, ileocolic-a
+s SP:NBK519560; SP:NBK525959; SP:NBK459241; GR:606-607
+k SMA syndrome; neck of the pancreas
+
+@ inferior-mesenteric-a
+d.pt Ramo da aorta ao nível de L3, atrás da terceira parte do duodeno. Desce para a esquerda e termina como artéria retal superior.
+d.en Branch of the aorta at the level of L3, behind the third part of the duodenum. It descends to the left and ends as the superior rectal artery.
+f.pt Irriga a parte distal do colo transverso, os colos descendente e sigmoide e a parte superior do reto.
+f.en Supplies the distal transverse, descending and sigmoid colon and the upper rectum.
+c.pt A artéria marginal de Drummond a liga à mesentérica superior e serve de circulação colateral.
+c.en The marginal artery of Drummond links it with the superior mesenteric artery as a collateral pathway.
+r branch-of: abdominal-aorta | anterior: duodenum | contains: left-colic-a, sigmoid-as, superior-anorectal-a
+s SP:NBK482156; SP:NBK525959; GR:609-610
+k Drummond
+
+@ renal-a
+d.pt Ramo lateral da aorta, entre L1 e L2, logo abaixo da mesentérica superior. A direita, mais longa, passa atrás da veia cava inferior.
+d.en Lateral branch of the aorta, at the level of L1/L2, just below the superior mesenteric artery. The right one, longer, passes behind the inferior vena cava.
+f.pt Leva sangue ao rim.
+f.en Carries blood to the kidney.
+v.pt São frequentes artérias renais acessórias.
+v.en Accessory renal arteries are common.
+c.pt A estenose da artéria renal pode causar hipertensão.
+c.en Renal artery stenosis may cause hypertension.
+r branch-of: abdominal-aorta | anterior: inferior-vena-cava | adjacent: kidney | superior: superior-mesenteric-a
+s SP:NBK459158; SP:NBK525959; GR:610
+k accessory; hypertension
+
+@ testicular-a
+d.pt Ramo da frente da aorta, um pouco abaixo das artérias renais. Desce sobre o psoas maior, cruza o ureter e segue no funículo espermático pelo canal inguinal até o testículo.
+d.en Branch of the front of the aorta, a little below the renal arteries. It descends on the psoas major, crosses the ureter and runs in the spermatic cord through the inguinal canal to the testis.
+f.pt Irriga o testículo e o epidídimo.
+f.en Supplies the testis and the epididymis.
+r branch-of: abdominal-aorta | posterior: psoas-major, ureter | adjacent: testis
+s GR:611-612; SP:NBK470201
+k spermatic cord
+
+@ common-iliac-a
+d.pt Ramo terminal da aorta. Divide-se à frente da articulação sacroilíaca nas artérias ilíacas interna e externa; o ureter cruza à frente da divisão.
+d.en Terminal branch of the aorta. It divides in front of the sacro-iliac joint into the internal and external iliac arteries; the ureter crosses in front of the division.
+f.pt Leva sangue à pelve e ao membro inferior.
+f.en Carries blood to the pelvis and the lower limb.
+r branch-of: abdominal-aorta | continues-as: internal-iliac-a, external-iliac-a | posterior: sacro-iliac-j | anterior: ureter
+s SP:NBK537311; SP:NBK519552; SP:NBK525964; GR:613-614
+k sacroiliac joint
+
+@ internal-iliac-a
+d.pt Ramo da ilíaca comum que desce na pelve e se divide perto do forame isquiático maior em divisões anterior e posterior.
+d.en Branch of the common iliac artery that descends in the pelvis and divides near the greater sciatic foramen into anterior and posterior divisions.
+f.pt Irriga as vísceras e as paredes da pelve, a região glútea e parte da coxa.
+f.en Supplies the pelvic viscera and walls, the gluteal region and part of the thigh.
+r branch-of: common-iliac-a | contains: superior-gluteal-a, inferior-gluteal-a, obturator-a, internal-pudendal-a
+s SP:NBK537311; GR:614-616
+k greater sciatic foramen
+
+@ external-iliac-a
+d.pt Ramo da ilíaca comum que segue a margem medial do psoas maior e passa sob o ligamento inguinal, onde se torna artéria femoral.
+d.en Branch of the common iliac artery that follows the medial border of the psoas major and passes behind the inguinal ligament, where it becomes the femoral artery.
+f.pt Leva sangue ao membro inferior; dá a artéria epigástrica inferior.
+f.en Carries blood to the lower limb; gives off the inferior epigastric artery.
+r branch-of: common-iliac-a | continues-as: femoral-a | lateral: psoas-major | contains: inferior-epigastric-a | anterior: inguinal-ligament
+s SP:NBK519552; SP:NBK537156; SP:NBK538262; GR:622
+k inferior epigastric
+
+@ inferior-epigastric-a
+d.pt Ramo da ilíaca externa que sobe na face profunda do reto do abdome, dentro da bainha, até se unir à epigástrica superior perto do umbigo.
+d.en Branch of the external iliac that ascends deep to the rectus abdominis, within its sheath, to join the superior epigastric artery near the umbilicus.
+f.pt Irriga a parte inferior da parede anterior do abdome.
+f.en Supplies the lower anterior abdominal wall.
+c.pt A hérnia inguinal direta passa medialmente a ela; a indireta, lateralmente.
+c.en Direct inguinal hernia lies medial to it; indirect hernia, lateral.
+r branch-of: external-iliac-a | anterior: rectus-abdominis-m | superior: superior-epigastric-a
+s SP:NBK537156; SP:NBK519552; GR:623-624; SP:NBK553104
+k indirect inguinal hernia; umbilicus
+
+@ internal-pudendal-a
+d.pt Ramo da ilíaca interna. Sai da pelve pelo forame isquiático maior, contorna a espinha isquiática e entra no períneo pelo forame isquiático menor, com o nervo pudendo.
+d.en Branch of the internal iliac. It leaves the pelvis through the greater sciatic foramen, crosses the ischial spine and enters the perineum through the lesser sciatic foramen, with the pudendal nerve.
+f.pt Irriga o períneo e os genitais externos.
+f.en Supplies the perineum and the external genitalia.
+r branch-of: internal-iliac-a | adjacent: pudendal-n | superior: piriformis-m
+s GR:617-619; SP:NBK537311
+k perineum
+
+@ superior-gluteal-a
+d.pt O maior ramo da ilíaca interna. Sai da pelve pelo forame isquiático maior, acima do piriforme, com o nervo glúteo superior.
+d.en Largest branch of the internal iliac. It leaves the pelvis through the greater sciatic foramen, above the piriformis, with the superior gluteal nerve.
+f.pt Irriga os músculos glúteos e o tensor da fáscia lata.
+f.en Supplies the gluteal muscles and the tensor fasciae latae.
+r branch-of: internal-iliac-a | inferior: piriformis-m | adjacent: superior-gluteal-n
+s GR:621-622; SP:NBK537311; SP:NBK535408
+k above the Piriformis
+
+@ inferior-gluteal-a
+d.pt Ramo da ilíaca interna que sai da pelve pelo forame isquiático maior, abaixo do piriforme, junto ao nervo isquiático.
+d.en Branch of the internal iliac that leaves the pelvis through the greater sciatic foramen, below the piriformis, beside the sciatic nerve.
+f.pt Irriga o glúteo máximo e a parte superior dos músculos posteriores da coxa.
+f.en Supplies the gluteus maximus and the upper posterior thigh.
+r branch-of: internal-iliac-a | superior: piriformis-m | adjacent: sciatic-n | posterior: gluteus-maximus-m
+s GR:620; SP:NBK537311; SP:NBK482431
+k buttock
+
+@ obturator-a
+d.pt Ramo da ilíaca interna que segue a parede lateral da pelve e sai pelo canal obturatório, com o nervo obturatório.
+d.en Branch of the internal iliac that runs along the lateral wall of the pelvis and leaves it through the obturator canal, with the obturator nerve.
+f.pt Irriga os músculos mediais da coxa e a articulação do quadril.
+f.en Supplies the medial thigh muscles and the hip joint.
+v.pt Pode nascer da artéria epigástrica inferior.
+v.en It may arise from the inferior epigastric artery.
+r branch-of: internal-iliac-a | adjacent: obturator-n, obturator-externus-m
+s GR:616-617; SP:NBK537311
+k inferior epigastric
+
+@ femoral-a
+d.pt Continuação da ilíaca externa abaixo do ligamento inguinal. No trígono femoral fica entre a veia, medial, e o nervo, lateral. Desce pelo canal dos adutores e atravessa o hiato dos adutores.
+d.en Continuation of the external iliac below the inguinal ligament. In the femoral triangle it lies between the vein, medially, and the nerve, laterally. It descends in the adductor canal and crosses the adductor hiatus.
+f.pt Irriga a coxa e, pela poplítea, a perna e o pé.
+f.en Supplies the thigh and, through the popliteal artery, the leg and foot.
+c.pt É via comum de acesso para cateterismo.
+c.en It is a common access site for catheterisation.
+r branch-of: external-iliac-a | continues-as: popliteal-a | medial: femoral-v | lateral: femoral-n | contains: deep-femoral-a | anterior: sartorius-m | superior: inguinal-ligament
+s SP:NBK538262; GR:623-628
+k access; femoral triangle
+
+@ deep-femoral-a
+d.pt O maior ramo da artéria femoral. Nasce no trígono femoral e desce atrás do adutor longo, dando artérias perfurantes.
+d.en Largest branch of the femoral artery. It arises in the femoral triangle and descends behind the adductor longus, giving off perforating arteries.
+f.pt Irriga os músculos da coxa e a articulação do quadril.
+f.en Supplies the muscles of the thigh and the hip.
+r branch-of: femoral-a | anterior: adductor-longus-m | contains: medial-circumflex-femoral-a, lateral-circumflex-femoral-a
+s SP:NBK538262; GR:629-631
+k perforating
+
+@ medial-circumflex-femoral-a
+d.pt Ramo da femoral profunda, ou da femoral, que contorna o lado medial do fêmur, entre o pectíneo e o iliopsoas.
+d.en Branch of the deep femoral, or of the femoral artery, that winds around the medial side of the femur, between the pectineus and the psoas major.
+f.pt Irriga os adutores e a cabeça e o colo do fêmur.
+f.en Supplies the adductors and the head and neck of the femur.
+c.pt A lesão da artéria pode causar necrose avascular da cabeça do fêmur.
+c.en Injury to the artery may result in avascular necrosis of the femoral head.
+r branch-of: deep-femoral-a | medial: pectineus-m | adjacent: femur, psoas-major
+s GR:630; SP:NBK538262; SP:NBK546684; SP:NBK542174
+k avascular necrosis
+
+@ lateral-circumflex-femoral-a
+d.pt Ramo da femoral profunda que segue lateralmente atrás do sartório e do reto femoral.
+d.en Branch of the deep femoral artery that runs laterally behind the sartorius and the rectus femoris.
+f.pt Irriga os músculos anteriores e laterais da coxa.
+f.en Supplies the anterior and lateral muscles of the thigh.
+r branch-of: deep-femoral-a | anterior: sartorius-m, rectus-femoris-m
+s GR:630; SP:NBK538262
+k ascending, transverse, and descending
+
+@ popliteal-a
+d.pt Continuação da femoral a partir do hiato dos adutores. Desce no fundo da fossa poplítea, à frente da veia poplítea e do nervo tibial, e se divide nas artérias tibiais.
+d.en Continuation of the femoral artery from the adductor hiatus. It descends deep in the popliteal fossa, in front of the popliteal vein and the tibial nerve, and divides into the tibial arteries.
+f.pt Irriga o joelho e, por seus ramos, a perna e o pé.
+f.en Supplies the knee and, through its branches, the leg and foot.
+c.pt Rompe-se em 4% a 20% das luxações do joelho.
+c.en It ruptures in 4% to 20% of knee dislocations.
+r branch-of: femoral-a | continues-as: anterior-tibial-a, posterior-tibial-a | posterior: popliteal-v, tibial-n | anterior: popliteus-m, femur
+s SP:NBK537125; SP:NBK537028; GR:632-633
+k adductor hiatus; dislocation
+
+@ anterior-tibial-a
+d.pt Ramo da poplítea que passa para a frente através da membrana interóssea e desce entre o tibial anterior e o extensor longo dos dedos, com o nervo fibular profundo.
+d.en Branch of the popliteal artery that passes forwards through the interosseous membrane and descends between the tibialis anterior and the extensor digitorum longus, with the deep fibular nerve.
+f.pt Irriga o compartimento anterior da perna.
+f.en Supplies the anterior compartment of the leg.
+m.pt No modelo de origem, a artéria desce por dentro do músculo tibial anterior e, embaixo, à frente dele, a cerca de 1,5 cm da membrana interóssea. Na exploração interna da perna, o atlas a levou para a posição descrita por Gray (1918, p. 635): sobre a membrana interóssea nos dois terços superiores e sobre a tíbia no terço inferior, junto do nervo fibular profundo. A vista do corpo mostra a posição do modelo.
+m.en In the source model, the artery descends within the tibialis anterior and, further down, in front of it, about 1.5 cm from the interosseous membrane. In the internal exploration of the leg, the atlas moved it to the position described by Gray (1918, p. 635): on the interosseous membrane in the upper two-thirds and on the tibia in the lower third, beside the deep fibular nerve. The view of the body shows the position of the model.
+r branch-of: popliteal-a | continues-as: dorsalis-pedis-a | medial: tibialis-anterior-m | lateral: extensor-digitorum-longus | adjacent: deep-fibular-n | posterior: interosseous-membrane-of-leg
+s SP:NBK532871; GR:634-635
+k interosseous membrane
+
+@ posterior-tibial-a
+d.pt Ramo da poplítea que desce sob o sóleo, com o nervo tibial, e passa atrás do maléolo medial, onde se divide nas artérias plantares.
+d.en Branch of the popliteal artery that descends beneath the soleus, with the tibial nerve, and passes behind the medial malleolus, where it divides into the plantar arteries.
+f.pt Irriga o compartimento posterior da perna e a planta do pé.
+f.en Supplies the posterior compartment of the leg and the sole of the foot.
+c.pt O pulso é palpado atrás do maléolo medial.
+c.en Its pulse is felt behind the medial malleolus.
+r branch-of: popliteal-a | continues-as: medial-plantar-a, lateral-plantar-a | posterior: soleus-m | adjacent: tibial-n | contains: fibular-a
+s SP:NBK536981; SP:NBK532871; GR:637-638
+k pulse; medial malleolus
+
+@ fibular-a
+d.pt Ramo da tibial posterior que desce junto à face posterior da fíbula e da membrana interóssea.
+d.en Branch of the posterior tibial artery that descends close to the back of the fibula and the interosseous membrane.
+f.pt Irriga o compartimento lateral da perna e a fíbula.
+f.en Supplies the lateral compartment of the leg and the fibula.
+m.pt No modelo de origem, a artéria desce atrás do flexor longo do hálux, em parte dentro do sóleo, a cerca de 1 cm da fíbula no meio da perna. Na exploração interna da perna, o atlas a levou para a posição descrita por Gray (1918, p. 638) e pelo StatPearls: junto da fíbula, entre o tibial posterior e o flexor longo do hálux ou dentro deste. A vista do corpo mostra a posição do modelo.
+m.en In the source model, the artery descends behind the flexor hallucis longus, partly within the soleus, about 1 cm from the fibula at the middle of the leg. In the internal exploration of the leg, the atlas moved it to the position described by Gray (1918, p. 638) and StatPearls: close to the fibula, between the tibialis posterior and the flexor hallucis longus or within the latter. The view of the body shows the position of the model.
+r branch-of: posterior-tibial-a | adjacent: fibula, interosseous-membrane-of-leg | posterior: flexor-hallucis-longus
+s SP:NBK538280; SP:NBK532871; GR:638
+k interosseous membrane
+
+@ dorsalis-pedis-a
+d.pt Continuação da tibial anterior no dorso do pé, sob o retináculo inferior dos músculos extensores, em direção ao primeiro espaço intermetatarsal.
+d.en Continuation of the anterior tibial artery on the dorsum of the foot, from the inferior extensor retinaculum towards the first metatarsal space.
+f.pt Irriga o dorso do pé e, pela artéria plantar profunda, contribui para o arco plantar.
+f.en Supplies the dorsum of the foot and, through the deep plantar artery, contributes to the plantar arch.
+v.pt A artéria pode ser pequena ou estar ausente desde o nascimento.
+v.en The artery may be congenitally absent or small.
+c.pt O pulso é palpado no dorso do pé na avaliação da doença arterial periférica.
+c.en Its pulse is felt on the dorsum of the foot in the assessment of peripheral arterial disease.
+r branch-of: anterior-tibial-a | contains: deep-plantar-a, arcuate-a, lateral-tarsal-a | lateral: extensor-digitorum-longus | medial: extensor-hallucis-longus
+s SP:NBK560912; SP:NBK532871; GR:636-637
+k pulse; absent
+
+@ plantar-arch
+d.pt Arco arterial profundo da planta, formado pela artéria plantar lateral e completado pela artéria plantar profunda, que vem do dorso do pé. Fica sobre as bases dos metatarsais.
+d.en Deep arterial arch of the sole, formed by the lateral plantar artery and completed by the deep plantar artery from the dorsum of the foot. It lies on the bases of the metatarsal bones.
+f.pt Dá as artérias metatarsais plantares, que irrigam os dedos do pé.
+f.en Gives off the plantar metatarsal arteries, which supply the toes.
+r branch-of: lateral-plantar-a | superior: metatarsal-bones | contains: plantar-metatarsal-as | adjacent: deep-plantar-a
+s SP:NBK560912; GR:638-640
+k plantar metatarsal

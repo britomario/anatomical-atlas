@@ -1,0 +1,97 @@
+@ periosteum
+d.pt Membrana fibrosa que envolve o osso por fora, menos onde há cartilagem articular. Tem duas camadas unidas: a externa, de tecido conjuntivo, e a interna, de fibras elásticas finas. Nas camadas profundas há células que dão origem aos osteoblastos, que formam osso.
+d.en Fibrous membrane that encloses the bone, except where it is coated with articular cartilage. It has two layers closely united: the outer one of connective tissue and the inner one of fine elastic fibres. Its deep layers hold cells that give rise to osteoblasts, which form bone.
+f.pt Leva ao osso compacto vasos, nervos e linfáticos. Nele se prendem tendões e ligamentos. Participa da formação do osso.
+f.en Carries vessels, nerves and lymphatics to the compact bone. Tendons and ligaments attach to it. Takes part in bone formation.
+c.pt O osso privado do periósteo por lesão ou doença pode sofrer necrose.
+c.en Bone stripped of its periosteum by injury or disease is liable to necrosis.
+m.pt O modelo de origem não traz o periósteo. O atlas o desenhou sobre o contorno do osso, que é do modelo, com 1 mm: espessura escolhida para ser vista, não medida.
+m.en The source model lacks the periosteum. The atlas drew it over the outline of the bone, which is that of the model, 1 mm thick: a thickness chosen so that it can be seen, not a measurement.
+s OS:6.3; SP:NBK537199; SP:NBK532982; GR:87
+k periosteum; tendons; deep layers of the periosteum; osteoblasts; bone formation
+
+@ articular-cartilage
+d.pt Camada fina de cartilagem que cobre as superfícies do fêmur nas articulações do quadril e do joelho. Na cabeça, é mais espessa no centro que na borda e falta na fóvea, onde se prende o ligamento da cabeça do fêmur. Embaixo, cobre as faces anterior, inferior e posterior dos côndilos.
+d.en Thin layer of cartilage that covers the surfaces of the femur in the hip and knee joints. On the head it is thicker at the centre than at the circumference and is absent from the fovea, to which the ligament of the head of the femur is attached. Below, it covers the anterior, inferior and posterior surfaces of the condyles.
+f.pt Reduz o atrito e amortece os choques na articulação.
+f.en Reduces friction and acts as a shock absorber in the joint.
+c.pt Na osteoartrite, que afeta a articulação inteira, a cartilagem articular é o tecido mais atingido: ela afina e se desgasta.
+c.en In osteoarthritis, which affects the whole joint, the articular cartilage is the most affected tissue: it thins and wears.
+m.pt A área coberta e a abertura da fóvea são do modelo de origem, que só pinta a cartilagem na superfície do osso. A espessura é deste atlas, sem valor de medida: na cabeça, maior no centro, como descreve Gray (1918, p. 333); nos côndilos, uniforme.
+m.en The area covered and the opening at the fovea come from the source model, which only paints the cartilage on the surface of the bone. The thickness comes from this atlas and is not a measurement: on the head, greater at the centre, as Gray describes (1918, p. 333); on the condyles, even.
+s OS:6.3; SP:NBK532964; GR:333; GR:248
+k articular cartilage; shock absorber; thicker at the center; osteoarthritis
+
+@ compact-bone
+y.pt osso cortical
+y.en cortical bone; dense bone
+d.pt Tecido ósseo denso que forma a parede do corpo do fêmur e uma casca fina nas extremidades. A parede é espessa no meio do corpo e afina em direção às pontas. Na fossa intercondilar há uma área mais espessa, onde se prendem os ligamentos cruzados.
+d.en Dense bony tissue that forms the wall of the body of the femur and a thin shell at its ends. The wall is thick in the middle of the body and thins towards the extremities. In the intercondylar fossa there is a thicker area, where the cruciate ligaments are attached.
+f.pt Sustenta e protege. O corpo oco resiste à flexão com pouco material, porque o osso fica longe do eixo.
+f.en Supports and protects. The hollow shaft resists bending with little material, because the bone lies far from the axis.
+m.pt O contorno externo é do modelo de origem. A parede interna é deste atlas: as proporções foram tiradas de um corte frontal reproduzido em Gray (1918, fig. 249), que mostra só os lados medial e lateral; à frente e atrás, a espessura é estimada. Não serve para medir.
+m.en The outer outline comes from the source model. The inner wall comes from this atlas: its proportions were taken from a frontal section reproduced in Gray (1918, fig. 249), which shows only the medial and lateral sides; in front and behind, the thickness is an estimate. It is not for measuring.
+r contains: medullary-cavity
+s OS:6.3; SP:NBK537199; GR:77; GR:248-255
+k compact bone; hollow shaft; crucial ligaments
+
+@ spongy-bone
+y.pt osso trabecular
+y.en trabecular bone; cancellous bone
+d.pt Tecido ósseo em rede que preenche as extremidades do fêmur e quase não existe no meio do corpo. As traves, chamadas trabéculas, seguem as linhas de carga. Em cima, um sistema vem do lado medial do corpo e outro, do lateral, e os dois se cruzam. Embaixo, predominam traves longitudinais, unidas por outras transversais. Os espaços guardam medula óssea, em boa parte vermelha.
+d.en Lattice-like bony tissue that fills the ends of the femur and is almost absent from the middle of the shaft. Its bars, called trabeculae, follow the lines of stress. Above, one system arises from the medial side of the shaft and another from the lateral side, and the two cross. Below, longitudinal bars prevail, joined by transverse ones. The spaces hold bone marrow, much of it red.
+f.pt Distribui a carga da cabeça e dos côndilos para o corpo do osso com pouco peso. A medula vermelha em seus espaços produz células do sangue.
+f.en Spreads the load from the head and the condyles to the shaft with little weight. The red marrow in its spaces produces blood cells.
+m.pt O modelo de origem não traz o osso esponjoso. O atlas preencheu com ele as extremidades, conforme um corte frontal reproduzido em Gray (1918, fig. 249). As trabéculas e a medula vermelha não foram desenhadas. Na realidade, a passagem para a cavidade medular é gradual; o limite nítido é do desenho.
+m.en The source model lacks the spongy bone. The atlas filled the ends with it, following a frontal section reproduced in Gray (1918, fig. 249). The trabeculae and the red marrow were not drawn. In reality the transition to the medullary cavity is gradual; the sharp limit belongs to the drawing.
+s OS:6.3; SP:NBK537199; GR:77; GR:87; GR:248-255
+k trabeculae; red marrow; longitudinal
+
+@ epiphysial-line
+y.pt linha epifisária
+y.en epiphyseal line
+d.pt Vestígio da placa de crescimento, que era de cartilagem e foi substituída por osso. No fêmur, separa do corpo do osso a cabeça, os trocanteres e a extremidade inferior. As epífises do fêmur se unem ao corpo só depois da puberdade, nesta ordem: trocanter menor, trocanter maior, cabeça e, por último, a extremidade inferior.
+d.en Remnant of the growth plate, which was made of cartilage and was replaced by bone. In the femur it marks off the head, the trochanters and the lower extremity from the body of the bone. The epiphyses of the femur unite with the body only after puberty, in this order: lesser trochanter, greater trochanter, head and, last, the lower extremity.
+f.pt No adulto, só marca onde o osso cresceu em comprimento. Enquanto há placa, é ali que ele cresce.
+f.en In the adult it only marks where the bone grew in length. While there is a plate, growth takes place there.
+c.pt Na criança, a fratura que atinge a placa pode prejudicar o crescimento e deformar o osso.
+c.en In children, a fracture through the plate may stunt growth and deform the bone.
+m.pt O modelo de origem não traz a linha epifisial. O atlas desenhou três, na posição mostrada em Gray (1918, figs. 253 e 254) para um adulto jovem: a da cabeça, a do trocanter maior e a da extremidade inferior. São lâminas lisas e mais regulares que as reais. A do trocanter menor não foi desenhada.
+m.en The source model lacks the epiphysial line. The atlas drew three, in the position shown in Gray (1918, figs. 253 and 254) for a young adult: those of the head, the greater trochanter and the lower extremity. They are smooth sheets, more regular than the real ones. That of the lesser trochanter was not drawn.
+s OS:6.3; OS:6.4; SP:NBK537199; GR:254-255
+k epiphyseal line; puberty; lesser trochanter being first; growth stunting
+
+@ endosteum
+d.pt Membrana delicada que reveste por dentro a cavidade medular e também os canais de Volkmann, que levam vasos do periósteo ao interior do osso compacto.
+d.en Delicate membrane that lines the medullary cavity and also the Volkmann canals, which carry vessels from the periosteum into the compact bone.
+f.pt Participa do crescimento, do reparo e da remodelação do osso.
+f.en Takes part in the growth, repair and remodelling of the bone.
+m.pt O modelo de origem não traz o endósteo. O atlas o desenhou ao redor da cavidade medular, com 1 mm: espessura escolhida para ser vista, não medida. Só o trecho da cavidade foi desenhado.
+m.en The source model lacks the endosteum. The atlas drew it around the medullary cavity, 1 mm thick: a thickness chosen so that it can be seen, not a measurement. Only the part that lines the cavity was drawn.
+r contains: yellow-bone-marrow
+s OS:6.3; SP:NBK537199; GR:87
+k endosteum; delicate; medullary membrane; volkmann canals
+
+@ medullary-cavity
+y.pt canal medular
+y.en medullary canal; marrow cavity
+d.pt Espaço no interior do corpo do fêmur, cercado de osso compacto, revestido pelo endósteo e ocupado por medula óssea amarela. Nas duas pontas, passa aos poucos ao osso esponjoso.
+d.en Space within the body of the femur, surrounded by compact bone, lined by the endosteum and filled with yellow bone marrow. At both ends it passes gradually into spongy bone.
+f.pt Aloja a medula óssea e deixa o osso leve sem perder resistência à flexão.
+f.en Houses the bone marrow and keeps the bone light without loss of resistance to bending.
+m.pt A cavidade é um espaço, não uma peça: na figura, ela acende a medula óssea amarela, que a ocupa. O modelo de origem não a traz. A forma segue um corte frontal reproduzido em Gray (1918, fig. 249); as pontas nítidas são do desenho.
+m.en The cavity is a space, not a piece: in the figure, it lights up the yellow bone marrow that fills it. The source model lacks it. Its shape follows a frontal section reproduced in Gray (1918, fig. 249); its sharp ends belong to the drawing.
+s OS:6.3; SP:NBK537199; GR:77; GR:248-255
+k medullary cavity; medullary canal; hollow shaft
+
+@ yellow-bone-marrow
+y.pt medula amarela
+y.en yellow marrow
+d.pt Tecido mole que ocupa a cavidade medular do corpo do fêmur, formado quase só por gordura, sobre uma trama de tecido conjuntivo com muitos vasos.
+d.en Soft tissue that fills the medullary cavity of the body of the femur, made almost entirely of fat, on a basis of connective tissue with numerous blood vessels.
+f.pt Armazena gordura, que serve de fonte de energia.
+f.en Stores fat, which serves as a source of energy.
+m.pt O modelo de origem não traz a medula óssea. O atlas a desenhou no espaço da cavidade medular. Na realidade, a medula também ocupa os espaços do osso esponjoso, onde é em boa parte vermelha.
+m.en The source model lacks the bone marrow. The atlas drew it in the space of the medullary cavity. In reality, marrow also fills the spaces of the spongy bone, where much of it is red.
+s OS:6.1; OS:6.3; SP:NBK537199; GR:87
+k yellow; fat; adipose; connective tissue

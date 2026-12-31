@@ -1,0 +1,32 @@
+@ anterior-intermuscular-septum-of-leg
+d.pt Lâmina forte que sai da face profunda da fáscia da perna, no lado lateral, entre os músculos fibulares longo e curto e os músculos da frente da perna.
+d.en Strong sheet given off from the deep surface of the fascia of the leg, on the lateral side, between the fibularis longus and brevis and the muscles of the front of the leg.
+f.pt Separa os dois fibulares dos músculos da frente da perna. Junto com o septo posterior, envolve os fibulares.
+f.en Separates the two fibular muscles from those of the front of the leg. Together with the posterior septum, it encloses them.
+m.pt No modelo de origem, este septo é uma superfície sem espessura. Na exploração interna da perna, o atlas lhe deu 1 mm para que apareça no corte. A posição é a do modelo.
+m.en In the source model, this septum is a surface without thickness. In the internal exploration of the leg, the atlas made it 1 mm thick so that it shows in the section. Its position is that of the model.
+r attached-to: crural-fascia | adjacent: fibularis-longus-m, fibularis-brevis-m
+s GR:480
+k intermuscular septa; anterior and posterior peroneal septa; enclose
+
+@ posterior-intermuscular-septum-of-leg
+d.pt Lâmina forte que sai da face profunda da fáscia da perna, no lado lateral, entre os músculos fibulares longo e curto e os músculos de trás da perna.
+d.en Strong sheet given off from the deep surface of the fascia of the leg, on the lateral side, between the fibularis longus and brevis and the muscles of the back of the leg.
+f.pt Separa os dois fibulares dos músculos de trás da perna. Junto com o septo anterior, envolve os fibulares.
+f.en Separates the two fibular muscles from those of the back of the leg. Together with the anterior septum, it encloses them.
+m.pt No modelo de origem, este septo é uma superfície sem espessura. Na exploração interna da perna, o atlas lhe deu 1 mm para que apareça no corte. A posição é a do modelo.
+m.en In the source model, this septum is a surface without thickness. In the internal exploration of the leg, the atlas made it 1 mm thick so that it shows in the section. Its position is that of the model.
+r attached-to: crural-fascia | adjacent: fibularis-longus-m, fibularis-brevis-m
+s GR:480
+k intermuscular septa; anterior and posterior peroneal septa; enclose
+
+@ transverse-intermuscular-septum-of-leg
+d.pt Septo largo entre os músculos superficiais e os profundos da parte de trás da perna. Gray o chama de fáscia transversa profunda da perna. Nos lados, prende-se às margens da tíbia e da fíbula. É espesso em cima, onde cobre o poplíteo, mais fino no meio da perna e espesso de novo embaixo, sobre os tendões que passam atrás dos maléolos.
+d.en Broad septum between the superficial and the deep muscles of the back of the leg. Gray calls it the deep transverse fascia of the leg. At the sides, it is attached to the margins of the tibia and fibula. It is thick above, where it covers the popliteus, thinner in the middle of the leg, and thick again below, over the tendons that pass behind the malleoli.
+f.pt Separa os músculos superficiais dos profundos na parte de trás da perna. Embaixo, continua com o retináculo dos músculos flexores.
+f.en Separates the superficial from the deep muscles of the back of the leg. Below, it is continuous with the flexor retinaculum.
+m.pt No modelo de origem, este septo é uma superfície sem espessura. Na exploração interna da perna, o atlas lhe deu 1 mm para que apareça no corte. A posição é a do modelo.
+m.en In the source model, this septum is a surface without thickness. In the internal exploration of the leg, the atlas made it 1 mm thick so that it shows in the section. Its position is that of the model.
+r attached-to: tibia, fibula | anterior: popliteus-m | continues-as: flexor-retinaculum-of-ankle
+s GR:480; GR:483-484
+k broad transverse intermuscular septum; deep transverse fascia of the leg; thinner in the middle; laciniate ligament

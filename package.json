@@ -1,0 +1,23 @@
+{
+  "name": "atlas-anatomico",
+  "version": "4.9.0",
+  "private": true,
+  "type": "module",
+  "description": "Atlas anatômico 3D interativo, bilíngue (PT/EN), com fontes rastreáveis",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3"
+  },
+  "dependencies": {
+    "preact": "10.24.3"
+  }
+}

@@ -1,0 +1,277 @@
+@ olfactory-n
+d.pt Primeiro nervo craniano, formado por filetes que partem da mucosa olfatória, na parte superior da cavidade nasal, atravessam a lâmina cribriforme do etmoide e chegam ao bulbo olfatório.
+d.en First cranial nerve, formed by filaments that leave the olfactory mucosa in the upper nasal cavity, cross the cribriform plate of the ethmoid and reach the olfactory bulb.
+f.pt Conduz o olfato.
+f.en Carries the sense of smell.
+c.pt Um traumatismo pode romper os filetes na lâmina cribriforme e causar perda do olfato.
+c.en Trauma may sever the filaments at the cribriform plate and cause loss of smell.
+r passes-through: ethmoid-b
+s SP:NBK556051; SP:NBK544328; OS:13.4
+k cribriform plate
+
+@ optic-n
+d.pt Segundo nervo craniano, formado por axônios da retina. Sai da órbita pelo canal óptico, com a artéria oftálmica, e se une ao do outro lado no quiasma óptico.
+d.en Second cranial nerve, formed by axons from the retina. It leaves the orbit through the optic canal, with the ophthalmic artery, and joins its fellow at the optic chiasm.
+f.pt Conduz a visão.
+f.en Carries vision.
+c.pt A lesão do nervo antes do quiasma causa perda da visão do mesmo olho; a do trato óptico, hemianopsia homônima do lado oposto.
+c.en Damage to the nerve before the chiasm causes loss of vision in the same eye; damage to the optic tract, homonymous hemianopia on the opposite side.
+r passes-through: sphenoid-b | continues-as: optic-chiasm | adjacent: ophthalmic-a
+s SP:NBK507907; OS:13.4; OS:7.2
+k homonymous hemianopia; monocular
+
+@ oculomotor-n
+d.pt Terceiro nervo craniano. Sai do mesencéfalo, atravessa o seio cavernoso e entra na órbita pela fissura orbital superior.
+d.en Third cranial nerve. It emerges from the midbrain, crosses the cavernous sinus and enters the orbit through the superior orbital fissure.
+f.pt Inerva a maioria dos músculos do olho (retos superior, inferior e medial, oblíquo inferior e levantador da pálpebra superior) e contrai a pupila por fibras parassimpáticas.
+f.en Supplies most of the eye muscles (superior, inferior and medial recti, inferior oblique and levator palpebrae superioris) and constricts the pupil through parasympathetic fibres.
+c.pt Na paralisia, a pálpebra cai e o olho fica voltado para baixo e para fora.
+c.en In palsy the eyelid droops and the eye is turned down and out.
+r passes-through: cavernous-sinus | adjacent: internal-carotid-a, trochlear-n, abducens-n
+s SP:NBK537126; SP:NBK470353; SP:NBK544308; SP:NBK430711; OS:13.4
+k down and out; ptosis
+
+@ trochlear-n
+d.pt Quarto nervo craniano, o mais fino e o único que sai da face dorsal do tronco encefálico. Contorna o mesencéfalo e entra na órbita pela fissura orbital superior.
+d.en Fourth cranial nerve, the smallest and the only one with a dorsal exit from the brainstem. It runs around the midbrain and enters the orbit through the superior orbital fissure.
+f.pt Inerva o músculo oblíquo superior.
+f.en Supplies the superior oblique muscle.
+c.pt Tem o trajeto intracraniano mais longo entre os nervos cranianos.
+c.en It has the longest intracranial course of the cranial nerves.
+r passes-through: cavernous-sinus | contains: nucleus-of-trochlear-n
+s SP:NBK537244; SP:NBK544308; SP:NBK430711; OS:13.4
+k only nerve to have a dorsal exit
+
+@ trigeminal-n
+d.pt Quinto nervo craniano. Sai da ponte por uma raiz sensitiva e uma motora. No gânglio trigeminal, divide-se nos nervos oftálmico, maxilar e mandibular.
+d.en Fifth cranial nerve. It leaves the pons by a sensory and a motor root. At the trigeminal ganglion it divides into the ophthalmic, maxillary and mandibular nerves.
+f.pt Dá a sensibilidade da face e inerva os músculos da mastigação.
+f.en Gives sensation to the face and supplies the muscles of mastication.
+c.pt A neuralgia do trigêmeo causa dor facial intensa, em pontada, em uma ou mais divisões.
+c.en Trigeminal neuralgia causes intense, stabbing facial pain in one or more divisions.
+r continues-as: ophthalmic-n, maxillary-n, mandibular-n
+s SP:NBK482283; SP:NBK470353; OS:13.4; GR:886
+k trigeminal neuralgia; pons
+
+@ ophthalmic-n
+d.pt Primeira divisão do trigêmeo, só sensitiva. Corre na parede lateral do seio cavernoso, abaixo dos nervos oculomotor e troclear, e entra na órbita pela fissura orbital superior.
+d.en First division of the trigeminal nerve, purely sensory. It runs in the lateral wall of the cavernous sinus, below the oculomotor and trochlear nerves, and enters the orbit through the superior orbital fissure.
+f.pt Dá sensibilidade à córnea, à parte superior da face e à fronte.
+f.en Gives sensation to the cornea, the upper face and the forehead.
+c.pt É a via aferente do reflexo corneano.
+c.en It is the afferent limb of the corneal reflex.
+r branch-of: trigeminal-n | passes-through: cavernous-sinus | medial: abducens-n | adjacent: trochlear-n, oculomotor-n
+s SP:NBK482283; SP:NBK544308; GR:887
+k corneal
+
+@ maxillary-n
+d.pt Segunda divisão do trigêmeo, só sensitiva. Sai do crânio pelo forame redondo, cruza a fossa pterigopalatina e entra na órbita pela fissura orbital inferior, onde passa a se chamar nervo infraorbital.
+d.en Second division of the trigeminal nerve, purely sensory. It leaves the skull through the foramen rotundum, crosses the pterygopalatine fossa and enters the orbit through the inferior orbital fissure, where it becomes the infra-orbital nerve.
+f.pt Dá sensibilidade ao terço médio da face e aos dentes superiores.
+f.en Gives sensation to the middle of the face and the upper teeth.
+r branch-of: trigeminal-n | passes-through: sphenoid-b, maxilla
+s SP:NBK542277; SP:NBK482283; SP:NBK538527; SP:NBK544308; GR:889
+k foramen rotundum
+
+@ mandibular-n
+d.pt Terceira divisão do trigêmeo, mista. Sai do crânio pelo forame oval e se divide em um tronco anterior, menor, e um posterior.
+d.en Third division of the trigeminal nerve, both sensory and motor. It leaves the skull through the foramen ovale and divides into a smaller anterior trunk and a posterior trunk.
+f.pt Inerva os músculos da mastigação e dá sensibilidade à parte inferior da face, aos dentes inferiores e aos dois terços anteriores da língua.
+f.en Supplies the muscles of mastication and gives sensation to the lower face, the lower teeth and the anterior two-thirds of the tongue.
+r branch-of: trigeminal-n | passes-through: sphenoid-b | continues-as: lingual-n, inferior-alveolar-n, buccal-n
+s SP:NBK507820; SP:NBK482283; SP:NBK544308; GR:893
+k foramen ovale
+
+@ buccal-n
+d.pt Ramo sensitivo do tronco anterior do nervo mandibular, que chega à face externa do bucinador.
+d.en Sensory branch of the anterior trunk of the mandibular nerve that reaches the outer surface of the buccinator.
+f.pt Dá sensibilidade à mucosa da bochecha e à gengiva vizinha.
+f.en Gives sensation to the mucosa of the cheek and the adjacent gingiva.
+c.pt Pode contribuir para a inervação dos molares inferiores, entrando no osso pelos forames retromolares.
+c.en It may supply the mandibular molar teeth by entering the bone through the retromolar foramina.
+r branch-of: mandibular-n | adjacent: bucinator
+s SP:NBK507820; SP:NBK546678
+k retromolar foramina
+
+@ lingual-n
+d.pt Ramo do nervo mandibular que desce entre o pterigóideo medial e a mandíbula até o lado da língua. Recebe a corda do tímpano, ramo do nervo facial.
+d.en Branch of the mandibular nerve that descends between the medial pterygoid and the mandible to the side of the tongue. It receives the chorda tympani, a branch of the facial nerve.
+f.pt Dá sensibilidade geral aos dois terços anteriores da língua; as fibras da corda do tímpano levam o paladar.
+f.en Gives general sensation to the anterior two-thirds of the tongue; the chorda tympani fibres carry taste.
+c.pt Pode ser lesado na extração dos terceiros molares inferiores.
+c.en It may be injured in the removal of lower third molars.
+r branch-of: mandibular-n | medial: medial-pterygoid-m | lateral: mandible | adjacent: submandibular-gland
+s SP:NBK546652; SP:NBK546588; SP:NBK546586; SP:NBK507820; GR:895
+k third molar; taste
+
+@ inferior-alveolar-n
+d.pt Maior ramo do nervo mandibular. Desce com a artéria alveolar inferior até o forame da mandíbula, percorre o canal da mandíbula e termina no forame mentual, de onde sai o nervo mentual.
+d.en Largest branch of the mandibular nerve. It descends with the inferior alveolar artery to the mandibular foramen, runs in the mandibular canal and ends at the mental foramen, where the mental nerve emerges.
+f.pt Dá sensibilidade aos dentes inferiores; seu ramo milo-hióideo inerva o milo-hióideo e o ventre anterior do digástrico.
+f.en Gives sensation to the lower teeth; its mylohyoid branch supplies the mylohyoid and the anterior belly of the digastric.
+c.pt É o nervo anestesiado no bloqueio do nervo alveolar inferior.
+c.en It is the nerve anaesthetised in the inferior alveolar nerve block.
+r branch-of: mandibular-n | passes-through: mandible | continues-as: mental-n
+s SP:NBK546712; SP:NBK546588; SP:NBK532292; GR:896
+k inferior alveolar nerve block
+
+@ mental-n
+d.pt Ramo terminal do nervo alveolar inferior, que sai da mandíbula pelo forame mentual.
+d.en Terminal branch of the inferior alveolar nerve that emerges from the mandible through the mental foramen.
+f.pt Dá sensibilidade ao queixo, ao lábio inferior e à gengiva.
+f.en Gives sensation to the chin, the lower lip and the gingivae.
+r branch-of: inferior-alveolar-n | passes-through: mandible
+s SP:NBK546712; SP:NBK546630; GR:896
+k chin
+
+@ abducens-n
+d.pt Sexto nervo craniano. Sobe da junção entre a ponte e o bulbo, passa sobre o ápice da parte petrosa do temporal no canal de Dorello, atravessa o seio cavernoso ao lado da carótida interna e entra na órbita.
+d.en Sixth cranial nerve. It ascends from the junction of the pons and the medulla, crosses the tip of the petrous temporal bone in Dorello's canal, passes through the cavernous sinus beside the internal carotid artery and enters the orbit.
+f.pt Inerva o músculo reto lateral, que abduz o olho.
+f.en Supplies the lateral rectus, which abducts the eye.
+v.pt A duplicação do nervo foi encontrada em 10% dos casos de um estudo.
+v.en Duplication of the nerve was found in 10% of cases in one study.
+c.pt O aumento da pressão intracraniana pode estirá-lo no canal de Dorello.
+c.en Raised intracranial pressure may stretch it in Dorello's canal.
+r passes-through: cavernous-sinus | medial: internal-carotid-a | lateral: ophthalmic-n
+s SP:NBK430711; SP:NBK482283; SP:NBK544308
+k Dorello's canal; intracranial pressure; duplication
+
+@ facial-n
+d.pt Sétimo nervo craniano. Entra no temporal pelo meato acústico interno, passa por trás da cavidade timpânica, sai pelo forame estilomastóideo e atravessa a glândula parótida, onde se ramifica.
+d.en Seventh cranial nerve. It enters the temporal bone through the internal acoustic meatus, curves behind the tympanic cavity, emerges from the stylomastoid foramen and crosses the parotid gland, where it branches.
+f.pt Inerva os músculos da expressão facial, leva o paladar da parte anterior da língua e estimula as glândulas lacrimal, submandibular e sublingual.
+f.en Supplies the muscles of facial expression, carries taste from the anterior part of the tongue and stimulates the lacrimal, submandibular and sublingual glands.
+c.pt Por atravessar a parótida, o nervo corre risco na cirurgia dessa glândula.
+c.en As it crosses the parotid gland, the nerve is at risk in surgery on that gland.
+r passes-through: temporal-b, parotid-gland | medial: external-carotid-a
+s SP:NBK546586; SP:NBK493209; SP:NBK534225; OS:7.2; OS:13.4; GR:901-905
+k muscles of facial expression; surgery
+
+@ vestibulocochlear-n
+d.pt Oitavo nervo craniano, formado pelos nervos vestibular e coclear, que se unem no meato acústico interno. Corre junto do nervo facial até o tronco encefálico.
+d.en Eighth cranial nerve, formed by the vestibular and cochlear nerves, which join in the internal acoustic meatus. It runs close to the facial nerve to the brainstem.
+f.pt Conduz a audição e o equilíbrio.
+f.en Carries hearing and balance.
+c.pt O schwannoma vestibular nasce neste nervo e fica próximo do nervo facial.
+c.en Vestibular schwannoma arises from this nerve and lies close to the facial nerve.
+r passes-through: temporal-b | adjacent: facial-n | contains: vestibular-n, cochlear-n
+s SP:NBK537359; OS:7.2; OS:13.4
+k vestibular schwannoma
+
+@ glossopharyngeal-n
+d.pt Nono nervo craniano. Sai do bulbo, deixa o crânio pelo forame jugular e segue o músculo estilofaríngeo até a faringe e a língua.
+d.en Ninth cranial nerve. It leaves the medulla, exits the skull through the jugular foramen and follows the stylopharyngeus to the pharynx and the tongue.
+f.pt Dá sensibilidade à faringe e ao terço posterior da língua, incluindo o paladar; inerva o estilofaríngeo, a parótida e o seio carótico.
+f.en Gives sensation to the pharynx and the posterior third of the tongue, including taste; supplies the stylopharyngeus, the parotid gland and the carotid sinus.
+c.pt A neuralgia do glossofaríngeo causa dor aguda unilateral na garganta, nas tonsilas e na base da língua.
+c.en Glossopharyngeal neuralgia causes sharp, unilateral pain in the throat, tonsils and base of the tongue.
+r passes-through: temporal-b | adjacent: vagus-n, accessory-n, stylopharyngeus-m
+s SP:NBK539877; SP:NBK538507; SP:NBK547719; GR:906-908
+k glossopharyngeal neuralgia; jugular foramen
+
+@ vagus-n
+d.pt Décimo nervo craniano. Sai do crânio pelo forame jugular e desce na bainha carótica, entre a veia jugular interna e as artérias carótidas interna e comum. No tórax, forma os plexos pulmonar e esofágico e chega ao abdome pelo hiato esofágico.
+d.en Tenth cranial nerve. It exits the skull through the jugular foramen and descends in the carotid sheath, between the internal jugular vein and the internal and common carotid arteries. In the thorax it forms the pulmonary and oesophageal plexuses and reaches the abdomen through the oesophageal hiatus.
+f.pt Inerva a faringe e a laringe e leva fibras parassimpáticas ao coração, aos pulmões e ao tubo digestório.
+f.en Supplies the pharynx and larynx and carries parasympathetic fibres to the heart, the lungs and the gastrointestinal tract.
+c.pt O ramo externo do laríngeo superior e o laríngeo recorrente, ramos do vago, podem ser lesados na tireoidectomia.
+c.en The external branch of the superior laryngeal nerve and the recurrent laryngeal nerve, branches of the vagus, may be injured in thyroidectomy.
+r continues-as: superior-laryngeal-nerve, recurrent-laryngeal-nerve | lateral: internal-jugular-v | medial: left-common-carotid-a, right-common-carotid-a, internal-carotid-a | adjacent: oesophagus
+s SP:NBK537171; SP:NBK470179; SP:NBK557742; SP:NBK519558; GR:910-913; GR:406
+k carotid sheath; thyroidectomy
+
+@ accessory-n
+d.pt Décimo primeiro nervo craniano. A raiz espinal nasce nos segmentos cervicais superiores da medula, sobe pelo forame magno e sai pelo forame jugular. Passa pelo trígono cervical posterior até o trapézio.
+d.en Eleventh cranial nerve. Its spinal root arises from the upper cervical segments of the spinal cord, ascends through the foramen magnum and exits through the jugular foramen. It crosses the posterior triangle of the neck to the trapezius.
+f.pt Inerva os músculos esternocleidomastóideo e trapézio.
+f.en Supplies the sternocleidomastoid and trapezius muscles.
+c.pt No trígono cervical posterior, fica exposto a lesão em cirurgias do pescoço, como a biópsia de linfonodos cervicais.
+c.en In the posterior triangle it is exposed to injury in neck surgery, such as cervical lymph node biopsy.
+r passes-through: occipital-b | adjacent: internal-jugular-v, sternocleidomastoid-m, trapezius-m
+s SP:NBK507722; SP:NBK532881; SP:NBK541093; SP:NBK538507; GR:913
+k iatrogenic injury
+
+@ hypoglossal-n
+d.pt Décimo segundo nervo craniano. Sai do bulbo, atravessa o canal do nervo hipoglosso no occipital, desce entre a carótida e a veia jugular internas e segue para a frente sobre o hioglosso até a língua.
+d.en Twelfth cranial nerve. It leaves the medulla, crosses the hypoglossal canal in the occipital bone, descends between the internal carotid artery and the internal jugular vein and runs forwards on the hyoglossus to the tongue.
+f.pt Inerva os músculos da língua, exceto o palatoglosso.
+f.en Supplies the muscles of the tongue, except the palatoglossus.
+c.pt Na lesão do nervo, a língua projetada desvia para o lado lesado. O risco é alto na endarterectomia de carótida.
+c.en When the nerve is injured, the protruded tongue deviates towards the injured side. The risk is high in carotid endarterectomy.
+r passes-through: occipital-b | adjacent: internal-carotid-a, internal-jugular-v, vagus-n | medial: hyoglossus-m
+s SP:NBK532869; SP:NBK574565; GR:914-916
+k carotid endarterectomy; hypoglossal canal
+
+@ superior-laryngeal-nerve
+d.pt Ramo do vago que desce ao lado da faringe e se divide atrás do corno maior do hioide. O ramo interno perfura a membrana tíreo-hióidea; o externo acompanha a artéria tireóidea superior.
+d.en Branch of the vagus that descends beside the pharynx and divides behind the greater horn of the hyoid bone. The internal branch pierces the thyrohyoid membrane; the external branch accompanies the superior thyroid artery.
+f.pt O ramo interno dá sensibilidade à laringe acima das pregas vocais; o externo inerva o cricotireóideo.
+f.en The internal branch gives sensation to the larynx above the vocal folds; the external branch supplies the cricothyroid.
+c.pt A lesão do ramo externo na tireoidectomia dificulta alcançar tons altos.
+c.en Injury to the external branch in thyroidectomy impairs the ability to raise vocal pitch.
+r branch-of: vagus-n | adjacent: hyoid-b, superior-thyroid-artery, cricothyroid-m
+s SP:NBK557742; SP:NBK539726; SP:NBK545265
+k thyrohyoid membrane; pitch
+
+@ recurrent-laryngeal-nerve
+d.pt Ramo do vago. À direita, contorna a artéria subclávia; à esquerda, passa sob o arco da aorta, junto ao ligamento arterial. Dos dois lados, sobe no sulco entre a traqueia e o esôfago até a laringe.
+d.en Branch of the vagus. On the right it winds around the subclavian artery; on the left it passes below the arch of the aorta, by the ligamentum arteriosum. On both sides it ascends in the groove between the trachea and the oesophagus to the larynx.
+f.pt Inerva todos os músculos intrínsecos da laringe, exceto o cricotireóideo, e a mucosa abaixo das pregas vocais.
+f.en Supplies all the intrinsic muscles of the larynx except the cricothyroid.
+v.pt Pode ter mais de dois ramos terminais antes de entrar na laringe.
+v.en It may have more than two terminal branches before entering the larynx.
+c.pt Cruza a artéria tireóidea inferior e corre risco na tireoidectomia; a lesão bilateral compromete a abertura da glote.
+c.en It crosses the inferior thyroid artery and is at risk in thyroidectomy; bilateral injury impairs opening of the glottis.
+r branch-of: vagus-n | adjacent: inferior-thyroid-a, thyroid-gland | medial: trachea, oesophagus | superior: subclavian-a, aortic-arch
+s SP:NBK470179; SP:NBK537171; SP:NBK538307; SP:NBK545265; GR:912
+k either in front of or behind; bilaterally
+
+@ cervical-plexus
+d.pt Plexo formado pelos ramos anteriores dos primeiros nervos cervicais, sob o esternocleidomastóideo. Dá ramos cutâneos para o pescoço e ramos musculares, entre eles a alça cervical e o nervo frênico.
+d.en Plexus formed by the anterior rami of the upper cervical nerves, beneath the sternocleidomastoid. It gives cutaneous branches to the neck and muscular branches, among them the ansa cervicalis and the phrenic nerve.
+f.pt Dá sensibilidade à pele do pescoço e inerva músculos infra-hióideos e o diafragma.
+f.en Gives sensation to the skin of the neck and supplies the infrahyoid muscles and the diaphragm.
+r contains: phrenic-nerve, ansa-cervicalis, great-auricular-nerve | anterior: sternocleidomastoid-m
+s SP:NBK542218; SP:NBK532881; OS:13.4; GR:924-928
+k diaphragm; cutaneous
+
+@ ansa-cervicalis
+d.pt Alça nervosa do plexo cervical, junto à bainha carótica. A raiz superior vem de C1 e acompanha o nervo hipoglosso; a inferior vem de C2 e C3.
+d.en Loop of nerves from the cervical plexus, close to the carotid sheath. Its superior root comes from C1 and travels with the hypoglossal nerve; the inferior root comes from C2 and C3.
+f.pt Inerva os músculos esterno-hióideo, esternotireóideo e omo-hióideo.
+f.en Supplies the sternohyoid, sternothyroid and omohyoid muscles.
+r branch-of: cervical-plexus | adjacent: hypoglossal-n, internal-jugular-v
+s SP:NBK557475; SP:NBK532869; SP:NBK547693; GR:916-917
+k superior root
+
+@ phrenic-nerve
+d.pt Nervo formado pelos ramos anteriores de C3 a C5. Desce sobre o escaleno anterior, entra no tórax e passa à frente da raiz do pulmão, entre a pleura mediastinal e o pericárdio, até o diafragma.
+d.en Nerve formed by the anterior rami of C3 to C5. It descends on the scalenus anterior, enters the thorax and passes in front of the root of the lung, between the mediastinal pleura and the pericardium, to the diaphragm.
+f.pt Dá toda a inervação motora do diafragma e a sensibilidade da sua parte central.
+f.en Gives complete motor innervation to the diaphragm and sensation to its central part.
+c.pt A lesão do nervo paralisa a metade correspondente do diafragma.
+c.en Injury to the nerve paralyses the corresponding half of the diaphragm.
+r branch-of: cervical-plexus | posterior: scalenus-anterior-m | adjacent: pericardium, right-lung, left-lung, diaphragm
+s SP:NBK513325; SP:NBK519058; GR:928
+k root of the lung; motor innervation
+
+@ great-auricular-nerve
+d.pt O maior ramo ascendente do plexo cervical (C2, C3). Contorna a margem posterior do esternocleidomastóideo e sobe sobre ele, sob o platisma, até a orelha e a parótida.
+d.en Largest of the ascending branches of the cervical plexus (C2, C3). It winds around the posterior border of the sternocleidomastoid and ascends on it, beneath the platysma, to the ear and the parotid gland.
+f.pt Dá sensibilidade à pele sobre a parótida, à orelha e à região mastóidea.
+f.en Gives sensation to the skin over the parotid gland, the auricle and the mastoid process.
+r branch-of: cervical-plexus | medial: sternocleidomastoid-m | lateral: platysma
+s SP:NBK545294; GR:926-927
+k largest of the ascending branches
+
+@ greater-occipital-nerve
+d.pt Ramo medial do ramo posterior de C2. Sobe entre o oblíquo inferior da cabeça e o semiespinal da cabeça, perfura este último e o trapézio e acompanha a artéria occipital.
+d.en Medial branch of the posterior ramus of C2. It ascends between the obliquus capitis inferior and the semispinalis capitis, pierces the latter and the trapezius and travels with the occipital artery.
+f.pt Dá sensibilidade ao couro cabeludo da região occipital até o vértice.
+f.en Gives sensation to the scalp from the occipital region to the vertex.
+c.pt A irritação do nervo está ligada à neuralgia occipital.
+c.en Irritation of the nerve is linked to occipital neuralgia.
+r adjacent: occipital-a, trapezius-m
+s SP:NBK542213; GR:923
+k occipital neuralgia; vertex

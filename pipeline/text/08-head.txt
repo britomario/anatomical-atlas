@@ -1,0 +1,385 @@
+@ epicranius-m
+d.pt Camada musculofibrosa larga que cobre o topo do crânio. Tem um ventre frontal e um ventre occipital de cada lado, unidos pela aponeurose epicrânica. O ventre frontal não tem fixação óssea.
+d.en Broad musculofibrous layer that covers the top of the skull. It has a frontal and an occipital belly on each side, joined by the epicranial aponeurosis. The frontal belly has no bony attachments.
+f.pt O ventre frontal eleva as sobrancelhas e enruga a testa; o occipital move o couro cabeludo.
+f.en The frontal belly raises the eyebrows and wrinkles the forehead; the occipital belly moves the scalp.
+n.pt Nervo facial.
+n.en Facial nerve.
+r innervated-by: facial-n | inferior: orbicularis-oculi-m
+s SP:NBK557752; SP:NBK493209; GR:378-380
+k no bony attachments
+
+@ orbicularis-oculi-m
+d.pt Músculo largo e fino que circunda a órbita e ocupa as pálpebras. Fixa-se medialmente ao osso frontal, à maxila e ao ligamento palpebral medial.
+d.en Broad, thin muscle that surrounds the orbit and occupies the eyelids. Medially it attaches to the frontal bone, the maxilla and the medial palpebral ligament.
+f.pt Fecha as pálpebras e participa da drenagem das lágrimas.
+f.en Closes the eyelids and takes part in the drainage of tears.
+n.pt Nervo facial: ramos temporais para a metade superior e zigomáticos para a inferior.
+n.en Facial nerve: temporal branches to the upper half and zygomatic branches to the lower half.
+c.pt A paralisia do nervo facial impede o fechamento das pálpebras e deixa a córnea sujeita à ceratite de exposição.
+c.en Facial nerve palsy prevents closure of the eyelids and leaves the cornea prone to exposure keratitis.
+r innervated-by: facial-n | attached-to: frontal-bone, maxilla | posterior: levator-palpebrae-superioris
+s SP:NBK441907; SP:NBK482304; GR:380-381
+k exposure keratitis
+
+@ orbicularis-oris-m
+d.pt Músculo de várias camadas em torno da boca. Recebe fibras de outros músculos da face, muitas delas do bucinador, e tem fibras próprias dos lábios.
+d.en Multi-layered muscle around the mouth. It receives fibres from other facial muscles, many of them from the buccinator, and has fibres proper to the lips.
+f.pt Fecha e projeta os lábios; participa da fala e retém o alimento na boca.
+f.en Closes and protrudes the lips; takes part in speech and keeps food inside the mouth.
+n.pt Ramos bucais e marginal da mandíbula do nervo facial.
+n.en Buccal and marginal mandibular branches of the facial nerve.
+r innervated-by: facial-n | lateral: bucinator, zygomaticus-major-m
+s SP:NBK545169; SP:NBK493209; GR:384
+k speech
+
+@ bucinator
+d.pt Músculo quadrilátero e fino da bochecha, entre a maxila e a mandíbula. O ducto parotídeo o atravessa para chegar à boca.
+d.en Thin, quadrilateral muscle of the cheek, between the maxilla and the mandible. The parotid duct pierces it to reach the mouth.
+f.pt Comprime a bochecha contra os dentes e mantém o alimento entre eles na mastigação.
+f.en Compresses the cheek against the teeth and keeps food between them during chewing.
+o.pt Processos alveolares da maxila e da mandíbula, junto aos molares, e rafe pterigomandibular.
+o.en Alveolar processes of the maxilla and mandible, by the molar teeth, and pterygomandibular raphe.
+i.pt Fibras do orbicular da boca, no ângulo da boca.
+i.en Fibres of the orbicularis oris, at the angle of the mouth.
+n.pt Nervo facial (motor). O nervo bucal, ramo do trigêmeo, é sensitivo.
+n.en Facial nerve (motor). The buccal nerve, a branch of the trigeminal nerve, is sensory.
+r innervated-by: facial-n | attached-to: maxilla, mandible | medial: orbicularis-oris-m | posterior: superior-pharyngeal-constrictor | adjacent: parotid-gland
+s SP:NBK546678; GR:384
+k parotid duct; cheek
+
+@ zygomaticus-major-m
+d.pt Músculo delgado que desce obliquamente do osso zigomático até o ângulo da boca.
+d.en Slender muscle that descends obliquely from the zygomatic bone to the angle of the mouth.
+f.pt Puxa o ângulo da boca para cima e para trás, como no sorriso e no riso.
+f.en Draws the angle of the mouth upwards and backwards, as in smiling and laughing.
+o.pt Osso zigomático.
+o.en Zygomatic bone.
+i.pt Ângulo da boca, junto ao orbicular da boca.
+i.en Angle of the mouth, with the orbicularis oris.
+n.pt Nervo facial.
+n.en Facial nerve.
+c.pt É o músculo mais reproduzido nas cirurgias de reanimação da face.
+c.en It is the muscle most commonly replaced in facial reanimation surgery.
+r innervated-by: facial-n | attached-to: zygomatic-bone | medial: orbicularis-oris-m
+s SP:NBK493209; GR:383
+k reanimation; smiling
+
+@ masseter
+d.pt Músculo espesso e quadrilátero do lado da mandíbula, com partes superficial e profunda. A glândula parótida cobre parte da sua região posterior, e o ducto parotídeo cruza sobre ele.
+d.en Thick, quadrilateral muscle at the side of the mandible, with superficial and deep portions. The parotid gland covers part of its posterior region, and the parotid duct crosses it.
+f.pt Eleva a mandíbula e, com as fibras superficiais, a projeta para a frente.
+f.en Elevates the mandible and, with its superficial fibres, protrudes it.
+o.pt Arco zigomático e processo zigomático da maxila.
+o.en Zygomatic arch and zygomatic process of the maxilla.
+i.pt Ângulo e face lateral do ramo da mandíbula.
+i.en Angle and lateral surface of the ramus of the mandible.
+n.pt Nervo massetérico, ramo do nervo mandibular (V3).
+n.en Masseteric nerve, a branch of the mandibular nerve (V3).
+c.pt O reflexo mandibular (do masseter) é testado percutindo-se o queixo com a boca entreaberta.
+c.en The jaw-jerk (masseter) reflex is tested by striking the chin with the mouth open.
+r innervated-by: mandibular-n | attached-to: mandible, zygomatic-bone, maxilla | posterior: parotid-gland | anterior: bucinator | medial: temporalis-m
+s SP:NBK539869; SP:NBK541027; SP:NBK546678; GR:385
+k jaw jerk reflex; masseteric nerve
+
+@ temporalis-m
+d.pt Músculo largo em leque no lado da cabeça, dentro da fossa temporal. O tendão passa sob o arco zigomático.
+d.en Broad, fan-shaped muscle at the side of the head, in the temporal fossa. Its tendon passes beneath the zygomatic arch.
+f.pt As fibras anteriores e médias elevam a mandíbula; as posteriores a retraem.
+f.en The anterior and mid fibres elevate the mandible; the posterior fibres retract it.
+o.pt Fossa temporal e linha temporal inferior.
+o.en Temporal fossa and inferior temporal line.
+i.pt Processo coronoide da mandíbula.
+i.en Coronoid process of the mandible.
+n.pt Nervos temporais profundos, ramos do nervo mandibular.
+n.en Deep temporal nerves, branches of the mandibular nerve.
+r innervated-by: mandibular-n | attached-to: mandible, temporal-bone | lateral: masseter
+s SP:NBK541027; GR:386
+k deep temporal
+
+@ medial-pterygoid-m
+d.pt Músculo quadrangular espesso na face medial do ramo da mandíbula, com cabeças superficial e profunda. O nervo lingual passa entre ele e a mandíbula.
+d.en Thick, quadrangular muscle on the medial side of the ramus of the mandible, with superficial and deep heads. The lingual nerve passes between it and the mandible.
+f.pt Eleva e projeta a mandíbula; com o pterigóideo lateral do mesmo lado, move-a para o lado oposto.
+f.en Elevates and protrudes the mandible; with the lateral pterygoid of the same side, moves it to the opposite side.
+o.pt Cabeça profunda: face medial da lâmina lateral do processo pterigoide. Cabeça superficial: túber da maxila.
+o.en Deep head: medial surface of the lateral pterygoid plate. Superficial head: maxillary tuberosity.
+i.pt Face medial do ramo e do ângulo da mandíbula.
+i.en Medial surface of the ramus and angle of the mandible.
+n.pt Nervo para o músculo pterigóideo medial, ramo do nervo mandibular.
+n.en Medial pterygoid nerve, a branch of the mandibular nerve.
+c.pt No bloqueio do nervo alveolar inferior, a agulha muito medial pode perfurar o músculo; a anestesia fica menos eficaz e pode surgir trismo.
+c.en During an inferior alveolar nerve block, a needle placed too medially may pierce the muscle, with less effective anaesthesia and trismus afterwards.
+r innervated-by: mandibular-n | attached-to: sphenoid-bone, maxilla, mandible | lateral: lateral-pterygoid-m, lingual-n
+s SP:NBK546588; SP:NBK541027
+k trismus
+
+@ lateral-pterygoid-m
+d.pt Músculo curto e espesso, quase horizontal, na fossa infratemporal, com cabeças superior e inferior.
+d.en Short, thick, almost horizontal muscle in the infratemporal fossa, with superior and inferior heads.
+f.pt Projeta e abaixa a mandíbula e a move para os lados.
+f.en Protrudes and depresses the mandible and moves it from side to side.
+o.pt Cabeça superior: face infratemporal da asa maior do esfenoide. Cabeça inferior: face lateral da lâmina lateral do processo pterigoide.
+o.en Superior head: infratemporal surface of the greater wing of the sphenoid. Inferior head: lateral surface of the lateral pterygoid plate.
+i.pt Colo da mandíbula e disco e cápsula da articulação temporomandibular.
+i.en Neck of the mandible and disc and capsule of the temporomandibular joint.
+n.pt Nervo para o músculo pterigóideo lateral, ramo do nervo mandibular.
+n.en Nerve to the lateral pterygoid, a branch of the mandibular nerve.
+v.pt Existe uma variante com 3 cabeças: superior, medial e inferior.
+v.en A variant with 3 heads occurs: superior, medial and inferior.
+r innervated-by: mandibular-n | attached-to: sphenoid-bone, mandible, temporomandibular-j | medial: medial-pterygoid-m
+s SP:NBK549799; SP:NBK541027; GR:386
+k temporomandibular joint; 3 headed variant
+
+@ genioglossus-m
+d.pt Músculo plano e triangular, em leque, junto ao plano mediano da língua.
+d.en Flat, triangular, fan-shaped muscle close to the median plane of the tongue.
+f.pt Projeta e abaixa a língua.
+f.en Protrudes and depresses the tongue.
+o.pt Espinha geniana superior da mandíbula.
+o.en Superior mental spine of the mandible.
+i.pt Língua e corpo do hioide.
+i.en Tongue and body of the hyoid bone.
+n.pt Nervo hipoglosso.
+n.en Hypoglossal nerve.
+c.pt Na lesão do nervo hipoglosso, a língua projetada desvia para o lado paralisado. A perda de tônus do músculo no sono contribui para a apneia obstrutiva.
+c.en When the hypoglossal nerve is injured, the protruded tongue deviates towards the paralysed side. Loss of muscle tone during sleep contributes to obstructive apnoea.
+r innervated-by: hypoglossal-n | attached-to: mandible, hyoid-bone | inferior: geniohyoid-m | lateral: hyoglossus-m
+s SP:NBK545141; SP:NBK532869; SP:NBK546710; GR:1129
+k obstructive sleep apnea; deviate
+
+@ hyoglossus-m
+d.pt Músculo fino e quadrilátero que sobe do hioide ao lado da língua. O nervo hipoglosso passa sobre sua face lateral, e a artéria lingual, sob ele.
+d.en Thin, quadrilateral muscle that ascends from the hyoid bone to the side of the tongue. The hypoglossal nerve passes on its lateral surface and the lingual artery deep to it.
+f.pt Abaixa e retrai a língua.
+f.en Depresses and retracts the tongue.
+o.pt Corpo e corno maior do hioide.
+o.en Body and greater horn of the hyoid bone.
+i.pt Lado da língua.
+i.en Side of the tongue.
+n.pt Nervo hipoglosso.
+n.en Hypoglossal nerve.
+r innervated-by: hypoglossal-n | attached-to: hyoid-bone | medial: genioglossus-m, lingual-artery | lateral: hypoglossal-n, mylohyoid-m
+s SP:NBK574565; SP:NBK532869; GR:1129-1130
+k side of tongue
+
+@ superior-pharyngeal-constrictor
+d.pt Músculo quadrilátero da faringe, mais fino que os outros dois constritores.
+d.en Quadrilateral muscle of the pharynx, thinner than the other two constrictors.
+f.pt Estreita a faringe na deglutição.
+f.en Narrows the pharynx in swallowing.
+o.pt Lâmina medial e hâmulo do processo pterigoide, rafe pterigomandibular e mandíbula.
+o.en Medial pterygoid plate and hamulus, pterygomandibular raphe and mandible.
+i.pt Rafe da faringe.
+i.en Pharyngeal raphe.
+n.pt Ramos faríngeos do nervo vago (plexo faríngeo).
+n.en Pharyngeal branches of the vagus nerve (pharyngeal plexus).
+r innervated-by: vagus-n | attached-to: sphenoid-bone, mandible | anterior: bucinator | inferior: middle-pharyngeal-constrictor
+s SP:NBK544271; GR:1143; GR:384
+k pharyngeal plexus
+
+@ middle-pharyngeal-constrictor
+d.pt Músculo em leque da faringe. As fibras superiores se sobrepõem ao constritor superior; as inferiores passam sob o inferior.
+d.en Fan-shaped muscle of the pharynx. Its upper fibres overlap the superior constrictor; the lower ones pass beneath the inferior.
+f.pt Estreita a faringe na deglutição.
+f.en Narrows the pharynx in swallowing.
+o.pt Cornos maior e menor do hioide e ligamento estilo-hióideo.
+o.en Greater and lesser horns of the hyoid bone and stylohyoid ligament.
+i.pt Rafe da faringe.
+i.en Pharyngeal raphe.
+n.pt Ramos faríngeos do nervo vago (plexo faríngeo).
+n.en Pharyngeal branches of the vagus nerve (pharyngeal plexus).
+r innervated-by: vagus-n | attached-to: hyoid-bone | superior: superior-pharyngeal-constrictor | inferior: inferior-pharyngeal-constrictor
+s SP:NBK544271; GR:1142-1143
+k stylohyoid ligament
+
+@ inferior-pharyngeal-constrictor
+d.pt O mais espesso dos três constritores da faringe. Suas fibras mais baixas, o músculo cricofaríngeo, funcionam como esfíncter na passagem para o esôfago.
+d.en Thickest of the three constrictors of the pharynx. Its lowest fibres, the cricopharyngeus, act as a sphincter at the passage to the oesophagus.
+f.pt Estreita a faringe na deglutição e fecha a entrada do esôfago no repouso.
+f.en Narrows the pharynx in swallowing and closes the entrance of the oesophagus at rest.
+o.pt Lados das cartilagens tireóidea e cricóidea.
+o.en Sides of the thyroid and cricoid cartilages.
+i.pt Rafe da faringe.
+i.en Pharyngeal raphe.
+n.pt Ramos do nervo vago (plexo faríngeo e nervos laríngeos).
+n.en Branches of the vagus nerve (pharyngeal plexus and laryngeal nerves).
+r innervated-by: vagus-n | attached-to: thyroid-cartilage, cricoid-cartilage | superior: middle-pharyngeal-constrictor | inferior: oesophagus
+s SP:NBK544271; GR:1142-1144
+k sphincter
+
+@ stylopharyngeus-m
+d.pt Músculo longo e delgado, o mais vertical e medial dos três que partem do processo estiloide. Desce entre os constritores superior e médio.
+d.en Long, slender muscle, the most vertical and medial of the three that arise from the styloid process. It descends between the superior and middle constrictors.
+f.pt Eleva a faringe e a laringe na deglutição e na fala.
+f.en Raises the pharynx and larynx in swallowing and speech.
+o.pt Lado medial da base do processo estiloide.
+o.en Medial side of the base of the styloid process.
+i.pt Cartilagem tireóidea e parede da faringe.
+i.en Thyroid cartilage and wall of the pharynx.
+n.pt Nervo glossofaríngeo; é o único músculo que ele supre.
+n.en Glossopharyngeal nerve; it is the only muscle this nerve supplies.
+r innervated-by: glossopharyngeal-n | attached-to: temporal-bone, thyroid-cartilage | adjacent: superior-pharyngeal-constrictor, middle-pharyngeal-constrictor
+s SP:NBK547719; SP:NBK544271; GR:1143
+k only muscle supplied
+
+@ cricothyroid-m
+d.pt Músculo triangular na frente e no lado da laringe, entre as cartilagens cricóidea e tireóidea, com partes reta e oblíqua.
+d.en Triangular muscle at the front and side of the larynx, between the cricoid and thyroid cartilages, with a straight part and an oblique part.
+f.pt Tensiona as pregas vocais e eleva o tom da voz.
+f.en Tenses the vocal folds and raises the pitch of the voice.
+n.pt Ramo externo do nervo laríngeo superior; é o único músculo intrínseco da laringe que não é suprido pelo nervo laríngeo recorrente.
+n.en External branch of the superior laryngeal nerve; it is the only intrinsic muscle of the larynx not supplied by the recurrent laryngeal nerve.
+c.pt O ramo externo do nervo laríngeo superior fica exposto a lesão na cirurgia da tireoide; a lesão reduz a capacidade de alcançar tons altos.
+c.en The external branch of the superior laryngeal nerve is at risk in thyroid surgery; its injury reduces the ability to reach high pitch.
+r innervated-by: superior-laryngeal-nerve | attached-to: cricoid-cartilage, thyroid-cartilage
+s SP:NBK545231; SP:NBK545265; SP:NBK557742; GR:1081
+k pitch
+
+@ posterior-crico-arytenoid-m
+d.pt Músculo da face posterior da lâmina da cartilagem cricóidea. Suas fibras convergem para o processo muscular da aritenóidea.
+d.en Muscle on the posterior surface of the lamina of the cricoid cartilage. Its fibres converge on the muscular process of the arytenoid cartilage.
+f.pt Abduz as pregas vocais; é o único músculo que abre a rima da glote.
+f.en Abducts the vocal folds; it is the only muscle that opens the glottis.
+n.pt Nervo laríngeo recorrente.
+n.en Recurrent laryngeal nerve.
+c.pt A lesão bilateral dos nervos laríngeos recorrentes, possível na tireoidectomia, paralisa este músculo e compromete a via aérea.
+c.en Bilateral injury to the recurrent laryngeal nerves, possible in thyroidectomy, paralyses this muscle and compromises the airway.
+r innervated-by: recurrent-laryngeal-nerve | attached-to: cricoid-cartilage, arytenoid-cartilage
+s SP:NBK538307; SP:NBK545231; SP:NBK545265; GR:1082
+k thyroidectomy; abduction
+
+@ lateral-crico-arytenoid-m
+d.pt Pequeno músculo entre a margem superior do arco da cricóidea e o processo muscular da aritenóidea.
+d.en Small muscle between the upper border of the arch of the cricoid cartilage and the muscular process of the arytenoid cartilage.
+f.pt Aduz as pregas vocais e fecha a rima da glote.
+f.en Adducts the vocal folds and closes the glottis.
+n.pt Nervo laríngeo recorrente.
+n.en Recurrent laryngeal nerve.
+r innervated-by: recurrent-laryngeal-nerve | attached-to: cricoid-cartilage, arytenoid-cartilage
+s SP:NBK545231; SP:NBK545265; GR:1082-1084
+k adduct
+
+@ thyro-arytenoid-m
+d.pt Músculo largo e fino, paralelo e lateral à prega vocal, da cartilagem tireóidea à aritenóidea. Suas fibras mais internas formam o músculo vocal.
+d.en Broad, thin muscle, parallel with and lateral to the vocal fold, from the thyroid to the arytenoid cartilage. Its deeper fibres form the vocalis.
+f.pt Relaxa e encurta as pregas vocais e auxilia sua adução.
+f.en Relaxes and shortens the vocal folds and assists their adduction.
+n.pt Nervo laríngeo recorrente.
+n.en Recurrent laryngeal nerve.
+r innervated-by: recurrent-laryngeal-nerve | attached-to: thyroid-cartilage, arytenoid-cartilage | lateral: thyroid-cartilage
+s SP:NBK545231; SP:NBK545265; GR:1083-1084
+k vocalis
+
+@ superior-rectus-m
+d.pt Músculo reto da parte superior da órbita, sob o levantador da pálpebra superior.
+d.en Rectus muscle of the upper part of the orbit, beneath the levator palpebrae superioris.
+f.pt Eleva o olho; também o aduz e o roda medialmente.
+f.en Elevates the eye; also adducts it and rotates it medially.
+o.pt Anel tendíneo comum.
+o.en Common tendinous ring.
+i.pt Face superior do bulbo do olho.
+i.en Superior surface of the eyeball.
+n.pt Ramo superior do nervo oculomotor.
+n.en Superior division of the oculomotor nerve.
+r innervated-by: oculomotor-n | superior: levator-palpebrae-superioris | inferior: eyeball, optic-n
+s SP:NBK526067; SP:NBK519565; OS:11.3; GR:1022-1024
+k annulus
+
+@ inferior-rectus-m
+d.pt Músculo reto da parte inferior da órbita, acima do assoalho orbital.
+d.en Rectus muscle of the lower part of the orbit, above the orbital floor.
+f.pt Abaixa o olho; também o aduz e o roda lateralmente.
+f.en Depresses the eye; also adducts it and rotates it laterally.
+o.pt Anel tendíneo comum.
+o.en Common tendinous ring.
+i.pt Face inferior do bulbo do olho.
+i.en Inferior surface of the eyeball.
+n.pt Ramo inferior do nervo oculomotor.
+n.en Inferior division of the oculomotor nerve.
+c.pt Como fica junto ao assoalho da órbita, pode ser atingido ou encarcerado nas fraturas do assoalho.
+c.en As it lies near the orbital floor, it may be involved or entrapped in fractures of the floor.
+r innervated-by: oculomotor-n | superior: eyeball | inferior: inferior-oblique-m
+s SP:NBK518978; SP:NBK519565; OS:11.3; GR:1022-1024
+k orbital floor fractures; entrapment
+
+@ medial-rectus-m
+d.pt Músculo reto do lado medial do olho. É o reto que se insere mais perto do limbo da córnea, a 5,5 mm.
+d.en Rectus muscle of the medial side of the eye. It is the rectus that inserts closest to the limbus, at 5.5 mm.
+f.pt Aduz o olho.
+f.en Adducts the eye.
+o.pt Anel tendíneo comum.
+o.en Common tendinous ring.
+i.pt Face medial do bulbo do olho.
+i.en Medial surface of the eyeball.
+n.pt Ramo inferior do nervo oculomotor.
+n.en Inferior division of the oculomotor nerve.
+r innervated-by: oculomotor-n | lateral: eyeball, optic-n | superior: superior-oblique-m
+s SP:NBK519026; SP:NBK519565; OS:11.3; GR:1022-1024
+k limbus
+
+@ lateral-rectus-m
+d.pt Músculo reto da parede lateral da órbita, com origem em duas cabeças. O nervo oculomotor, o nasociliar e o abducente passam entre elas.
+d.en Rectus muscle of the lateral wall of the orbit, arising by two heads. The oculomotor, nasociliary and abducens nerves pass between them.
+f.pt Abduz o olho.
+f.en Abducts the eye.
+o.pt Anel tendíneo comum.
+o.en Common tendinous ring.
+i.pt Face lateral do bulbo do olho.
+i.en Lateral surface of the eyeball.
+n.pt Nervo abducente.
+n.en Abducens nerve.
+c.pt A paralisia do nervo abducente impede a abdução do olho e o desvia para o lado medial.
+c.en Palsy of the abducens nerve prevents abduction of the eye and turns it medially.
+r innervated-by: abducens-n | medial: eyeball, optic-n
+s SP:NBK539721; SP:NBK519565; SP:NBK430711; OS:11.3; GR:1022-1024
+k esotropia
+
+@ superior-oblique-m
+d.pt Músculo fusiforme da parte superior e medial da órbita. O tendão passa pela tróclea, muda de direção e segue sob o reto superior até o bulbo do olho.
+d.en Fusiform muscle at the upper and medial side of the orbit. Its tendon passes through the trochlea, changes direction and runs beneath the superior rectus to the eyeball.
+f.pt Roda o olho medialmente, abaixa-o e o abduz.
+f.en Rotates the eye medially, depresses it and abducts it.
+o.pt Esfenoide, acima e medialmente ao canal óptico.
+o.en Sphenoid bone, above and medial to the optic canal.
+i.pt Parte posterior e lateral do bulbo do olho.
+i.en Posterior and lateral part of the eyeball.
+n.pt Nervo troclear.
+n.en Trochlear nerve.
+c.pt A paralisia do nervo troclear causa visão dupla vertical, pior ao olhar para baixo.
+c.en Trochlear nerve palsy causes vertical double vision, worse on looking down.
+r innervated-by: trochlear-n | attached-to: sphenoid-bone | adjacent: superior-rectus-m
+s SP:NBK537152; SP:NBK519565; SP:NBK537244; GR:1022-1024
+k vertical diplopia
+
+@ inferior-oblique-m
+d.pt Músculo fino da parte anterior do assoalho da órbita. Ao contrário dos retos, não nasce no anel tendíneo comum. Passa entre o reto inferior e o assoalho.
+d.en Thin muscle at the front of the floor of the orbit. Unlike the recti, it does not arise from the common tendinous ring. It passes between the inferior rectus and the floor.
+f.pt Roda o olho lateralmente, eleva-o e o abduz.
+f.en Rotates the eye laterally, elevates it and abducts it.
+o.pt Face orbital da maxila.
+o.en Orbital surface of the maxilla.
+i.pt Parte posterior e lateral do bulbo do olho.
+i.en Posterior and lateral part of the eyeball.
+n.pt Ramo inferior do nervo oculomotor.
+n.en Inferior division of the oculomotor nerve.
+r innervated-by: oculomotor-n | attached-to: maxilla | superior: inferior-rectus-m
+s SP:NBK545253; SP:NBK519565; GR:1023-1024
+k floor
+
+@ levator-palpebrae-superioris
+d.pt Músculo triangular da parte superior da órbita, acima do reto superior. Termina em uma aponeurose larga na pálpebra superior.
+d.en Triangular muscle of the upper part of the orbit, above the superior rectus. It ends in a broad aponeurosis in the upper eyelid.
+f.pt Eleva a pálpebra superior.
+f.en Raises the upper eyelid.
+o.pt Asa menor do esfenoide, acima do canal óptico.
+o.en Lesser wing of the sphenoid, above the optic canal.
+i.pt Pele da pálpebra superior e tarso superior.
+i.en Skin of the upper eyelid and superior tarsus.
+n.pt Ramo superior do nervo oculomotor.
+n.en Superior division of the oculomotor nerve.
+c.pt Alterações do músculo ou da sua inervação causam queda da pálpebra (ptose).
+c.en Problems of the muscle or its innervation cause drooping of the upper eyelid (ptosis).
+r innervated-by: oculomotor-n | attached-to: sphenoid-bone | inferior: superior-rectus-m
+s SP:NBK536921; GR:1021-1022
+k ptosis

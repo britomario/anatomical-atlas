@@ -1,0 +1,545 @@
+@ vertebral-column
+d.pt Eixo ósseo do tronco: 7 vértebras cervicais, 12 torácicas e 5 lombares, o sacro e o cóccix. Os discos intervertebrais separam as vértebras, e o canal vertebral aloja a medula espinal.
+d.en Bony axis of the trunk: 7 cervical, 12 thoracic and 5 lumbar vertebrae, the sacrum and the coccyx. Intervertebral discs separate the vertebrae, and the vertebral canal houses the spinal cord.
+f.pt Sustenta a cabeça, o pescoço e o tronco, permite seus movimentos e protege a medula espinal.
+f.en Supports the head, the neck and the body, allows their movements and protects the spinal cord.
+v.pt O número de vértebras lombares pode variar, com fusão de L5 ao sacro ou separação de S1.
+v.en The number of lumbar vertebrae may vary, with fusion of L5 to the sacrum or separation of S1.
+r contains: cervical-vertebrae, thoracic-vertebrae, lumbar-vertebrae, sacrum, coccyx, spinal-cord | articulates-with: occipital-b, ribs, hip-b
+s OS:7.3; OS:7.1; SP:NBK525969; SP:NBK557616; SP:NBK459278; SP:NBK470583; SP:NBK551653
+k 33
+
+@ thoracic-skeleton
+d.pt Caixa formada pelas 12 vértebras torácicas, os 12 pares de costelas, as cartilagens costais e o esterno.
+d.en Cage formed by the 12 thoracic vertebrae, the 12 pairs of ribs, the costal cartilages and the sternum.
+f.pt Protege o coração e os pulmões.
+f.en Protects the heart and the lungs.
+r contains: thoracic-vertebrae, ribs, costal-cartilages, sternum | adjacent: heart, right-lung, left-lung
+s OS:7.4; OS:7.1
+k protect
+
+@ carpal-bones
+d.pt Oito ossos curtos do punho, em duas fileiras. Proximal, de lateral para medial: escafoide, semilunar, piramidal e pisiforme. Distal: trapézio, trapezoide, capitato e hamato.
+d.en Eight short bones of the wrist, in two rows. Proximal, from lateral to medial: scaphoid, lunate, triquetrum and pisiform. Distal: trapezium, trapezoid, capitate and hamate.
+f.pt Ligam o antebraço à mão e formam, na frente, o assoalho do túnel do carpo.
+f.en Connect the forearm to the hand and form, in front, the floor of the carpal tunnel.
+r contains: scaphoid-b, lunate-b, triquetrum-b, pisiform-b, trapezium-b, trapezoid-b, capitate-b, hamate-b | articulates-with: radius, metacarpal-bones
+s OS:8.2; SP:NBK535397; SP:NBK535382
+k eight; rows
+
+@ tarsal-bones
+d.pt Sete ossos da metade posterior do pé: tálus, calcâneo, navicular, cuboide e os cuneiformes medial, intermédio e lateral.
+d.en Seven bones of the posterior half of the foot: talus, calcaneus, navicular, cuboid and the medial, intermediate and lateral cuneiforms.
+f.pt Transmitem o peso da perna ao solo e participam dos arcos do pé.
+f.en Transmit body weight from the leg to the ground and take part in the arches of the foot.
+r contains: talus, calcaneus, navicular-b, cuboid-b, medial-cuneiform-b, intermediate-cuneiform-b, lateral-cuneiform-b | articulates-with: tibia, fibula, metatarsal-bones
+s OS:8.4; SP:NBK535397; SP:NBK587361
+k seven
+
+@ auditory-ossicles
+d.pt Três ossos pequenos da orelha média, em cadeia: martelo, bigorna e estribo. O martelo se prende à membrana timpânica, e o estribo à janela oval.
+d.en Three small bones of the middle ear, in a chain: malleus, incus and stapes. The malleus is attached to the tympanic membrane, and the stapes to the oval window.
+f.pt Transmitem as vibrações do tímpano à orelha interna.
+f.en Transmit the vibrations of the tympanic membrane to the inner ear.
+r contains: malleus, incus, stapes | attached-to: tympanic-membrane
+s OS:14.1; SP:NBK537359
+k oval window
+
+@ laryngeal-cartilages
+d.pt Esqueleto da laringe. São ímpares a tireóidea, a cricóidea e a epiglote; são pares as aritenóideas, as corniculadas e as cuneiformes.
+d.en Skeleton of the larynx. The thyroid, the cricoid and the epiglottis are unpaired; the arytenoid, corniculate and cuneiform cartilages are paired.
+f.pt Mantêm aberta a via aérea e dão inserção às pregas vocais e aos músculos da laringe.
+f.en Keep the airway open and give attachment to the vocal folds and to the laryngeal muscles.
+r contains: thyroid-cartilage, cricoid-cartilage, epiglottis, arytenoid-cartilage, corniculate-cartilage | superior: hyoid-b | inferior: trachea
+s SP:NBK538202; SP:NBK545265; OS:22.1
+k cuneiform; vocal
+
+@ rotator-cuff-ms
+d.pt Quatro músculos que vão da escápula ao úmero: supraespinal, infraespinal, redondo menor e subescapular. Seus tendões se fundem à cápsula do ombro.
+d.en Four muscles that run from the scapula to the humerus: supraspinatus, infraspinatus, teres minor and subscapularis. Their tendons fuse with the capsule of the shoulder.
+f.pt Estabilizam a cabeça do úmero na cavidade glenoidal e giram o braço.
+f.en Stabilise the head of the humerus in the glenoid cavity and rotate the arm.
+c.pt O tendão do supraespinal é o que mais se rompe.
+c.en The supraspinatus tendon is the one most commonly torn.
+r contains: supraspinatus-m, infraspinatus-m, teres-minor-m, subscapularis-m | attached-to: scapula, humerus
+s OS:11.5; OS:9.6; SP:NBK537148; SP:NBK441844; SP:NBK534836; SP:NBK580487
+k tear
+
+@ triceps-surae-m
+d.pt Conjunto do gastrocnêmio e do sóleo, na panturrilha. Os dois terminam no tendão do calcâneo.
+d.en The gastrocnemius and the soleus together, in the calf. Both end in the calcaneal tendon.
+f.pt Faz a flexão plantar do pé.
+f.en Plantar flexes the foot.
+c.pt A ruptura do tendão do calcâneo enfraquece a flexão plantar.
+c.en Rupture of the calcaneal tendon weakens plantar flexion.
+r contains: gastrocnemius-m, soleus-m, calcaneal-tendon | innervated-by: tibial-n | attached-to: calcaneus | supplied-by: posterior-tibial-a
+s SP:NBK459362; SP:NBK532946; SP:NBK499917
+k plantar flexion; rupture
+
+@ anterior-compartment-of-arm
+d.pt Contém o bíceps braquial, o braquial e o coracobraquial, separados dos músculos posteriores pelos septos intermusculares.
+d.en Contains the biceps brachii, the brachialis and the coracobrachialis, separated from the posterior muscles by the intermuscular septa.
+f.pt Seus músculos fletem o cotovelo e o braço; são inervados pelo nervo musculocutâneo.
+f.en Its muscles flex the elbow and the arm; they are supplied by the musculocutaneous nerve.
+r contains: biceps-brachii-m, brachialis-m, coracobrachialis-m | innervated-by: musculocutaneous-n | posterior: posterior-compartment-of-arm
+s OS:11.5; SP:NBK531473; SP:NBK534199; SP:NBK526110; SP:NBK551630; GR:442-444
+k musculocutaneous; intermuscular septa
+
+@ posterior-compartment-of-arm
+d.pt Contém o tríceps braquial, o nervo radial e a artéria braquial profunda.
+d.en Contains the triceps brachii, the radial nerve and the deep brachial artery.
+f.pt Estende o cotovelo.
+f.en Extends the elbow.
+r contains: triceps-brachii-m, radial-n, deep-brachial-a | innervated-by: radial-n | anterior: anterior-compartment-of-arm
+s OS:11.5; SP:NBK536996; SP:NBK534840; SP:NBK534805; SP:NBK526056; GR:444-445
+k radial nerve; elbow
+
+@ anterior-compartment-of-forearm
+d.pt Músculos flexores e pronadores, em camadas superficial e profunda. Os superficiais nascem no epicôndilo medial do úmero.
+d.en Flexor and pronator muscles, in superficial and deep layers. The superficial ones arise from the medial epicondyle of the humerus.
+f.pt Fletem o punho e os dedos e fazem a pronação. O nervo mediano inerva a maioria deles; o ulnar inerva o flexor ulnar do carpo e a metade medial do flexor profundo dos dedos.
+f.en Flex the wrist and the fingers and pronate the forearm. The median nerve supplies most of them; the ulnar nerve supplies the flexor carpi ulnaris and the medial half of the flexor digitorum profundus.
+r contains: pronator-teres-m, flexor-carpi-radialis-m, palmaris-longus-m, flexor-carpi-ulnaris-m, flexor-digitorum-superficialis-m, flexor-pollicis-longus-m, flexor-digitorum-profundus-m, pronator-quadratus-m | innervated-by: median-n, ulnar-n
+s OS:11.5; SP:NBK536975; SP:NBK448084; SP:NBK499892; SP:NBK526051; SP:NBK580564; SP:NBK526046
+k medial epicondyle
+
+@ posterior-compartment-of-forearm
+d.pt Músculos extensores e o supinador, em camadas superficial e profunda. Vários dos superficiais nascem no epicôndilo lateral do úmero.
+d.en Extensor muscles and the supinator, in superficial and deep layers. Several of the superficial ones arise from the lateral epicondyle of the humerus.
+f.pt Estendem o punho e os dedos. São inervados pelo nervo radial e seu ramo profundo.
+f.en Extend the wrist and the fingers. They are supplied by the radial nerve and its deep branch.
+r contains: extensor-digitorum-m, extensor-carpi-ulnaris-m, extensor-digiti-minimi-m, supinator, extensor-indicis-m, abductor-pollicis-longus-m, extensor-pollicis-longus-m, extensor-pollicis-brevis-m | innervated-by: radial-n, deep-branch-of-radial-n
+s OS:11.5; SP:NBK534840; SP:NBK532870; SP:NBK526056; SP:NBK534805
+k lateral epicondyle
+
+@ anterior-compartment-of-thigh
+d.pt Contém o quadríceps femoral e o sartório, com o nervo femoral e os vasos femorais.
+d.en Contains the quadriceps femoris and the sartorius, with the femoral nerve and vessels.
+f.pt Seus músculos fletem a coxa e estendem a perna.
+f.en Its muscles flex the thigh and extend the leg.
+r contains: quadriceps-femoris-m, sartorius-m | innervated-by: femoral-n | supplied-by: femoral-a | medial: medial-compartment-of-thigh
+s OS:11.6; SP:NBK544319; SP:NBK532304; SP:NBK556065; SP:NBK513334
+k extend
+
+@ medial-compartment-of-thigh
+d.pt Contém os adutores longo, curto e magno, o grácil, o pectíneo e o obturador externo.
+d.en Contains the adductors longus, brevis and magnus, the gracilis, the pectineus and the obturator externus.
+f.pt Faz a adução da coxa. A maioria dos músculos é inervada pelo nervo obturatório.
+f.en Adducts the thigh. Most of its muscles are supplied by the obturator nerve.
+r contains: adductor-longus, adductor-brevis, adductor-magnus, gracilis-m, pectineus-m, obturator-externus | innervated-by: obturator-n | supplied-by: obturator-a
+s SP:NBK544319; OS:11.6; SP:NBK532304; SP:NBK534842; SP:NBK551640
+k adduct
+
+@ posterior-compartment-of-thigh
+d.pt Contém os músculos isquiotibiais — bíceps femoral, semitendíneo e semimembranáceo — e o nervo isquiático.
+d.en Contains the hamstring muscles — biceps femoris, semitendinosus and semimembranosus — and the sciatic nerve.
+f.pt Seus músculos fletem a perna e estendem a coxa.
+f.en Its muscles flex the leg and extend the thigh.
+r contains: biceps-femoris-m, semitendinosus-m, semimembranosus-m, sciatic-n | innervated-by: sciatic-n | supplied-by: deep-femoral-a
+s OS:11.6; SP:NBK544319; SP:NBK546688; SP:NBK482431; SP:NBK532304
+k hamstring
+
+@ anterior-compartment-of-leg
+d.pt Contém o tibial anterior, o extensor longo do hálux, o extensor longo dos dedos e o fibular terceiro, com o nervo fibular profundo e a artéria tibial anterior.
+d.en Contains the tibialis anterior, the extensor hallucis longus, the extensor digitorum longus and the fibularis tertius, with the deep fibular nerve and the anterior tibial artery.
+f.pt Seus músculos fazem a flexão dorsal do pé.
+f.en Its muscles dorsiflex the foot.
+c.pt A perna é o local mais comum da síndrome compartimental.
+c.en The leg is the most common site of compartment syndrome.
+r contains: tibialis-anterior-m, extensor-hallucis-longus-m, extensor-digitorum-longus-m, fibularis-tertius-m, deep-fibular-n, anterior-tibial-a | innervated-by: deep-fibular-n | supplied-by: anterior-tibial-a | lateral: lateral-compartment-of-leg | posterior: interosseous-membrane-of-leg
+s SP:NBK544319; OS:11.6; SP:NBK526033; SP:NBK539725; GR:480-482
+k compartment syndrome
+
+@ lateral-compartment-of-leg
+d.pt Contém os músculos fibulares longo e curto e o nervo fibular superficial.
+d.en Contains the fibularis longus and brevis and the superficial fibular nerve.
+f.pt Seus músculos fazem a eversão do pé.
+f.en Its muscles evert the foot.
+r contains: fibularis-longus-m, fibularis-brevis-m, superficial-fibular-n | innervated-by: superficial-fibular-n | supplied-by: fibular-a | medial: fibula, anterior-compartment-of-leg
+s OS:11.6; SP:NBK546650; SP:NBK535427; SP:NBK544319; SP:NBK534793
+k eversion
+
+@ posterior-compartment-of-leg
+d.pt Tem uma parte superficial, com o gastrocnêmio, o sóleo e o plantar, e uma profunda, com o poplíteo, o tibial posterior e os flexores longos, junto ao nervo tibial e à artéria tibial posterior.
+d.en Has a superficial part, with the gastrocnemius, the soleus and the plantaris, and a deep part, with the popliteus, the tibialis posterior and the long flexors, beside the tibial nerve and the posterior tibial artery.
+f.pt Seus músculos fazem a flexão plantar do pé e fletem os dedos.
+f.en Its muscles plantar flex the foot and flex the toes.
+r contains: gastrocnemius-m, soleus-m, plantaris-m, popliteus-m, tibialis-posterior-m, flexor-digitorum-longus, flexor-hallucis-longus, tibial-n, posterior-tibial-a | innervated-by: tibial-n | supplied-by: posterior-tibial-a
+s OS:11.6; SP:NBK544319; SP:NBK537028; SP:NBK459362; SP:NBK526033; GR:482-486
+k plantar flexion
+
+@ extra-ocular-ms
+d.pt Seis músculos movem o olho: quatro retos e dois oblíquos. O levantador da pálpebra superior eleva a pálpebra. Os retos nascem do anel tendíneo comum, no fundo da órbita.
+d.en Six muscles move the eye: four recti and two obliques. The levator palpebrae superioris raises the eyelid. The recti arise from the common tendinous ring, at the back of the orbit.
+f.pt Movem o olho. O nervo abducente inerva o reto lateral, o troclear o oblíquo superior, e o oculomotor os demais.
+f.en Move the eye. The abducens nerve supplies the lateral rectus, the trochlear the superior oblique, and the oculomotor the others.
+r contains: superior-rectus-m, inferior-rectus-m, medial-rectus-m, lateral-rectus-m, superior-oblique-m, inferior-oblique-m, levator-palpebrae-superioris | innervated-by: oculomotor-n, trochlear-n, abducens-n | attached-to: eyeball
+s SP:NBK470534; SP:NBK482428; OS:11.3; OS:14.1; SP:NBK549919; GR:1021-1022
+k trochlear; abducens
+
+@ masticatory-ms
+d.pt Quatro músculos que movem a mandíbula: temporal, masseter, pterigóideo medial e pterigóideo lateral.
+d.en Four muscles that move the mandible: temporalis, masseter, medial pterygoid and lateral pterygoid.
+f.pt Os três primeiros fecham a boca; o pterigóideo lateral projeta a mandíbula. Todos são inervados pelo nervo mandibular.
+f.en The first three close the mouth; the lateral pterygoid protrudes the mandible. All are supplied by the mandibular nerve.
+r contains: temporalis-m, masseter, medial-pterygoid-m, lateral-pterygoid-m | innervated-by: mandibular-n | attached-to: mandible | supplied-by: maxillary-a
+s SP:NBK570625; SP:NBK573074; SP:NBK541027; SP:NBK538136; SP:NBK549799; SP:NBK539869; OS:11.3
+k protrusion; lateral pterygoid
+
+@ facial-ms
+d.pt Músculos finos, próximos à pele, ao redor da boca, do nariz, das pálpebras e da fronte.
+d.en Thin muscles, close to the skin, around the mouth, the nose, the eyelids and the forehead.
+f.pt Movem a pele da face na expressão. Todos são inervados pelo nervo facial.
+f.en Move the skin of the face in expression. All are supplied by the facial nerve.
+c.pt A lesão do nervo facial paralisa estes músculos.
+c.en Injury to the facial nerve paralyses these muscles.
+r contains: orbicularis-oculi-m, orbicularis-oris-m, zygomaticus-major-m, bucinator, platysma, frontalis-m | innervated-by: facial-n | supplied-by: facial-a
+s SP:NBK493209; OS:11.3; SP:NBK546678; GR:378-385
+k expression; paralysis
+
+@ suprahyoid-ms
+d.pt Quatro músculos acima do hioide: digástrico, estilo-hióideo, milo-hióideo e gênio-hióideo.
+d.en Four muscles above the hyoid bone: digastric, stylohyoid, mylohyoid and geniohyoid.
+f.pt Elevam o hioide e a laringe na deglutição e ajudam a abrir a boca.
+f.en Raise the hyoid bone and the larynx in swallowing and help to open the mouth.
+r contains: digastric-m, stylohyoid-m, mylohyoid-m, geniohyoid-m | inferior: hyoid-b, infrahyoid-ms | attached-to: hyoid-b, mandible
+s SP:NBK541063; SP:NBK545265; OS:11.3; SP:NBK459258
+k digastric; swallow
+
+@ infrahyoid-ms
+d.pt Quatro músculos em fita, entre o hioide, a laringe e o esterno: esterno-hióideo, omo-hióideo, esternotireóideo e tíreo-hióideo. Cobrem a glândula tireoide.
+d.en Four strap muscles, between the hyoid bone, the larynx and the sternum: sternohyoid, omohyoid, sternothyroid and thyrohyoid. They cover the thyroid gland.
+f.pt Abaixam o hioide e a laringe. A alça cervical inerva todos, exceto o tíreo-hióideo, que recebe fibras de C1.
+f.en Depress the hyoid bone and the larynx. The ansa cervicalis supplies all but the thyrohyoid, which receives fibres from C1.
+r contains: sternohyoid-m, omohyoid-m, sternothyroid-m, thyrohyoid-m | posterior: thyroid-gland, trachea | superior: hyoid-b | innervated-by: ansa-cervicalis
+s SP:NBK541063; SP:NBK538136; SP:NBK545265; OS:11.3; SP:NBK470452
+k strap
+
+@ laryngeal-ms
+d.pt Pequenos músculos que unem as cartilagens da laringe entre si.
+d.en Small muscles that join the laryngeal cartilages to one another.
+f.pt Abrem, fecham e tensionam as pregas vocais. O cricoaritenóideo posterior é o único que as abre.
+f.en Open, close and tense the vocal folds. The posterior crico-arytenoid is the only one that opens them.
+c.pt O nervo laríngeo recorrente inerva todos, exceto o cricotireóideo; sua lesão paralisa a prega vocal.
+c.en The recurrent laryngeal nerve supplies all but the cricothyroid; its injury paralyses the vocal fold.
+r contains: cricothyroid-m, posterior-crico-arytenoid-m, lateral-crico-arytenoid-m, transverse-arytenoid-m | innervated-by: recurrent-laryngeal-nerve | attached-to: laryngeal-cartilages
+s SP:NBK545265; SP:NBK557742; SP:NBK538202; SP:NBK538307; SP:NBK470179
+k only; cricothyroid
+
+@ pharyngeal-ms
+d.pt Três constritores circulares, um sobre o outro, e três levantadores longitudinais.
+d.en Three circular constrictors, one overlapping the other, and three longitudinal elevators.
+f.pt Os constritores empurram o alimento para o esôfago; os outros elevam a faringe na deglutição.
+f.en The constrictors push food into the oesophagus; the others raise the pharynx in swallowing.
+r contains: superior-pharyngeal-constrictor, middle-pharyngeal-constrictor, inferior-pharyngeal-constrictor, stylopharyngeus-m, palatopharyngeus-m | innervated-by: vagus-n, glossopharyngeal-n | continues-as: oesophagus
+s SP:NBK538296; SP:NBK557817; SP:NBK549913; SP:NBK544271; GR:1142-1144; OS:23.3
+k longitudinal
+
+@ pelvic-diaphragm
+d.pt Assoalho muscular da pelve, do púbis ao cóccix, formado pelo levantador do ânus e pelo isquiococcígeo.
+d.en Muscular floor of the pelvis, from the pubis to the coccyx, formed by the levator ani and the ischiococcygeus.
+f.pt Sustenta os órgãos da pelve e ajuda na continência.
+f.en Supports the pelvic organs and helps to maintain continence.
+c.pt Seu enfraquecimento favorece o prolapso dos órgãos pélvicos.
+c.en Its weakness favours prolapse of the pelvic organs.
+r contains: levator-ani | attached-to: hip-b, coccyx | adjacent: rectum, urethra
+s OS:11.4; SP:NBK482200; SP:NBK538272; SP:NBK556078
+k prolapse; continence
+
+@ transversospinal-ms
+d.pt Músculos profundos do dorso, sob o eretor da espinha: semiespinais, multífidos e rotadores. Vão dos processos transversos aos processos espinhosos de vértebras acima.
+d.en Deep muscles of the back, beneath the erector spinae: semispinales, multifidus and rotatores. They run from the transverse processes to the spinous processes of vertebrae above.
+f.pt Estendem e giram a coluna e estabilizam as vértebras.
+f.en Extend and rotate the vertebral column and stabilise the vertebrae.
+r contains: multifidus-ms | posterior: erector-spinae | attached-to: vertebral-column
+s OS:11.3; SP:NBK539746; SP:NBK537074; GR:400-401
+k rotation; rotatores
+
+@ flexor-hallucis-brevis
+d.pt Músculo da planta com duas cabeças, medial e lateral. Os tendões se inserem dos dois lados da base do hálux, cada um com um osso sesamoide.
+d.en Muscle of the sole with two heads, medial and lateral. The tendons insert on both sides of the base of the great toe, each with a sesamoid bone.
+f.pt Flete a falange proximal do hálux.
+f.en Flexes the proximal phalanx of the great toe.
+o.pt Cuboide e cuneiforme lateral.
+o.en Cuboid and lateral cuneiform.
+i.pt Os dois lados da base da falange proximal do hálux.
+i.en Both sides of the base of the proximal phalanx of the great toe.
+n.pt Nervo plantar medial.
+n.en Medial plantar nerve.
+a.pt Flexão do hálux na articulação metatarsofalângica.
+a.en Flexion of the great toe at the metatarsophalangeal joint.
+r innervated-by: medial-plantar-n | attached-to: cuboid-b, lateral-cuneiform-b, sesamoid-bones-of-foot | medial: abductor-hallucis-m | superior: first-metatarsal-b
+s GR:494; SP:NBK537292; SP:NBK539705; SP:NBK537028; SP:NBK544319; SP:NBK578171
+k sesamoid
+
+@ levatores-costarum
+d.pt Doze pequenos músculos de cada lado, dos processos transversos de C7 a T11 à costela logo abaixo.
+d.en Twelve small muscles on each side, from the transverse processes of C7 to T11 to the rib immediately below.
+f.pt Elevam as costelas.
+f.en Raise the ribs.
+o.pt Processos transversos de C7 a T11.
+o.en Transverse processes of C7 to T11.
+i.pt Costela abaixo, entre o tubérculo e o ângulo.
+i.en Rib below, between the tubercle and the angle.
+r attached-to: ribs, thoracic-vertebrae
+s GR:403-405; SP:NBK538321
+k twelve
+
+@ small-intestine
+d.pt Tubo entre o piloro e o ceco, em três partes: duodeno, jejuno e íleo. O jejuno e o íleo pendem do mesentério; o duodeno é, na maior parte, retroperitoneal.
+d.en Tube between the pylorus and the caecum, in three parts: duodenum, jejunum and ileum. The jejunum and the ileum hang from the mesentery; the duodenum is mostly retroperitoneal.
+f.pt Faz a maior parte da digestão e da absorção.
+f.en Carries out most of digestion and absorption.
+r contains: duodenum, jejunum, ileum | continues-as: caecum | supplied-by: superior-mesenteric-a | drains-to: superior-mesenteric-v | innervated-by: vagus-n
+s OS:23.5; OS:23.1; SP:NBK459366; SP:NBK482390; OS:20.5
+k absorption; retroperitoneal
+
+@ large-intestine
+d.pt Parte final do tubo digestório, do íleo ao ânus: ceco, colo, reto e canal anal. Emoldura as alças do intestino delgado.
+d.en Final part of the digestive tract, from the ileum to the anus: caecum, colon, rectum and anal canal. It frames the coils of the small intestine.
+f.pt Absorve água e forma, armazena e elimina as fezes.
+f.en Absorbs water and forms, stores and eliminates the faeces.
+r contains: caecum, vermiform-appendix, colon, rectum, anal-canal | supplied-by: superior-mesenteric-a, inferior-mesenteric-a | adjacent: small-intestine
+s OS:23.5; SP:NBK470577; OS:20.5
+k water; frames
+
+@ colon
+d.pt Parte do intestino grosso entre o ceco e o reto: ascendente, transverso, descendente e sigmoide. As tênias, as saculações e os apêndices omentais o distinguem do intestino delgado.
+d.en Part of the large intestine between the caecum and the rectum: ascending, transverse, descending and sigmoid. The taeniae, the haustra and the omental appendices distinguish it from the small intestine.
+f.pt Absorve água e eletrólitos e conduz as fezes.
+f.en Absorbs water and electrolytes and conveys the faeces.
+c.pt A rede colateral em torno da flexura esquerda (ponto de Griffith) é contínua em menos de 50% das pessoas, o que favorece a isquemia.
+c.en The collateral network around the left flexure (Griffith point) is fully continuous in less than 50% of people, which favours ischaemia.
+r contains: ascending-colon, transverse-colon, descending-colon, sigmoid-colon | supplied-by: superior-mesenteric-a, inferior-mesenteric-a | continues-as: rectum | adjacent: marginal-a
+s OS:23.5; SP:NBK470577; SP:NBK482156; SP:NBK519560
+k haustra; Griffith
+
+@ taeniae-coli
+d.pt Três faixas longitudinais de músculo liso do colo. Convergem na base do apêndice vermiforme.
+d.en Three longitudinal bands of smooth muscle of the colon. They converge at the base of the vermiform appendix.
+f.pt Seu tônus encurta o colo e forma as saculações.
+f.en Their tone gathers the colon into the haustra.
+c.pt Servem de guia para localizar o apêndice na apendicectomia.
+c.en They serve as a landmark for finding the appendix in appendectomy.
+r adjacent: colon, caecum, vermiform-appendix
+s OS:23.5; SP:NBK459205; SP:NBK470577; SP:NBK544262
+k landmark; three
+
+@ salivary-glands
+d.pt Três pares de glândulas maiores: parótida, submandibular e sublingual. Há também muitas glândulas menores na mucosa da boca.
+d.en Three pairs of major glands: parotid, submandibular and sublingual. There are also many minor glands in the mucosa of the mouth.
+f.pt Produzem a saliva, que umedece o alimento e inicia a digestão do amido.
+f.en Produce saliva, which moistens food and begins the digestion of starch.
+r contains: parotid-gland, submandibular-gland, sublingual-gland | innervated-by: facial-n, glossopharyngeal-n
+s OS:23.3; SP:NBK538325; OS:15.1
+k minor; starch
+
+@ extrahepatic-bile-ducts
+d.pt Ductos hepáticos direito e esquerdo, que formam o ducto hepático comum. Este se une ao ducto cístico para formar o ducto colédoco.
+d.en Right and left hepatic ducts, which form the common hepatic duct. The latter joins the cystic duct to form the bile duct.
+f.pt Levam a bile do fígado à vesícula biliar e ao duodeno.
+f.en Carry bile from the liver to the gallbladder and the duodenum.
+v.pt O trajeto e a união dos ductos variam com frequência.
+v.en The course and the union of the ducts vary often.
+r adjacent: liver, gallbladder, proper-hepatic-a, hepatic-portal-v | drains-to: duodenum
+s SP:NBK459246; OS:23.6; SP:NBK459288
+k common hepatic duct; configurations
+
+@ lungs
+d.pt Dois órgãos esponjosos, um de cada lado do mediastino, cobertos pela pleura. O direito tem três lobos; o esquerdo, dois.
+d.en Two spongy organs, one on each side of the mediastinum, covered by the pleura. The right has three lobes; the left, two.
+f.pt Fazem as trocas gasosas entre o ar e o sangue.
+f.en Exchange gases between the air and the blood.
+r contains: right-lung, left-lung | medial: heart | inferior: diaphragm | supplied-by: right-pulmonary-a, left-pulmonary-a | adjacent: pleura
+s OS:22.2; OS:22.1; SP:NBK470197
+k three lobes; pleura
+
+@ tracheobronchial-tree
+d.pt Traqueia, brônquios principais, lobares — três à direita e dois à esquerda — e segmentares, e seus ramos.
+d.en Trachea, main bronchi, lobar bronchi — three on the right and two on the left — segmental bronchi, and their branches.
+f.pt Conduz o ar até os alvéolos e retém partículas no muco.
+f.en Conducts air to the alveoli and traps particles in mucus.
+r contains: trachea, right-main-bronchus, left-main-bronchus | continues-as: right-lung, left-lung | superior: larynx
+s SP:NBK459258; OS:22.1; SP:NBK556044; SP:NBK544339
+k lobar
+
+@ parathyroid-glands
+d.pt Em geral quatro glândulas pequenas, duas superiores e duas inferiores, na face posterior da tireoide.
+d.en Usually four small glands, two superior and two inferior, on the back of the thyroid gland.
+f.pt Produzem o paratormônio, que eleva o cálcio no sangue.
+f.en Produce parathyroid hormone, which raises blood calcium.
+v.pt Há glândulas extras em até 13% das pessoas, e uma ou mais podem estar no mediastino.
+v.en There are extra glands in up to 13% of people, and one or more may lie in the mediastinum.
+c.pt A tireoidectomia segura depende de identificá-las e preservá-las.
+c.en A safe thyroidectomy depends on identifying and preserving them.
+r anterior: thyroid-gland | supplied-by: inferior-thyroid-a
+s SP:NBK537203; OS:17.5; SP:NBK540972; SP:NBK470452
+k supernumerary; calcium
+
+@ lymph-nodes
+d.pt Órgãos pequenos, em forma de feijão, no trajeto dos vasos linfáticos. São cerca de 500 a 600, reunidos sobretudo no pescoço, nas axilas, no tórax, no abdome e nas virilhas.
+d.en Small, bean-shaped organs along the lymphatic vessels. There are about 500 to 600, grouped mainly in the neck, the armpits, the chest, the abdomen and the groin.
+f.pt Filtram a linfa e iniciam respostas imunes.
+f.en Filter the lymph and start immune responses.
+r contains: axillary-nodes, inguinal-nodes
+s OS:21.1; SP:NBK513247
+k 500–600; bean
+
+@ meninges
+d.pt Três membranas em torno do encéfalo e da medula espinal. De fora para dentro: dura-máter, aracnoide-máter e pia-máter. O líquido cerebrospinal ocupa o espaço entre as duas últimas.
+d.en Three membranes around the brain and the spinal cord. From outside in: dura mater, arachnoid mater and pia mater. Cerebrospinal fluid fills the space between the last two.
+f.pt Protegem e sustentam o sistema nervoso central.
+f.en Protect and support the central nervous system.
+c.pt A meningite é a inflamação das meninges.
+c.en Meningitis is inflammation of the meninges.
+r contains: brain, spinal-cord
+s OS:13.3; OS:4.6; SP:NBK539882
+k meningitis; subarachnoid
+
+@ dural-venous-sinuses
+d.pt Canais venosos entre camadas da dura-máter. O sagital superior e o reto se unem na confluência dos seios e continuam pelos transversos e sigmóideos até as veias jugulares internas.
+d.en Venous channels between layers of the dura mater. The superior sagittal and the straight sinuses meet at the confluence of sinuses and continue through the transverse and sigmoid sinuses to the internal jugular veins.
+f.pt Drenam o sangue do encéfalo e recebem o líquido cerebrospinal.
+f.en Drain blood from the brain and receive cerebrospinal fluid.
+r drains-to: internal-jugular-v | contains: superior-sagittal-sinus, transverse-sinus, sigmoid-sinus, straight-sinus | adjacent: brain
+s OS:13.3; OS:20.5; SP:NBK482257; SP:NBK459244; SP:NBK538156
+k confluence
+
+@ cranial-ns
+d.pt Doze pares de nervos ligados ao encéfalo, numerados de I a XII. Quase todos servem a cabeça e o pescoço; o vago chega ao tórax e ao abdome.
+d.en Twelve pairs of nerves connected to the brain, numbered from I to XII. Almost all serve the head and neck; the vagus reaches the thorax and the abdomen.
+f.pt São sensitivos, motores ou mistos, e quatro têm fibras parassimpáticas.
+f.en They are sensory, motor or mixed, and four carry parasympathetic fibres.
+r contains: olfactory-n, optic-n, oculomotor-n, trochlear-n, trigeminal-n, abducens-n, facial-n, vestibulocochlear-n, glossopharyngeal-n, vagus-n, accessory-n, hypoglossal-n | adjacent: brain
+s OS:13.4; OS:15.1; SP:NBK544297; SP:NBK470353; SP:NBK537171
+k twelve; vagus
+
+@ diencephalon
+d.pt Parte central do encéfalo, entre os hemisférios cerebrais e o mesencéfalo, em torno do terceiro ventrículo. Inclui o tálamo, o hipotálamo, o epitálamo e o subtálamo.
+d.en Central part of the brain, between the cerebral hemispheres and the midbrain, around the third ventricle. It includes the thalamus, the hypothalamus, the epithalamus and the subthalamus.
+f.pt Liga o cérebro ao restante do sistema nervoso.
+f.en Connects the cerebrum with the rest of the nervous system.
+r contains: thalamus, hypothalamus, pineal-gland | inferior: midbrain | adjacent: third-ventricle
+s OS:13.2; OS:13.1; OS:13.3
+k epithalamus
+
+@ corpus-striatum
+d.pt Núcleos da base do cérebro: o caudado e o lentiforme, este dividido em putame e globo pálido.
+d.en Basal nuclei of the cerebrum: the caudate and the lentiform, the latter divided into putamen and globus pallidus.
+f.pt Participa do controle do movimento.
+f.en Takes part in the control of movement.
+r contains: caudate-nucleus, putamen | medial: thalamus
+s SP:NBK537141; OS:13.2
+k movement
+
+@ autonomic-division-of-peripheral-nervous-system
+d.pt Parte do sistema nervoso periférico que serve o coração, os vasos, as glândulas e os órgãos internos. Tem as divisões simpática (toracolombar) e parassimpática (craniossacral).
+d.en Part of the peripheral nervous system that serves the heart, the vessels, the glands and the internal organs. It has sympathetic (thoracolumbar) and parasympathetic (craniosacral) divisions.
+f.pt Regula funções involuntárias.
+f.en Regulates involuntary functions.
+r contains: sympathetic-trunk, vagus-n
+s OS:15.1; OS:12.1; OS:13.4; SP:NBK563206
+k thoracolumbar; craniosacral; involuntary
+
+@ central-nervous-system
+d.pt Encéfalo e medula espinal, dentro do crânio e do canal vertebral, envolvidos pelas meninges.
+d.en Brain and spinal cord, within the skull and the vertebral canal, enclosed by the meninges.
+f.pt Integra a informação sensitiva e comanda as respostas.
+f.en Integrates sensory information and directs the responses.
+r contains: brain, spinal-cord, meninges
+s OS:12.1; OS:13.3; OS:7.3
+k integration
+
+@ peripheral-nervous-system
+d.pt Todo o tecido nervoso fora do encéfalo e da medula espinal: nervos cranianos, nervos espinais, plexos e gânglios.
+d.en All nervous tissue outside the brain and the spinal cord: cranial nerves, spinal nerves, plexuses and ganglia.
+f.pt Liga o sistema nervoso central ao resto do corpo.
+f.en Connects the central nervous system to the rest of the body.
+r contains: cranial-ns, spinal-ns, autonomic-division-of-peripheral-nervous-system
+s OS:12.1; OS:13.4
+k ganglia
+
+@ ear
+d.pt Órgão da audição e do equilíbrio, em três partes: externa, até a membrana timpânica; média, com os ossículos; e interna, com a cóclea, o vestíbulo e os canais semicirculares.
+d.en Organ of hearing and balance, in three parts: external, as far as the tympanic membrane; middle, with the ossicles; and inner, with the cochlea, the vestibule and the semicircular canals.
+f.pt Converte o som e os movimentos da cabeça em sinais nervosos.
+f.en Converts sound and head movements into nerve signals.
+r contains: auditory-ossicles, tympanic-membrane | innervated-by: vestibulocochlear-n | adjacent: temporal-b
+s OS:14.1; SP:NBK537359; GR:1044-1046
+k equilibrium; cochlea
+
+@ lacrimal-apparatus
+d.pt A glândula lacrimal, na parte superior e lateral da órbita, e as vias que drenam a lágrima: canalículos, saco lacrimal e ducto lacrimonasal.
+d.en The lacrimal gland, in the upper lateral part of the orbit, and the passages that drain the tears: canaliculi, lacrimal sac and nasolacrimal duct.
+f.pt Produz a lágrima, que lubrifica e protege o olho, e a leva ao nariz.
+f.en Produces the tears, which lubricate and protect the eye, and drains them into the nose.
+r contains: lacrimal-gland, lacrimal-sac, nasolacrimal-duct | adjacent: eyeball, lacrimal-b
+s SP:NBK482428; OS:14.1; GR:1028-1029; SP:NBK532914
+k nasolacrimal
+
+@ cardiac-vs
+d.pt Veias do próprio coração. A maioria — magna, média e parva — termina no seio coronário; as anteriores se abrem direto no átrio direito.
+d.en Veins of the heart itself. Most — great, middle and small — end in the coronary sinus; the anterior ones open directly into the right atrium.
+f.pt Drenam o sangue do miocárdio.
+f.en Drain blood from the myocardium.
+r contains: great-cardiac-v, coronary-sinus | drains-to: right-atrium | adjacent: heart
+s OS:19.1; SP:NBK549786; SP:NBK545203; GR:642-643
+k coronary sinus
+
+@ intertarsal-joints
+d.pt Articulações entre os ossos do tarso: subtalar, talocalcaneonavicular, calcaneocubóidea e as dos cuneiformes. São reforçadas por ligamentos dorsais, plantares e interósseos.
+d.en Joints between the tarsal bones: subtalar, talocalcaneonavicular, calcaneocuboid and those of the cuneiforms. They are strengthened by dorsal, plantar and interosseous ligaments.
+f.pt Permitem a inversão e a eversão do pé.
+f.en Allow inversion and eversion of the foot.
+r contains: tarsal-bones | superior: ankle-j | adjacent: tarsometatarsal-joints
+s SP:NBK536941; OS:9.6; GR:352-357
+k eversion; subtalar
+
+@ tarsometatarsal-joints
+d.pt Articulações do cuboide e dos três cuneiformes com as bases dos cinco metatarsais (articulação de Lisfranc).
+d.en Joints of the cuboid and the three cuneiforms with the bases of the five metatarsal bones (Lisfranc joint).
+f.pt Permitem pequenos deslizamentos entre o mediopé e o antepé.
+f.en Allow slight gliding between the midfoot and the forefoot.
+c.pt A fratura-luxação de Lisfranc ocorre nesta linha.
+c.en The Lisfranc fracture-dislocation occurs along this line.
+r articulates-with: cuboid-b, medial-cuneiform-b, intermediate-cuneiform-b, lateral-cuneiform-b, metatarsal-bones | adjacent: intertarsal-joints
+s SP:NBK546698; SP:NBK536941; GR:358-359
+k Lisfranc; gliding
+
+@ metacarpophalangeal-joints
+d.pt Articulações elipsóideas entre as cabeças dos metacarpais e as bases das falanges proximais. Têm um ligamento palmar e dois colaterais.
+d.en Condyloid joints between the heads of the metacarpal bones and the bases of the proximal phalanges. They have a palmar and two collateral ligaments.
+f.pt Permitem flexão, extensão, abdução e adução dos dedos.
+f.en Allow flexion, extension, abduction and adduction of the fingers.
+r articulates-with: metacarpal-bones, phalanges-of-hand
+s OS:9.4; OS:8.2; GR:332-333; OS:9.1; SP:NBK538428
+k condyloid; collateral
+
+@ interphalangeal-joints-of-hand
+d.pt Articulações em gínglimo entre as falanges: uma proximal e uma distal nos dedos 2 a 5, uma só no polegar.
+d.en Hinge joints between the phalanges: a proximal and a distal one in fingers 2 to 5, a single one in the thumb.
+f.pt Permitem flexão e extensão.
+f.en Allow flexion and extension.
+r articulates-with: phalanges-of-hand | superior: metacarpophalangeal-joints
+s OS:9.4; OS:8.2; GR:333; SP:NBK538428
+k hinge
+
+@ metatarsophalangeal-joints
+d.pt Articulações elipsóideas entre as cabeças dos metatarsais e as bases das falanges proximais, com um ligamento plantar e dois colaterais.
+d.en Condyloid joints between the heads of the metatarsal bones and the bases of the proximal phalanges, with a plantar and two collateral ligaments.
+f.pt Permitem flexão, extensão, abdução e adução dos dedos do pé.
+f.en Allow flexion, extension, abduction and adduction of the toes.
+c.pt A gota acomete tipicamente a primeira, a mesma em que se forma o joanete.
+c.en Gout typically affects the first, the same one where a bunion forms.
+r articulates-with: metatarsal-bones, phalanges-of-foot
+s OS:8.4; SP:NBK536941; SP:NBK554438; GR:359
+k bunion; gout
+
+@ superior-tibiofibular-joint
+d.pt Articulação plana entre o côndilo lateral da tíbia e a cabeça da fíbula. O nervo fibular comum passa logo abaixo, em torno do colo da fíbula.
+d.en Plane joint between the lateral condyle of the tibia and the head of the fibula. The common fibular nerve passes just below it, round the neck of the fibula.
+f.pt Permite um leve movimento da fíbula sobre a tíbia.
+f.en Allows slight movement of the fibula on the tibia.
+r articulates-with: tibia, fibula | adjacent: common-fibular-n
+s GR:348; OS:8.4; SP:NBK570607; SP:NBK470591; SP:NBK532968
+k arthrodial

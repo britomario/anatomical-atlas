@@ -1,0 +1,114 @@
+[
+ {
+  "id": "rectum",
+  "text": {
+   "pt": "A malha chamada “cólon sigmoide” no modelo original é, na verdade, o reto com o canal anal: vai do nível de S3 até o esfíncter do ânus. Foi renomeada e dividida na borda superior da alça do músculo puborretal.",
+   "en": "The mesh called “sigmoid colon” in the original model is in fact the rectum with the anal canal: it runs from the level of S3 to the anal sphincter. It was renamed and divided at the upper edge of the puborectal sling."
+  }
+ },
+ {
+  "id": "sigmoid",
+  "text": {
+   "pt": "A malha do cólon descendente incluía o sigmoide. O limite foi traçado onde o intestino cruza o plano da abertura superior da pelve.",
+   "en": "The mesh of the descending colon included the sigmoid. The boundary was drawn where the bowel crosses the plane of the pelvic inlet."
+  }
+ },
+ {
+  "id": "caecum",
+  "text": {
+   "pt": "A malha do cólon ascendente incluía o ceco. O limite foi traçado logo acima da entrada do íleo.",
+   "en": "The mesh of the ascending colon included the caecum. The boundary was drawn just above the entry of the ileum."
+  }
+ },
+ {
+  "id": "ileum",
+  "text": {
+   "pt": "A malha do jejuno era todo o intestino delgado depois do duodeno. Foi dividida em dois quintos de jejuno e três quintos de íleo, limite convencional descrito em Gray (1918): não existe uma fronteira visível.",
+   "en": "The mesh of the jejunum was all of the small bowel after the duodenum. It was divided into two fifths of jejunum and three fifths of ileum, a conventional limit described in Gray (1918): there is no visible border."
+  }
+ },
+ {
+  "id": "tmj",
+  "text": {
+   "pt": "O ligamento lateral da articulação temporomandibular estava com os lados trocados.",
+   "en": "The lateral ligament of the temporomandibular joint had its sides swapped."
+  }
+ },
+ {
+  "id": "interosseous",
+  "text": {
+   "pt": "A artéria chamada “interóssea posterior” no modelo corre à frente da membrana interóssea, junto ao nervo interósseo anterior: foi renomeada como artéria interóssea anterior. A posterior aparece só em texto.",
+   "en": "The artery called “posterior interosseous” in the model runs in front of the interosseous membrane, beside the anterior interosseous nerve: it was renamed as the anterior interosseous artery. The posterior one appears as text only."
+  }
+ },
+ {
+  "id": "hierarchy",
+  "text": {
+   "pt": "A hierarquia original foi substituída pela da Terminologia Anatomica. Exemplos de erros corrigidos: a cúspide posterior da valva atrioventricular esquerda estava na valva direita, e o nervo subescapular superior estava no plexo lombar.",
+   "en": "The original hierarchy was replaced with that of Terminologia Anatomica. Examples of errors fixed: the posterior leaflet of the left atrioventricular valve was in the right valve, and the superior subscapular nerve was in the lumbar plexus."
+  }
+ },
+ {
+  "id": "cortex",
+  "text": {
+   "pt": "Parcelas do córtex cerebral sem termo oficial foram reunidas nos giros e lobos correspondentes. O mesmo vale para segmentos da artéria cerebral média.",
+   "en": "Parcels of the cerebral cortex without an official term were merged into the corresponding gyri and lobes. The same applies to segments of the middle cerebral artery."
+  }
+ },
+ {
+  "id": "female",
+  "text": {
+   "pt": "Útero, tubas uterinas e ovários vêm do Human Reference Atlas. Foram reduzidos a 88% e colocados acima da bexiga desta pelve, que é masculina: a posição é aproximada.",
+   "en": "Uterus, uterine tubes and ovaries come from the Human Reference Atlas. They were reduced to 88% and placed above the bladder of this pelvis, which is male: the position is approximate."
+  }
+ },
+ {
+  "id": "vagus",
+  "text": {
+   "pt": "No modelo, o nervo vago esquerdo termina no arco da aorta. O trajeto torácico inferior e os ramos gástricos existem só na malha do lado direito.",
+   "en": "In the model, the left vagus nerve ends at the aortic arch. The lower thoracic course and the gastric branches exist only in the mesh of the right side."
+  }
+ },
+ {
+  "id": "skin",
+  "text": {
+   "pt": "A pele original são placas separadas, com frestas e lados diferentes. Foi refeita como uma superfície contínua a partir das mesmas placas: o lado direito foi espelhado, as frestas foram fechadas e as bordas das pálpebras foram acrescentadas.",
+   "en": "The original skin is made of separate plates, with gaps and unequal sides. It was rebuilt as one continuous surface from the same plates: the right side was mirrored, the gaps were closed and the edges of the eyelids were added."
+  }
+ },
+ {
+  "id": "heart-interior",
+  "text": {
+   "pt": "As paredes do coração são cascas abertas no modelo original. Para a exploração interna, foram fechadas e divididas em peças maciças: as quatro câmaras, o septo interventricular e o interatrial. As cordas tendíneas foram separadas das cúspides, e o ramo marginal direito, da artéria coronária direita.",
+   "en": "The walls of the heart are open shells in the original model. For the internal exploration they were closed and divided into solid parts: the four chambers, the interventricular septum and the interatrial septum. The chordae tendineae were separated from the leaflets, and the right marginal branch from the right coronary artery."
+  }
+ },
+ {
+  "id": "brain-interior",
+  "text": {
+   "pt": "As peças do encéfalo são cascas separadas no modelo original, com vazios entre elas. Para a exploração interna, foram fechadas e divididas em sólidos que se tocam sem se sobrepor. O atlas completou o que faltava: a substância branca entre as peças, a do cerebelo, o córtex da ínsula e do polo temporal, a parte anterior do giro do cíngulo, o septo pelúcido junto ao plano mediano, a união entre os dois tálamos e o forame que liga cada ventrículo lateral ao terceiro.",
+   "en": "The pieces of the brain are separate shells in the original model, with voids between them. For the internal exploration they were closed and divided into solids that touch without overlapping. The atlas completed what was missing: the white matter between the pieces and that of the cerebellum, the cortex of the insula and of the temporal pole, the anterior part of the cingulate gyrus, the septum pellucidum near the median plane, the junction of the two thalami and the foramen that joins each lateral ventricle to the third."
+  }
+ },
+ {
+  "id": "internal-capsule",
+  "text": {
+   "pt": "A malha que o modelo chama de “Lentiform nucleus” é a cápsula interna: fica entre o núcleo caudado e o tálamo, de um lado, e o globo pálido e o putame, do outro, e desce até o pedúnculo cerebral. O atlas a mostra com o nome certo e a cor de substância branca. O núcleo lentiforme aparece pelas suas duas partes, o putame e o globo pálido.",
+   "en": "The mesh that the model calls “Lentiform nucleus” is the internal capsule: it lies between the caudate nucleus and the thalamus on one side and the globus pallidus and the putamen on the other, and descends to the cerebral peduncle. The atlas shows it under its right name and in the colour of white matter. The lentiform nucleus is shown by its two parts, the putamen and the globus pallidus."
+  }
+ },
+ {
+  "id": "leg-interior",
+  "text": {
+   "pt": "A exploração interna da perna usa as malhas do próprio modelo, do lado direito. Duas artérias estão fora do lugar na origem e foram deslocadas só ali, para a posição descrita pelas fontes: a tibial anterior, que desce por dentro do músculo tibial anterior, foi levada para a membrana interóssea e a tíbia; a fibular, que desce atrás do flexor longo do hálux, para junto da fíbula. Os três septos intermusculares, que são superfícies sem espessura, ganharam 1 mm. Onde duas malhas se atravessam, o corte mostra uma só, nesta ordem: osso, artéria, nervo, membrana ou septo, músculo; entre peças do mesmo tipo, a de menor volume.",
+   "en": "The internal exploration of the leg uses the meshes of the model itself, from the right side. Two arteries are out of place in the source and were moved only there, to the position described by the sources: the anterior tibial, which descends within the tibialis anterior, was taken to the interosseous membrane and the tibia; the fibular, which descends behind the flexor hallucis longus, to the side of the fibula. The three intermuscular septa, which are surfaces without thickness, were made 1 mm thick. Where two meshes run into each other, the section shows only one of them, in this order: bone, artery, nerve, membrane or septum, muscle; between pieces of the same kind, the one of smaller volume."
+  }
+ },
+ {
+  "id": "thigh-interior",
+  "text": {
+   "pt": "A exploração interna da coxa usa as malhas do próprio modelo, do lado direito. O que está fora do lugar na origem foi deslocado só ali, para a posição descrita pelas fontes: o nervo isquiático, que desce por dentro da cabeça longa do bíceps femoral, foi levado para a frente dela, sobre o adutor magno; os nervos femoral e safeno, que ficam do lado medial da artéria femoral no trígono femoral, para o lado lateral; as artérias perfurantes, que contornam o fêmur pela frente, para trás do osso, junto da linha áspera; e os dois septos intermusculares, que atravessam músculos, para o intervalo entre eles. A fáscia lata e os septos, que são superfícies sem espessura, ganharam 1 mm. Onde duas malhas se atravessam, vale a mesma ordem da perna.",
+   "en": "The internal exploration of the thigh uses the meshes of the model itself, from the right side. What is out of place in the source was moved only there, to the position described by the sources: the sciatic nerve, which descends within the long head of the biceps femoris, was taken to the front of it, on the adductor magnus; the femoral and saphenous nerves, which lie on the medial side of the femoral artery in the femoral triangle, to its lateral side; the perforating arteries, which go round the front of the femur, behind the bone, close to the linea aspera; and both intermuscular septa, which run through muscles, to the interval between them. The fascia lata and the septa, which are surfaces without thickness, were made 1 mm thick. Where two meshes run into each other, the order is that of the leg."
+  }
+ }
+]

@@ -1,0 +1,225 @@
+@ heart
+d.pt Órgão muscular oco, do tamanho de um punho, situado no mediastino, entre os pulmões, atrás do esterno. O ápice fica à esquerda do esterno. Tem quatro câmaras: dois átrios e dois ventrículos.
+d.en Hollow muscular organ, about the size of a fist, in the mediastinum, between the lungs, behind the sternum. Its apex lies to the left of the sternum. It has four chambers: two atria and two ventricles.
+f.pt Bombeia o sangue para os pulmões e para o resto do corpo.
+f.en Pumps blood to the lungs and to the rest of the body.
+c.pt O infarto do miocárdio resulta da falta de fluxo de sangue em uma artéria coronária.
+c.en Myocardial infarction results from a lack of blood flow in a coronary artery.
+r contains: right-atrium, right-ventricle, left-atrium, left-ventricle | anterior: sternum | lateral: right-lung, left-lung | adjacent: pericardium, diaphragm | supplied-by: left-coronary-a, right-coronary-a | drained-by: coronary-sinus | innervated-by: cardiac-plexus
+s SP:NBK470256; OS:19.1; OS:19.4; SP:NBK470522; SP:NBK482256; SP:NBK549786; GR:526
+k fist; myocardial infarction; four chambers
+
+@ right-atrium
+d.pt Câmara direita e superior do coração. Recebe as veias cavas e o seio coronário. No septo interatrial fica a fossa oval, resto do forame oval do feto.
+d.en Upper right chamber of the heart. It receives the venae cavae and the coronary sinus. The interatrial septum bears the fossa ovalis, a remnant of the foramen ovale of the fetus.
+f.pt Recebe o sangue pobre em oxigênio do corpo e o envia ao ventrículo direito.
+f.en Receives deoxygenated blood from the body and sends it to the right ventricle.
+v.pt O forame oval pode permanecer aberto (forame oval patente).
+v.en The foramen ovale may remain open (patent foramen ovale).
+r continues-as: right-ventricle | adjacent: right-atrioventricular-valve, superior-vena-cava, inferior-vena-cava, coronary-sinus, left-atrium
+s OS:19.1; SP:NBK538432; SP:NBK470256; SP:NBK545255; SP:NBK545203; GR:528-530
+k patent foramen ovale; fossa ovalis
+
+@ right-ventricle
+d.pt Câmara direita e inferior do coração, que forma a maior parte da face anterior. A parede é mais fina que a do ventrículo esquerdo.
+d.en Lower right chamber of the heart, which forms most of its anterior surface. Its wall is thinner than that of the left ventricle.
+f.pt Bombeia o sangue pobre em oxigênio para o tronco pulmonar.
+f.en Pumps deoxygenated blood into the pulmonary trunk.
+r continues-as: pulmonary-trunk | adjacent: right-atrioventricular-valve, pulmonary-valve, left-ventricle | anterior: sternum
+s OS:19.1; SP:NBK470256; GR:530-531
+k thinner
+
+@ left-atrium
+d.pt Câmara esquerda e superior do coração, a mais posterior. Recebe as quatro veias pulmonares.
+d.en Upper left chamber of the heart, the most posterior one. It receives the four pulmonary veins.
+f.pt Recebe o sangue oxigenado dos pulmões e o envia ao ventrículo esquerdo.
+f.en Receives oxygenated blood from the lungs and sends it to the left ventricle.
+c.pt Focos elétricos nas veias pulmonares, junto ao átrio, podem desencadear fibrilação atrial.
+c.en Ectopic electrical activity in the pulmonary veins, next to the atrium, may trigger atrial fibrillation.
+r continues-as: left-ventricle | adjacent: pulmonary-vs, left-atrioventricular-valve, right-atrium
+s OS:19.1; SP:NBK470256; SP:NBK545205; GR:532-533
+k atrial fibrillation
+
+@ left-ventricle
+d.pt Câmara esquerda e inferior do coração, que forma o ápice. A parede é bem mais espessa que a do ventrículo direito.
+d.en Lower left chamber of the heart, which forms the apex. Its wall is much thicker than that of the right ventricle.
+f.pt Bombeia o sangue oxigenado para a aorta e para todo o corpo.
+f.en Pumps oxygenated blood into the aorta and to the whole body.
+r continues-as: ascending-aorta | adjacent: left-atrioventricular-valve, aortic-valve, right-ventricle
+s OS:19.1; SP:NBK470256; GR:533-535
+k thicker; apex
+
+@ right-atrioventricular-valve
+d.pt Valva entre o átrio e o ventrículo direitos, também chamada tricúspide. Tem três cúspides, presas por cordas tendíneas aos músculos papilares.
+d.en Valve between the right atrium and the right ventricle, also called the tricuspid valve. It has three leaflets, attached by chordae tendineae to the papillary muscles.
+f.pt Impede que o sangue volte do ventrículo para o átrio.
+f.en Prevents blood from flowing back from the ventricle to the atrium.
+r adjacent: right-atrium, right-ventricle | attached-to: anterior-papillary-muscle-of-right-ventricle
+s OS:19.1; SP:NBK470256; GR:531-532
+k tricuspid
+
+@ left-atrioventricular-valve
+d.pt Valva entre o átrio e o ventrículo esquerdos, também chamada mitral ou bicúspide. Tem duas cúspides, anterior e posterior, presas por cordas tendíneas aos músculos papilares.
+d.en Valve between the left atrium and the left ventricle, also called the mitral or bicuspid valve. It has two leaflets, anterior and posterior, attached by chordae tendineae to the papillary muscles.
+f.pt Impede que o sangue volte do ventrículo para o átrio.
+f.en Prevents blood from flowing back from the ventricle to the atrium.
+c.pt No prolapso da valva mitral, uma ou mais cúspides se deslocam para dentro do átrio esquerdo.
+c.en In mitral valve prolapse, one or more leaflets are displaced into the left atrium.
+r adjacent: left-atrium, left-ventricle | attached-to: inferior-papillary-muscle-of-left-ventricle
+s SP:NBK549884; OS:19.1; GR:534
+k prolapse; bicuspid
+
+@ aortic-valve
+d.pt Valva entre o ventrículo esquerdo e a aorta, com três válvulas semilunares. Acima dela nascem as artérias coronárias.
+d.en Valve between the left ventricle and the aorta, with three semilunar leaflets. The coronary arteries arise just above it.
+f.pt Impede que o sangue volte da aorta para o ventrículo.
+f.en Prevents blood from flowing back from the aorta to the ventricle.
+v.pt Pode ter só duas válvulas (valva aórtica bicúspide).
+v.en It may have only two leaflets (bicuspid aortic valve).
+c.pt A estenose aórtica é o estreitamento da valva.
+c.en Aortic stenosis is a narrowing of the valve.
+r adjacent: left-ventricle, ascending-aorta, left-coronary-a, right-coronary-a
+s SP:NBK559384; OS:19.1; SP:NBK470522; GR:535
+k bicuspid valve; stenosis
+
+@ pulmonary-valve
+d.pt Valva entre o ventrículo direito e o tronco pulmonar, com três válvulas semilunares: anterior, direita e esquerda.
+d.en Valve between the right ventricle and the pulmonary trunk, with three semilunar cusps: anterior, right and left.
+f.pt Impede que o sangue volte do tronco pulmonar para o ventrículo.
+f.en Prevents blood from flowing back from the pulmonary trunk to the ventricle.
+r adjacent: right-ventricle, pulmonary-trunk
+s SP:NBK547706; OS:19.1; GR:531
+k semilunar
+
+@ pericardium
+d.pt Saco fibroso e seroso que envolve o coração e a raiz dos grandes vasos, atrás do esterno. A parte fibrosa se prende ao diafragma; a serosa tem duas lâminas, com um pouco de líquido entre elas.
+d.en Fibrous and serous sac that encloses the heart and the roots of the great vessels, behind the sternum. The fibrous part is attached to the diaphragm; the serous part has two layers with a little fluid between them.
+f.pt Protege o coração, mantém sua posição e reduz o atrito.
+f.en Protects the heart, holds it in place and reduces friction.
+c.pt O acúmulo de líquido pode comprimir o coração (tamponamento cardíaco). O nervo frênico corre risco nas cirurgias do pericárdio.
+c.en Fluid build-up may compress the heart (cardiac tamponade). The phrenic nerve is at risk in pericardial surgery.
+r contains: heart | anterior: sternum | attached-to: diaphragm | adjacent: phrenic-nerve, left-lung, right-lung
+s SP:NBK482256; OS:19.1; SP:NBK513325; GR:524-526
+k tamponade; friction
+
+@ pharynx
+d.pt Tubo muscular que vai da base do crânio à margem inferior da cartilagem cricóidea, à frente das vértebras cervicais e atrás do nariz, da boca e da laringe. Divide-se em partes nasal, oral e laríngea.
+d.en Muscular tube that runs from the base of the skull to the lower border of the cricoid cartilage, in front of the cervical vertebrae and behind the nose, mouth and larynx. It is divided into nasal, oral and laryngeal parts.
+f.pt Serve de passagem ao ar e ao alimento e participa da deglutição.
+f.en Serves as a passage for air and food and takes part in swallowing.
+r contains: nasopharynx, oropharynx, laryngopharynx | continues-as: oesophagus | posterior: cervical-vertebrae | anterior: larynx | innervated-by: vagus-n, glossopharyngeal-n
+s OS:22.1; OS:23.3; SP:NBK538507; GR:1141; SP:NBK537171; SP:NBK539877
+k swallowing; cricoid
+
+@ nasopharynx
+d.pt Parte da faringe atrás da cavidade nasal e acima do palato mole. A tuba auditiva se abre na sua parede lateral.
+d.en Part of the pharynx behind the nasal cavity and above the soft palate. The auditory tube opens on its lateral wall.
+f.pt Dá passagem só ao ar.
+f.en Serves only as an airway.
+c.pt O aumento da tonsila faríngea (adenoide) pode obstruí-la.
+c.en Enlargement of the pharyngeal tonsil (adenoid) may obstruct it.
+r inferior: oropharynx, soft-palate | adjacent: auditory-tube
+s OS:22.1; SP:NBK538507; SP:NBK538137; GR:1141-1142
+k adenoid
+
+@ oropharynx
+d.pt Parte da faringe atrás da boca, do palato mole à epiglote. As tonsilas palatinas ficam nas suas paredes laterais.
+d.en Part of the pharynx behind the oral cavity, from the soft palate to the epiglottis. The palatine tonsils lie in its lateral walls.
+f.pt Dá passagem ao ar e ao alimento.
+f.en Is a passageway for both air and food.
+r superior: nasopharynx, soft-palate | inferior: laryngopharynx, epiglottis | contains: palatine-tonsil | anterior: tongue
+s OS:22.1; OS:23.3; SP:NBK538296; SP:NBK538507; GR:1142
+k passageway
+
+@ laryngopharynx
+d.pt Parte da faringe atrás da laringe, da epiglote à cartilagem cricóidea, onde continua como esôfago.
+d.en Part of the pharynx behind the larynx, from the epiglottis to the cricoid cartilage, where it continues as the oesophagus.
+f.pt Conduz o alimento ao esôfago; nela se separam as vias respiratória e digestória.
+f.en Conveys food to the oesophagus; the respiratory and digestive pathways diverge here.
+r superior: oropharynx | anterior: larynx | continues-as: oesophagus
+s OS:22.1; OS:23.3; SP:NBK538507; GR:1142
+k diverge
+
+@ larynx
+d.pt Órgão cartilaginoso na frente do pescoço, entre a faringe e a traqueia, ao nível das vértebras C3 a C7. Tem nove cartilagens e contém as pregas vocais.
+d.en Cartilaginous organ at the front of the neck, between the pharynx and the trachea, at the level of vertebrae C3 to C7. It has nine cartilages and contains the vocal folds.
+f.pt Produz a voz e protege as vias aéreas inferiores durante a deglutição.
+f.en Produces the voice and protects the lower airway during swallowing.
+c.pt A cricotireotomia abre a via aérea entre as cartilagens tireóidea e cricóidea.
+c.en Cricothyrotomy opens the airway between the thyroid and cricoid cartilages.
+r contains: thyroid-cartilage, cricoid-cartilage, epiglottis, arytenoid-cartilage | continues-as: trachea | posterior: laryngopharynx | innervated-by: recurrent-laryngeal-nerve, superior-laryngeal-nerve
+s SP:NBK538202; OS:22.1; SP:NBK470179; GR:1073
+k nine cartilages; phonation; cricothyrotomy
+
+@ trachea
+d.pt Tubo que vai da laringe, ao nível de C6, até a bifurcação nos brônquios principais, na carina, entre T4 e T5. Fica à frente do esôfago e é mantido aberto por cartilagens em forma de C.
+d.en Tube that runs from the larynx, at the level of C6, to its division into the main bronchi, at the carina, at the level of T4 to T5. It lies in front of the oesophagus and is held open by C-shaped cartilages.
+f.pt Conduz o ar e remove partículas com o muco e os cílios.
+f.en Conducts air and clears particles with its mucus and cilia.
+c.pt Na traqueostomia, abre-se a parede anterior da traqueia. O tronco braquiocefálico passa à sua frente.
+c.en Tracheostomy opens the front wall of the trachea. The brachiocephalic trunk passes in front of it.
+r superior: larynx | continues-as: right-main-bronchus, left-main-bronchus | posterior: oesophagus | anterior: brachiocephalic-trunk, thyroid-gland | adjacent: recurrent-laryngeal-nerve
+s SP:NBK448070; OS:22.1; SP:NBK557678; SP:NBK470179; GR:1084-1086
+k tracheostomy; carina
+
+@ right-main-bronchus
+d.pt Ramo direito da traqueia, mais curto, mais largo e mais vertical que o esquerdo. Entra no hilo do pulmão direito.
+d.en Right branch of the trachea, shorter, wider and more vertical than the left. It enters the hilum of the right lung.
+f.pt Conduz o ar ao pulmão direito.
+f.en Conducts air to the right lung.
+c.pt Por ser mais largo e vertical, recebe com mais frequência corpos estranhos aspirados.
+c.en As it is wider and more vertical, aspirated foreign bodies lodge in it more often.
+r superior: azygos-v | adjacent: right-lung, trachea | anterior: right-pulmonary-a
+s SP:NBK556044; OS:22.1; SP:NBK459258; SP:NBK534812; GR:1085
+k foreign body; more vertically; aspiration
+
+@ left-main-bronchus
+d.pt Ramo esquerdo da traqueia, mais longo e mais fino que o direito. Passa abaixo do arco da aorta e à frente do esôfago e da aorta torácica.
+d.en Left branch of the trachea, longer and narrower than the right. It passes below the aortic arch and in front of the oesophagus and the thoracic aorta.
+f.pt Conduz o ar ao pulmão esquerdo.
+f.en Conducts air to the left lung.
+r superior: aortic-arch, left-pulmonary-a | posterior: oesophagus, thoracic-aorta | adjacent: left-lung, trachea
+s SP:NBK556044; OS:22.1; SP:NBK534812; GR:1085
+k longer
+
+@ right-lung
+d.pt Pulmão maior, com três lobos (superior, médio e inferior) separados pelas fissuras oblíqua e horizontal. O ápice sobe acima da primeira costela, e a base repousa sobre o diafragma.
+d.en The larger lung, with three lobes (superior, middle and inferior) separated by the oblique and horizontal fissures. Its apex rises above the first rib, and its base rests on the diaphragm.
+f.pt Faz a troca de gases entre o ar e o sangue.
+f.en Carries out gas exchange between air and blood.
+v.pt Um lobo ázigo está presente em poucas pessoas.
+v.en An azygos lobe is present in a small percentage of people.
+r contains: superior-lobe-of-right-lung, middle-lobe-of-right-lung, inferior-lobe-of-right-lung | inferior: diaphragm | medial: heart, superior-vena-cava, azygos-v | adjacent: pleura, right-main-bronchus, first-rib
+s SP:NBK470197; OS:22.2; SP:NBK518977; GR:1096-1099
+k azygos lobe; gas exchange; horizontal fissure
+
+@ left-lung
+d.pt Pulmão menor, com dois lobos (superior e inferior) separados pela fissura oblíqua. A margem anterior tem a incisura cardíaca, onde se aloja o coração.
+d.en The smaller lung, with two lobes (superior and inferior) separated by the oblique fissure. Its anterior border has the cardiac notch, which accommodates the heart.
+f.pt Faz a troca de gases entre o ar e o sangue.
+f.en Carries out gas exchange between air and blood.
+r contains: superior-lobe-of-left-lung, inferior-lobe-of-left-lung | inferior: diaphragm | medial: heart, aortic-arch, thoracic-aorta | adjacent: pleura, left-main-bronchus
+s SP:NBK470197; OS:22.2; GR:1096-1099
+k cardiac notch; oblique fissure
+
+@ pleura
+d.pt Membrana serosa dupla. A lâmina visceral cobre o pulmão; a parietal reveste a parede do tórax, o diafragma e o mediastino. As duas se continuam no hilo, com um pouco de líquido entre elas.
+d.en Double serous membrane. The visceral layer covers the lung; the parietal layer lines the chest wall, the diaphragm and the mediastinum. The two are continuous at the hilum, with a little fluid between them.
+f.pt Reduz o atrito e mantém o pulmão expandido junto à parede do tórax.
+f.en Reduces friction and keeps the lung expanded against the chest wall.
+c.pt A entrada de ar no espaço pleural causa o pneumotórax.
+c.en Air in the pleural space causes a pneumothorax.
+r adjacent: right-lung, left-lung, ribs, diaphragm, pericardium
+s SP:NBK541079; OS:22.2; SP:NBK482256; GR:1087-1090
+k pneumothorax; friction
+
+@ mucosa-of-nasal-cavity
+d.pt Mucosa que reveste a cavidade nasal. Cobre o septo e as conchas e, na parte superior, contém a região olfatória.
+d.en Mucosa that lines the nasal cavity. It covers the septum and the conchae and, in the upper part, contains the olfactory region.
+f.pt Aquece, umedece e filtra o ar e capta os odores.
+f.en Warms, humidifies and filters the air and detects odours.
+c.pt A maioria dos sangramentos nasais vem da parte anterior do septo (plexo de Kiesselbach).
+c.en Most nosebleeds arise from the anterior septum (Kiesselbach plexus).
+r adjacent: ethmoid-b, inferior-nasal-concha-b, vomer | posterior: nasopharynx | supplied-by: maxillary-a
+s SP:NBK544232; OS:22.1; SP:NBK542301; SP:NBK546636; GR:1069-1071
+k Kiesselbach; nosebleeds

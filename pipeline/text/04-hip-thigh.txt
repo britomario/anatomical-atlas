@@ -1,0 +1,428 @@
+@ iliopsoas-m
+d.pt Conjunto formado pelo psoas maior e pelo ilíaco. As fibras do ilíaco se unem ao tendão do psoas, e os dois passam sob o ligamento inguinal até o trocanter menor.
+d.en Unit formed by the psoas major and the iliacus. The fibres of the iliacus join the tendon of the psoas, and both pass beneath the inguinal ligament to the lesser trochanter.
+f.pt Principal flexor da coxa na articulação do quadril. Com o membro fixo, flete o tronco.
+f.en Chief flexor of the thigh at the hip joint. With the limb fixed, it bends the trunk forwards.
+r contains: psoas-major, iliacus-m | attached-to: femur | anterior: inguinal-ligament
+s SP:NBK531508; SP:NBK535418; GR:467
+k lesser trochanter; inguinal ligament
+
+@ psoas-major
+d.pt Músculo longo e fusiforme ao lado da coluna lombar e da abertura superior da pelve. Desce sob o ligamento inguinal até o fêmur. Os ramos do plexo lombar se formam em sua espessura.
+d.en Long, fusiform muscle beside the lumbar spine and the brim of the pelvis. It descends beneath the inguinal ligament to the femur. The lumbar plexus forms within its substance.
+f.pt Flete a coxa no quadril; com o membro fixo, flete a coluna lombar.
+f.en Flexes the thigh at the hip; with the limb fixed, bends the lumbar spine forwards.
+o.pt Corpos, discos e processos transversos da última vértebra torácica e das lombares.
+o.en Bodies, discs and transverse processes of the last thoracic and the lumbar vertebrae.
+i.pt Trocanter menor do fêmur.
+i.en Lesser trochanter of the femur.
+n.pt Ramos anteriores de L1 a L4.
+n.en Anterior rami of L1 to L4.
+v.pt O psoas menor, um feixe pequeno à frente do psoas maior, é inconstante.
+v.en The psoas minor, a small bundle in front of the psoas major, is inconstant.
+c.pt Os nervos do plexo lombar podem ser lesados nos acessos cirúrgicos anteriores ao músculo.
+c.en The nerves of the lumbar plexus can be injured in surgical approaches anterior to the muscle.
+r innervated-by: lumbar-plexus | attached-to: femur | lateral: iliacus-m, quadratus-lumborum-m
+s SP:NBK535418; SP:NBK545137; GR:466-467
+k psoas minor; lumbar plexus
+
+@ iliacus-m
+d.pt Músculo plano e triangular que preenche a fossa ilíaca. Suas fibras convergem para o lado lateral do tendão do psoas maior.
+d.en Flat, triangular muscle that fills the iliac fossa. Its fibres converge on the lateral side of the tendon of the psoas major.
+f.pt Flete a coxa no quadril junto com o psoas maior.
+f.en Flexes the thigh at the hip together with the psoas major.
+o.pt Dois terços superiores da fossa ilíaca, crista ilíaca e base do sacro.
+o.en Upper two-thirds of the iliac fossa, iliac crest and base of the sacrum.
+i.pt Tendão do psoas maior e trocanter menor do fêmur.
+i.en Tendon of the psoas major and lesser trochanter of the femur.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+r innervated-by: femoral-n | attached-to: hip-bone, femur | medial: psoas-major
+s SP:NBK531508; GR:467-468
+k iliac fossa
+
+@ gluteus-maximus-m
+d.pt O músculo mais superficial da região glútea, espesso e quadrilátero, que forma o relevo das nádegas. Cobre o terço posterior do glúteo médio, o piriforme e o nervo isquiático.
+d.en Most superficial muscle of the gluteal region, thick and quadrilateral, forming the prominence of the buttock. It covers the posterior third of the gluteus medius, the piriformis and the sciatic nerve.
+f.pt Estende e roda lateralmente a coxa. Mantém o tronco ereto.
+f.en Extends and laterally rotates the thigh. Maintains the trunk in the erect posture.
+o.pt Ílio, atrás da linha glútea posterior; sacro; ligamento sacrotuberal.
+o.en Ilium, behind the posterior gluteal line; sacrum; sacrotuberous ligament.
+i.pt Trato iliotibial (fibras superficiais) e tuberosidade glútea do fêmur (fibras profundas).
+i.en Iliotibial tract (superficial fibres) and gluteal tuberosity of the femur (deep fibres).
+n.pt Nervo glúteo inferior (L5, S1, S2).
+n.en Inferior gluteal nerve (L5, S1, S2).
+c.pt É o único músculo inervado pelo nervo glúteo inferior. O nervo e a artéria glútea inferior ficam em risco no acesso posterior ao quadril.
+c.en It is the only muscle supplied by the inferior gluteal nerve. That nerve and the inferior gluteal artery are at risk in the posterior approach to the hip.
+r supplied-by: inferior-gluteal-a, superior-gluteal-a | attached-to: hip-bone, sacrum, femur, iliotibial-tract | anterior: gluteus-medius-m, piriformis-m, sciatic-n
+s SP:NBK538193; SP:NBK557509; GR:474
+k erect posture; only muscle
+
+@ gluteus-medius-m
+d.pt Músculo espesso, em leque, na face externa do ílio. O terço posterior fica sob o glúteo máximo; os dois terços anteriores são cobertos só pela fáscia profunda.
+d.en Broad, thick, radiating muscle on the outer surface of the ilium. Its posterior third lies under the gluteus maximus; the anterior two-thirds are covered only by deep fascia.
+f.pt Abduz a coxa e mantém a pelve nivelada durante a marcha. As fibras anteriores rodam a coxa medialmente; as posteriores, lateralmente.
+f.en Abducts the thigh and keeps the pelvis level during gait. The anterior fibres rotate the thigh medially; the posterior fibres, laterally.
+o.pt Face externa do ílio, entre as linhas glúteas posterior e anterior.
+o.en Outer surface of the ilium, between the posterior and anterior gluteal lines.
+i.pt Trocanter maior do fêmur.
+i.en Greater trochanter of the femur.
+n.pt Nervo glúteo superior (L4, L5, S1).
+n.en Superior gluteal nerve (L4, L5, S1).
+c.pt O acesso lateral direto na artroplastia do quadril divide o glúteo médio e é o que tem maior risco de lesão do nervo glúteo superior. A lesão enfraquece a abdução e causa marcha de Trendelenburg.
+c.en The direct lateral approach in hip arthroplasty divides the gluteus medius and carries the highest risk of superior gluteal nerve injury. The injury weakens abduction and causes a Trendelenburg gait.
+r innervated-by: superior-gluteal-n | supplied-by: superior-gluteal-a | attached-to: hip-bone, femur | posterior: gluteus-maximus-m | anterior: gluteus-minimus-m
+s SP:NBK557509; SP:NBK556144; GR:474-475
+k trendelenburg gait; direct lateral approach
+
+@ gluteus-minimus-m
+d.pt O menor dos três glúteos, em leque, logo abaixo do glúteo médio. O nervo glúteo superior e o ramo profundo da artéria glútea superior correm entre os dois.
+d.en Smallest of the three gluteal muscles, fan-shaped, immediately beneath the gluteus medius. The superior gluteal nerve and the deep branch of the superior gluteal artery run between the two.
+f.pt Abduz a coxa; a parte anterior também a roda medialmente.
+f.en Abducts the thigh; the anterior part also rotates it medially.
+o.pt Face externa do ílio, entre as linhas glúteas anterior e inferior.
+o.en Outer surface of the ilium, between the anterior and inferior gluteal lines.
+i.pt Margem anterior do trocanter maior do fêmur.
+i.en Anterior border of the greater trochanter of the femur.
+n.pt Nervo glúteo superior.
+n.en Superior gluteal nerve.
+v.pt Pode ter duas divisões, anterior e posterior, e enviar fibras ao gêmeo superior ou ao piriforme.
+v.en It may have two divisions, anterior and posterior, and send fibres to the superior gemellus or the piriformis.
+r innervated-by: superior-gluteal-n | supplied-by: superior-gluteal-a | attached-to: hip-bone, femur | posterior: gluteus-medius-m
+s SP:NBK556144; GR:475
+k fan-shaped
+
+@ tensor-fasciae-latae
+d.pt Músculo da parte proximal e anterolateral da coxa, entre as lâminas superficial e profunda do trato iliotibial.
+d.en Muscle of the proximal anterolateral thigh, between the superficial and deep layers of the iliotibial tract.
+f.pt Tensiona o trato iliotibial. Auxilia a flexão, a abdução e a rotação medial da coxa.
+f.en Tightens the iliotibial tract. Assists flexion, abduction and medial rotation of the thigh.
+o.pt Espinha ilíaca anterossuperior e parte anterior da crista ilíaca.
+o.en Anterior superior iliac spine and anterior part of the iliac crest.
+i.pt Trato iliotibial.
+i.en Iliotibial tract.
+n.pt Nervo glúteo superior (L4, L5, S1).
+n.en Superior gluteal nerve (L4, L5, S1).
+v.pt Em cerca de um terço das pessoas, estende-se até o trocanter maior e precisa ser dividido no acesso lateral ao fêmur proximal.
+v.en In about one-third of people it extends to the greater trochanter and must be split in the lateral approach to the proximal femur.
+c.pt O acesso anterior ao quadril usa o plano internervoso entre este músculo e o sartório.
+c.en The anterior approach to the hip uses the internervous plane between this muscle and the sartorius.
+r innervated-by: superior-gluteal-n | attached-to: iliotibial-tract, hip-bone | medial: sartorius-m | posterior: gluteus-medius-m
+s SP:NBK499870; GR:476
+k internervous plane
+
+@ piriformis-m
+d.pt Músculo plano e piramidal que sai da pelve pelo forame isquiático maior. É a referência da região glútea: os vasos e o nervo glúteos superiores passam acima dele; os glúteos inferiores e o nervo isquiático, em geral, abaixo.
+d.en Flat, pyramidal muscle that leaves the pelvis through the greater sciatic foramen. It is the landmark of the gluteal region: the superior gluteal vessels and nerve pass above it; the inferior gluteal bundle and the sciatic nerve usually pass below.
+f.pt Roda lateralmente a coxa estendida e abduz a coxa fletida.
+f.en Laterally rotates the extended thigh and abducts the flexed thigh.
+o.pt Face anterior do sacro.
+o.en Anterior surface of the sacrum.
+i.pt Face superior do trocanter maior do fêmur.
+i.en Superior aspect of the greater trochanter of the femur.
+n.pt Ramos do plexo sacral.
+n.en Branches of the sacral plexus.
+v.pt O nervo isquiático pode se dividir antes de sair da pelve, e uma das divisões pode atravessar o músculo ou passar acima dele.
+v.en The sciatic nerve may divide before leaving the pelvis, and one of its divisions may pass through or above the muscle.
+r innervated-by: nerve-to-piriformis-muscle | attached-to: sacrum, femur | posterior: gluteus-maximus-m | superior: superior-gluteal-n, superior-gluteal-a | inferior: sciatic-n, inferior-gluteal-a
+s SP:NBK519497; GR:476
+k greater sciatic foramen
+
+@ obturator-internus
+d.pt Músculo situado em parte na parede lateral da pelve menor e em parte atrás do quadril. O tendão sai pelo forame isquiático menor, entre os dois gêmeos.
+d.en Muscle that lies partly on the side wall of the lesser pelvis and partly at the back of the hip joint. Its tendon leaves through the lesser sciatic foramen, between the two gemelli.
+f.pt Roda lateralmente a coxa estendida e abduz a coxa fletida.
+f.en Laterally rotates the extended thigh and abducts the flexed thigh.
+o.pt Face interna da membrana obturadora e margens do forame obturado.
+o.en Inner surface of the obturator membrane and margins of the obturator foramen.
+i.pt Face medial do trocanter maior do fêmur.
+i.en Medial surface of the greater trochanter of the femur.
+n.pt Nervo para o músculo obturador interno.
+n.en Nerve to the obturator internus.
+r attached-to: hip-bone, femur | superior: superior-gemellus-m | inferior: inferior-gemellus-m
+s SP:NBK589636; SP:NBK557420; GR:477
+k lesser sciatic foramen
+
+@ superior-gemellus-m
+d.pt Pequeno feixe muscular acessório ao tendão do obturador interno, logo acima dele, atrás da articulação do quadril.
+d.en Small muscular bundle accessory to the tendon of the obturator internus, immediately above it, at the back of the hip joint.
+f.pt Roda lateralmente a coxa e ajuda a estabilizar o quadril.
+f.en Laterally rotates the thigh and helps to stabilise the hip.
+o.pt Espinha isquiática.
+o.en Spine of the ischium.
+i.pt Face medial do trocanter maior, com o tendão do obturador interno.
+i.en Medial surface of the greater trochanter, with the tendon of the obturator internus.
+n.pt Nervo para o músculo obturador interno.
+n.en Nerve to the obturator internus.
+v.pt Pode faltar. Em um estudo, 60,4% dos casos tinham inervação dupla, também pelo nervo para o quadrado femoral.
+v.en It is sometimes absent. In one study 60.4% of cases had dual innervation, also from the nerve to the quadratus femoris.
+r attached-to: hip-bone, femur | inferior: obturator-internus | superior: piriformis-m
+s SP:NBK557420; SP:NBK589636; GR:477
+k dual innervation
+
+@ inferior-gemellus-m
+d.pt Pequeno feixe muscular situado logo abaixo do tendão do obturador interno, com o qual se une.
+d.en Small muscular bundle immediately below the tendon of the obturator internus, with which it blends.
+f.pt Roda lateralmente a coxa e ajuda a estabilizar o quadril.
+f.en Laterally rotates the thigh and helps to stabilise the hip.
+o.pt Parte superior do túber isquiático.
+o.en Upper part of the ischial tuberosity.
+i.pt Face medial do trocanter maior, com o tendão do obturador interno.
+i.en Medial surface of the greater trochanter, with the tendon of the obturator internus.
+n.pt Nervo para o músculo quadrado femoral.
+n.en Nerve to the quadratus femoris.
+r innervated-by: nerve-to-quadratus-femoris-muscle | attached-to: hip-bone, femur | superior: obturator-internus | inferior: quadratus-femoris-m
+s SP:NBK557420; GR:477
+k short external rotators
+
+@ quadratus-femoris-m
+d.pt Músculo plano e quadrilátero entre o gêmeo inferior e a margem superior do adutor magno. Ramos terminais dos vasos circunflexos femorais mediais o separam do adutor.
+d.en Flat, quadrilateral muscle between the inferior gemellus and the upper margin of the adductor magnus. The terminal branches of the medial circumflex femoral vessels separate it from the adductor.
+f.pt Roda lateralmente a coxa.
+f.en Laterally rotates the thigh.
+o.pt Margem externa do túber isquiático.
+o.en External border of the ischial tuberosity.
+i.pt Linha vertical abaixo da crista intertrocantérica do fêmur.
+i.en Vertical line below the intertrochanteric crest of the femur.
+n.pt Nervo para o músculo quadrado femoral (L4 a S1).
+n.en Nerve to the quadratus femoris (L4 to S1).
+r innervated-by: nerve-to-quadratus-femoris-muscle | attached-to: hip-bone, femur | superior: inferior-gemellus-m | inferior: adductor-magnus | adjacent: medial-circumflex-femoral-a
+s SP:NBK557420; GR:477
+k intertrochanteric crest
+
+@ obturator-externus
+d.pt Músculo plano e triangular que cobre a face externa da parede anterior da pelve. O tendão cruza por trás do colo do fêmur.
+d.en Flat, triangular muscle that covers the outer surface of the anterior wall of the pelvis. Its tendon crosses behind the neck of the femur.
+f.pt Roda lateralmente a coxa e auxilia a adução com o quadril fletido.
+f.en Laterally rotates the thigh and assists adduction of the flexed hip.
+o.pt Margem medial do forame obturado e face externa da membrana obturadora.
+o.en Medial side of the obturator foramen and outer surface of the obturator membrane.
+i.pt Fossa trocantérica do fêmur.
+i.en Trochanteric fossa of the femur.
+n.pt Ramo posterior do nervo obturatório.
+n.en Posterior branch of the obturator nerve.
+c.pt Em um estudo, este músculo protegeu o ramo profundo da artéria circunflexa femoral medial durante a luxação do quadril.
+c.en In one study this muscle protected the deep branch of the medial circumflex femoral artery during dislocation of the hip.
+r innervated-by: posterior-branch-of-obturator-n | attached-to: hip-bone, femur | anterior: pectineus-m, adductor-brevis
+s SP:NBK589636; GR:477-478
+k obturator membrane
+
+@ sartorius-m
+d.pt O músculo mais longo do corpo, estreito e em fita. Cruza a coxa obliquamente, de lateral para medial, e desce até a tíbia. Forma o limite lateral do trígono femoral e cobre o canal dos adutores.
+d.en Longest muscle in the body, narrow and ribbon-like. It crosses the thigh obliquely, from lateral to medial, and descends to the tibia. It forms the lateral border of the femoral triangle and covers the adductor canal.
+f.pt Flete, abduz e roda lateralmente a coxa; flete a perna.
+f.en Flexes, abducts and laterally rotates the thigh; flexes the leg.
+o.pt Espinha ilíaca anterossuperior.
+o.en Anterior superior iliac spine.
+i.pt Parte superior da face medial da tíbia, na pata de ganso.
+i.en Upper part of the medial surface of the tibia, at the pes anserinus.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+c.pt Atletas jovens podem sofrer avulsão da espinha ilíaca anterossuperior através da fise.
+c.en Young athletes may suffer avulsion of the anterior superior iliac spine through the physis.
+r innervated-by: femoral-n | attached-to: hip-bone, tibia | lateral: tensor-fasciae-latae | posterior: femoral-a
+s SP:NBK532889; SP:NBK538425; OS:11.6; GR:470
+k pes anserinus; adductor canal
+
+@ quadriceps-femoris-m
+d.pt Grande músculo da frente da coxa, formado pelo reto femoral e pelos vastos lateral, medial e intermédio. As quatro partes se unem em um tendão que envolve a patela e continua como ligamento da patela.
+d.en Large muscle of the front of the thigh, made of the rectus femoris and the vastus lateralis, medialis and intermedius. The four parts join in one tendon that contains the patella and continues as the patellar ligament.
+f.pt Estende a perna no joelho. O reto femoral também flete a coxa no quadril.
+f.en Extends the leg at the knee. The rectus femoris also flexes the thigh at the hip.
+i.pt Patela e, pelo ligamento da patela, tuberosidade da tíbia.
+i.en Patella and, through the patellar ligament, tibial tuberosity.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+c.pt Os acessos mais usados na artroplastia total do joelho são o parapatelar medial, o midvastus e o subvastus, definidos pela relação com o quadríceps.
+c.en The most common approaches in total knee arthroplasty are the medial parapatellar, midvastus and subvastus, defined by their relation to the quadriceps.
+r innervated-by: femoral-n | contains: rectus-femoris-m, vastus-lateralis-m, vastus-medialis-m, vastus-intermedius-m | attached-to: hip-bone, femur, patella, tibia
+s SP:NBK513334; GR:470-471
+k parapatellar; patellar ligament
+
+@ rectus-femoris-m
+d.pt Parte do quadríceps situada no meio da frente da coxa, à frente do vasto intermédio. É fusiforme e a única das quatro partes que cruza o quadril e o joelho.
+d.en Part of the quadriceps in the middle of the front of the thigh, in front of the vastus intermedius. It is fusiform and the only one of the four parts that crosses both hip and knee.
+f.pt Flete a coxa no quadril e estende a perna no joelho.
+f.en Flexes the thigh at the hip and extends the leg at the knee.
+o.pt Espinha ilíaca anteroinferior e sulco acima do acetábulo.
+o.en Anterior inferior iliac spine and groove above the acetabulum.
+i.pt Base da patela, pelo tendão do quadríceps.
+i.en Base of the patella, through the quadriceps tendon.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+r innervated-by: femoral-n | attached-to: hip-bone, patella | posterior: vastus-intermedius-m | lateral: vastus-lateralis-m | medial: vastus-medialis-m
+s SP:NBK539897; SP:NBK513334; GR:470
+k fusiform; hip and knee
+
+@ vastus-lateralis-m
+d.pt A maior parte do quadríceps, na face lateral da coxa. Nasce por uma larga aponeurose que cobre os três quartos superiores do músculo.
+d.en Largest part of the quadriceps, on the lateral side of the thigh. It arises by a broad aponeurosis that covers the upper three-fourths of the muscle.
+f.pt Estende a perna no joelho.
+f.en Extends the leg at the knee.
+o.pt Linha intertrocantérica, trocanter maior e lábio lateral da linha áspera do fêmur.
+o.en Intertrochanteric line, greater trochanter and lateral lip of the linea aspera of the femur.
+i.pt Margem lateral da patela e tendão do quadríceps.
+i.en Lateral border of the patella and quadriceps tendon.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+r innervated-by: femoral-n | supplied-by: lateral-circumflex-femoral-a | attached-to: femur, patella | medial: rectus-femoris-m, vastus-intermedius-m
+s SP:NBK532309; SP:NBK513334; GR:470
+k largest part
+
+@ vastus-medialis-m
+d.pt Parte medial do quadríceps, unida ao vasto intermédio. Um intervalo estreito entre os dois sobe a partir da margem medial da patela.
+d.en Medial part of the quadriceps, joined to the vastus intermedius. A narrow interval between the two extends upwards from the medial border of the patella.
+f.pt Estende a perna no joelho e atua indiretamente como estabilizador da patela.
+f.en Extends the leg at the knee and acts indirectly as a stabiliser of the patella.
+o.pt Linha intertrocantérica e lábio medial da linha áspera do fêmur.
+o.en Intertrochanteric line and medial lip of the linea aspera of the femur.
+i.pt Margem medial da patela e tendão do quadríceps.
+i.en Medial border of the patella and quadriceps tendon.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+r innervated-by: femoral-n | attached-to: femur, patella | lateral: vastus-intermedius-m, rectus-femoris-m
+s SP:NBK513334; GR:471
+k medial border of patella
+
+@ vastus-intermedius-m
+d.pt Parte profunda do quadríceps, situada atrás do reto femoral, sobre a face anterior do fêmur.
+d.en Deep part of the quadriceps, lying behind the rectus femoris on the anterior surface of the femur.
+f.pt Estende a perna no joelho.
+f.en Extends the leg at the knee.
+o.pt Dois terços superiores das faces anterior e lateral do fêmur.
+o.en Upper two-thirds of the front and lateral surfaces of the femur.
+i.pt Tendão do quadríceps.
+i.en Quadriceps tendon.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+r innervated-by: femoral-n | attached-to: femur | anterior: rectus-femoris-m | lateral: vastus-lateralis-m | medial: vastus-medialis-m
+s SP:NBK513334; GR:471
+k deep part
+
+@ gracilis-m
+d.pt Músculo mais superficial do lado medial da coxa, fino e achatado. Cruza o quadril e o joelho e termina na pata de ganso, com o sartório e o semitendíneo.
+d.en Most superficial muscle on the medial side of the thigh, thin and flattened. It crosses the hip and the knee and ends at the pes anserinus with the sartorius and semitendinosus.
+f.pt Aduz a coxa; flete e roda medialmente a perna.
+f.en Adducts the thigh; flexes and medially rotates the leg.
+o.pt Metade inferior da sínfise púbica e arco púbico.
+o.en Lower half of the pubic symphysis and pubic arch.
+i.pt Parte superior da face medial da tíbia.
+i.en Upper part of the medial surface of the tibia.
+n.pt Ramo anterior do nervo obturatório.
+n.en Anterior branch of the obturator nerve.
+c.pt A atrofia conjunta do grácil e dos adutores longo e curto sugere lesão do ramo anterior do nervo obturatório.
+c.en Combined atrophy of the gracilis, adductor longus and adductor brevis suggests injury to the anterior branch of the obturator nerve.
+r innervated-by: anterior-branch-of-obturator-n | supplied-by: medial-circumflex-femoral-a | attached-to: hip-bone, tibia | lateral: adductor-longus, adductor-magnus
+s SP:NBK538229; SP:NBK534775; GR:471-472
+k pes anserinus; atrophy
+
+@ pectineus-m
+d.pt Músculo plano e quadrangular na parte superior e medial da coxa. Participa do assoalho do trígono femoral.
+d.en Flat, quadrangular muscle at the upper and medial part of the thigh. It forms part of the floor of the femoral triangle.
+f.pt Aduz e flete a coxa.
+f.en Adducts and flexes the thigh.
+o.pt Linha pectínea, no púbis.
+o.en Pectineal line, on the pubis.
+i.pt Linha entre o trocanter menor e a linha áspera do fêmur.
+i.en Line from the lesser trochanter to the linea aspera of the femur.
+n.pt Nervo femoral.
+n.en Femoral nerve.
+v.pt Às vezes recebe também um ramo do nervo obturatório.
+v.en It is sometimes also supplied by a branch of the obturator nerve.
+r innervated-by: femoral-n | attached-to: hip-bone, femur | medial: adductor-longus | posterior: adductor-brevis | lateral: psoas-major
+s SP:NBK538425; SP:NBK534775; GR:472-474
+k femoral triangle
+
+@ adductor-longus
+d.pt O mais superficial dos três adutores, triangular, no mesmo plano do pectíneo. Forma o limite medial do trígono femoral.
+d.en Most superficial of the three adductors, triangular, in the same plane as the pectineus. It forms the medial border of the femoral triangle.
+f.pt Aduz a coxa e auxilia a flexão.
+f.en Adducts the thigh and assists flexion.
+o.pt Frente do púbis, no ângulo entre a crista e a sínfise.
+o.en Front of the pubis, at the angle between the crest and the symphysis.
+i.pt Linha áspera do fêmur.
+i.en Linea aspera of the femur.
+n.pt Ramo anterior do nervo obturatório.
+n.en Anterior branch of the obturator nerve.
+r innervated-by: anterior-branch-of-obturator-n | attached-to: hip-bone, femur | lateral: pectineus-m | posterior: adductor-brevis, adductor-magnus | medial: gracilis-m
+s SP:NBK534775; SP:NBK482445; OS:11.6; GR:472-473
+k most superficial
+
+@ adductor-brevis
+d.pt Músculo quase triangular, situado logo atrás do pectíneo e do adutor longo.
+d.en Somewhat triangular muscle immediately behind the pectineus and the adductor longus.
+f.pt Aduz a coxa.
+f.en Adducts the thigh.
+o.pt Face externa dos ramos do púbis.
+o.en Outer surface of the rami of the pubis.
+i.pt Linha do trocanter menor à linha áspera e parte superior da linha áspera.
+i.en Line from the lesser trochanter to the linea aspera and upper part of the linea aspera.
+n.pt Ramo anterior ou posterior do nervo obturatório.
+n.en Anterior or posterior branch of the obturator nerve.
+r innervated-by: anterior-branch-of-obturator-n | attached-to: hip-bone, femur | anterior: adductor-longus, pectineus-m | posterior: adductor-magnus
+s SP:NBK482445; SP:NBK534775; GR:473-474
+k adductor brevis
+
+@ adductor-magnus
+d.pt Grande músculo triangular do lado medial da coxa, com uma parte adutora e uma parte ligada ao túber isquiático. Suas aberturas dão passagem aos ramos perfurantes da artéria femoral profunda e, na inferior, aos vasos femorais.
+d.en Large, triangular muscle on the medial side of the thigh, with an adductor portion and a portion attached to the ischial tuberosity. Its openings transmit the perforating branches of the deep femoral artery and, at the lowest, the femoral vessels.
+f.pt Aduz a coxa; a parte isquiática também a estende.
+f.en Adducts the thigh; the ischial part also extends it.
+o.pt Ramos do púbis e do ísquio e túber isquiático.
+o.en Rami of the pubis and ischium and ischial tuberosity.
+i.pt Linha áspera e tubérculo do adutor do fêmur.
+i.en Linea aspera and adductor tubercle of the femur.
+n.pt Parte adutora: ramo posterior do nervo obturatório. Parte isquiática: nervo tibial.
+n.en Adductor part: posterior branch of the obturator nerve. Ischial part: tibial nerve.
+v.pt A parte superior pode formar um músculo distinto, o adutor mínimo.
+v.en The upper part may form a distinct muscle, the adductor minimus.
+r innervated-by: posterior-branch-of-obturator-n, tibial-n | supplied-by: deep-femoral-a | attached-to: hip-bone, femur | anterior: adductor-longus, adductor-brevis | posterior: semimembranosus-m, sciatic-n
+s SP:NBK534842; SP:NBK482445; GR:473-474
+k adductor minimus; perforating branches
+
+@ biceps-femoris-m
+d.pt Músculo posterolateral da coxa, com uma cabeça longa, do túber isquiático, e uma curta, do fêmur. Forma o limite superolateral da fossa poplítea. O nervo isquiático desce profundamente à cabeça longa.
+d.en Posterolateral muscle of the thigh with a long head, from the ischial tuberosity, and a short head, from the femur. It forms the superolateral border of the popliteal fossa. The sciatic nerve descends deep to the long head.
+f.pt Flete a perna e a roda lateralmente; a cabeça longa também estende a coxa.
+f.en Flexes the leg and rotates it laterally; the long head also extends the thigh.
+o.pt Cabeça longa: túber isquiático. Cabeça curta: lábio lateral da linha áspera.
+o.en Long head: ischial tuberosity. Short head: lateral lip of the linea aspera.
+i.pt Cabeça da fíbula e côndilo lateral da tíbia.
+i.en Head of the fibula and lateral condyle of the tibia.
+n.pt Cabeça longa: nervo tibial. Cabeça curta: nervo fibular comum.
+n.en Long head: tibial nerve. Short head: common fibular nerve.
+r innervated-by: tibial-n, common-fibular-n | attached-to: hip-bone, femur, fibula | anterior: sciatic-n, adductor-magnus | medial: semitendinosus-m
+s SP:NBK542215; SP:NBK546688; GR:478-479
+k popliteal fossa
+
+@ semitendinosus-m
+d.pt Músculo posteromedial da coxa, notável pelo longo tendão. Nasce em comum com a cabeça longa do bíceps femoral e fica sobre o semimembranáceo.
+d.en Posteromedial muscle of the thigh, remarkable for its long tendon. It arises in common with the long head of the biceps femoris and lies on the semimembranosus.
+f.pt Estende a coxa; flete e roda medialmente a perna.
+f.en Extends the thigh; flexes and medially rotates the leg.
+o.pt Túber isquiático.
+o.en Ischial tuberosity.
+i.pt Parte superior da face medial da tíbia, na pata de ganso.
+i.en Upper part of the medial surface of the tibia, at the pes anserinus.
+n.pt Nervo tibial, parte do isquiático.
+n.en Tibial nerve, part of the sciatic nerve.
+c.pt As lesões dos isquiotibiais ocorrem sobretudo em atividades com flexão do quadril e extensão do joelho.
+c.en Hamstring injuries occur mostly in activities that combine hip flexion and knee extension.
+r innervated-by: tibial-n | attached-to: hip-bone, tibia | lateral: long-head-of-biceps-femoris | anterior: semimembranosus-m
+s SP:NBK539862; SP:NBK542215; SP:NBK546688; GR:479
+k great length of tendon; hip flexion
+
+@ semimembranosus-m
+d.pt Músculo da parte posterior e medial da coxa, com tendão de origem membranáceo. Fica à frente do semitendíneo e, com ele, forma o limite superomedial da fossa poplítea.
+d.en Muscle of the back and medial side of the thigh, with a membranous tendon of origin. It lies in front of the semitendinosus and with it forms the superomedial border of the popliteal fossa.
+f.pt Estende a coxa; flete e roda medialmente a perna.
+f.en Extends the thigh; flexes and medially rotates the leg.
+o.pt Túber isquiático.
+o.en Ischial tuberosity.
+i.pt Face posterior do côndilo medial da tíbia.
+i.en Posterior aspect of the medial condyle of the tibia.
+n.pt Nervo tibial, parte do isquiático.
+n.en Tibial nerve, part of the sciatic nerve.
+r innervated-by: tibial-n | attached-to: hip-bone, tibia | posterior: semitendinosus-m | anterior: adductor-magnus | lateral: popliteal-a
+s SP:NBK542215; SP:NBK546688; GR:479
+k membranous tendon; popliteal fossa

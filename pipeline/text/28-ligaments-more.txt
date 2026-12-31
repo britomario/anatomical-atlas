@@ -1,0 +1,495 @@
+# Jaw, larynx and spine
+@ articular-disc-of-temporomandibular-joint
+d.pt Placa fina e oval entre a cabeça da mandíbula e a fossa mandibular, presa em volta à cápsula articular.
+d.en Thin, oval plate between the head of the mandible and the mandibular fossa, attached all around to the articular capsule.
+f.pt Divide a articulação em dois compartimentos e ajusta as superfícies que se movem.
+f.en Divides the joint into two compartments and fits the moving surfaces to each other.
+v.pt Pode ser perfurado no centro, e então as duas cavidades se comunicam.
+v.en It may be perforated in its centre, and the two cavities then communicate.
+r superior: temporal-bone | inferior: mandible
+s GR:298; SP:NBK538486; OS:9.6
+k two cavities; perforated
+
+@ sphenomandibular-ligament
+d.pt Faixa plana e fina que desce da espinha do osso esfenoide e se alarga até a língula da mandíbula, junto ao forame mandibular.
+d.en Flat, thin band that descends from the spine of the sphenoid bone and broadens down to the lingula of the mandible, next to the mandibular foramen.
+f.pt Liga a mandíbula à base do crânio, do lado medial. Entre ele e o colo da mandíbula passa a artéria maxilar.
+f.en Links the mandible to the base of the skull, on the medial side. The maxillary artery runs between it and the neck of the mandible.
+r attached-to: sphenoid-bone, mandible | lateral: maxillary-artery
+s GR:297; SP:NBK542301
+k lingula
+
+@ stylomandibular-ligament
+d.pt Faixa da fáscia cervical que vai do processo estiloide ao ângulo da mandíbula, entre os músculos masseter e pterigóideo medial.
+d.en Band of the cervical fascia that runs from the styloid process to the angle of the mandible, between the masseter and medial pterygoid muscles.
+f.pt Separa a glândula parótida da glândula submandibular.
+f.en Separates the parotid gland from the submandibular gland.
+r attached-to: temporal-bone, mandible | lateral: masseter
+s GR:298; SP:NBK540975
+k separates the parotid
+
+@ stylohyoid-ligament
+d.pt Cordão que vai do ápice do processo estiloide ao corno menor do osso hioide.
+d.en Cord that runs from the tip of the styloid process to the lesser horn of the hyoid bone.
+f.pt Dá origem a parte do músculo constritor médio da faringe.
+f.en Gives origin to part of the middle pharyngeal constrictor muscle.
+r attached-to: temporal-bone, hyoid-bone
+s SP:NBK540975; SP:NBK544271
+k lesser cornu
+
+@ median-cricothyroid-ligament
+d.pt Ligamento da parte anterior da laringe, entre a cartilagem tireóidea, acima, e a cartilagem cricóidea, abaixo. É palpável como uma depressão entre as duas.
+d.en Ligament at the front of the larynx, between the thyroid cartilage, above, and the cricoid cartilage, below. It can be felt as a dip between the two.
+f.pt Une as cartilagens tireóidea e cricóidea na linha mediana.
+f.en Connects the thyroid and cricoid cartilages in the midline.
+c.pt É atravessado na cricotireoidostomia. O ramo externo do nervo laríngeo superior pode ser lesado nesse procedimento.
+c.en It is traversed in cricothyrotomy. The external branch of the superior laryngeal nerve may be damaged in this procedure.
+r attached-to: thyroid-cartilage, cricoid-cartilage
+s SP:NBK448070; SP:NBK539821; SP:NBK535354; SP:NBK557742; GR:1074
+k palpable; external branch; cricothyroidotomy
+
+@ interspinous-ligaments
+d.pt Ligamentos finos que unem processos espinhosos vizinhos, da raiz ao ápice. Ficam entre os ligamentos amarelos, à frente, e o ligamento supraespinal, atrás.
+d.en Thin ligaments that connect adjoining spinous processes, from root to apex. They lie between the ligamenta flava, in front, and the supraspinous ligament, behind.
+f.pt Resistem à flexão da coluna vertebral.
+f.en Resist flexion of the vertebral column.
+r anterior: ligamenta-flava | posterior: supraspinous-ligament
+s GR:291; SP:NBK557616; SP:NBK459200
+k resist lumbar flexion
+
+@ supraspinous-ligament
+d.pt Cordão fibroso forte que une os ápices dos processos espinhosos, da sétima vértebra cervical ao sacro.
+d.en Strong fibrous cord that connects the tips of the spinous processes, from the seventh cervical vertebra to the sacrum.
+f.pt Resiste à flexão da coluna vertebral. No pescoço, alarga-se e forma o ligamento nucal.
+f.en Resists flexion of the vertebral column. In the neck it enlarges to form the nuchal ligament.
+r continues-as: nuchal-ligament
+s GR:290; OS:7.3; SP:NBK557616
+k strong fibrous cord
+
+@ intertransverse-ligaments
+d.pt Ligamentos entre os processos transversos de vértebras vizinhas. São cordões arredondados no tórax e lâminas finas na região lombar.
+d.en Ligaments between the transverse processes of neighbouring vertebrae. They are rounded cords in the thorax and thin sheets in the lumbar region.
+f.pt Unem os processos transversos e se ligam aos músculos profundos do dorso.
+f.en Connect the transverse processes and are linked with the deep muscles of the back.
+s GR:291
+k rounded cords; deep muscles of the back
+
+# Shoulder girdle
+@ superior-transverse-scapular-ligament
+d.pt Ligamento curto sobre a incisura da escápula, que ele converte em forame.
+d.en Short ligament over the suprascapular notch, which it converts into a foramen.
+f.pt Limita a passagem do nervo supraescapular, que corre abaixo dele.
+f.en Bounds the passage of the suprascapular nerve, which runs beneath it.
+v.pt Às vezes é ossificado. Na disposição mais comum, a artéria supraescapular passa acima do ligamento, e o nervo, abaixo.
+v.en It is sometimes ossified. In the most common arrangement, the suprascapular artery runs above the ligament and the nerve below.
+r attached-to: scapula | superior: suprascapular-artery | inferior: suprascapular-nerve
+s GR:205; SP:NBK557880; SP:NBK441844
+k ossified; most common
+
+@ acromioclavicular-ligament
+d.pt Ligamento que reforça a cápsula da articulação acromioclavicular. As partes superior e posterior são as mais fortes.
+d.en Ligament that reinforces the capsule of the acromioclavicular joint. Its superior and posterior parts are the strongest.
+f.pt Une o acrômio à extremidade lateral da clavícula.
+f.en Joins the acromion to the lateral end of the clavicle.
+c.pt Rompe-se nas luxações acromioclaviculares, isolado ou com os ligamentos coracoclaviculares.
+c.en It tears in acromioclavicular dislocations, alone or together with the coracoclavicular ligaments.
+r attached-to: clavicle, scapula
+s SP:NBK499858; SP:NBK537018; OS:8.1
+k superior and posterior; coracoclavicular
+
+@ conoid-ligament
+d.pt Parte medial e posterior do ligamento coracoclavicular, em forma de cone. Vai do processo coracoide ao tubérculo conoide da clavícula.
+d.en Medial and posterior part of the coracoclavicular ligament, conical in form. It runs from the coracoid process to the conoid tubercle of the clavicle.
+f.pt Com o ligamento trapezoide, mantém a clavícula ligada à escápula.
+f.en With the trapezoid ligament, it keeps the clavicle attached to the scapula.
+c.pt A ruptura dos ligamentos coracoclaviculares permite que a clavícula suba acima do acrômio.
+c.en Rupture of the coracoclavicular ligaments allows the clavicle to rise above the acromion.
+r attached-to: scapula, clavicle | lateral: trapezoid-ligament
+s GR:315; SP:NBK525990; SP:NBK499858
+k conoid tubercle; above the acromion
+
+@ trapezoid-ligament
+d.pt Parte lateral e anterior do ligamento coracoclavicular, larga e quadrilátera. Vai do processo coracoide à linha trapezóidea da clavícula.
+d.en Lateral and anterior part of the coracoclavicular ligament, broad and quadrilateral. It runs from the coracoid process to the trapezoid line of the clavicle.
+f.pt Com o ligamento conoide, mantém a clavícula ligada à escápula.
+f.en With the conoid ligament, it keeps the clavicle attached to the scapula.
+r attached-to: scapula, clavicle
+s GR:315; SP:NBK525990; SP:NBK499858
+k trapezoid line; quadrilateral
+
+@ articular-disc-of-sternoclavicular-joint
+d.pt Disco plano e quase circular entre a clavícula e o esterno, preso à clavícula, acima, e à primeira cartilagem costal, abaixo.
+d.en Flat, nearly circular disc between the clavicle and the sternum, attached to the clavicle, above, and to the first costal cartilage, below.
+f.pt Dá sustentação direta à articulação ao manter os ossos unidos.
+f.en Provides direct support to the joint by holding the bones together.
+r attached-to: clavicle
+s GR:314; OS:9.4
+k flat and nearly circular; direct support
+
+@ anterior-sternoclavicular-ligament
+d.pt Faixa larga que cobre a frente da articulação esternoclavicular, da extremidade esternal da clavícula ao manúbrio do esterno.
+d.en Broad band that covers the front of the sternoclavicular joint, from the sternal end of the clavicle to the manubrium of the sternum.
+f.pt Estabiliza a articulação e limita o deslocamento para cima.
+f.en Stabilises the joint and limits upward displacement.
+r attached-to: clavicle, sternum | anterior: sternocleidomastoid-muscle
+s GR:313; SP:NBK537258
+k superior displacement
+
+@ posterior-sternoclavicular-ligament
+d.pt Faixa que cobre a parte de trás da articulação esternoclavicular, da clavícula ao manúbrio do esterno.
+d.en Band that covers the back of the sternoclavicular joint, from the clavicle to the manubrium of the sternum.
+f.pt É o principal estabilizador da articulação no sentido anteroposterior.
+f.en It is the primary anteroposterior stabiliser of the joint.
+r attached-to: clavicle, sternum
+s GR:313-314; SP:NBK537258
+k primary anteroposterior
+
+@ costoclavicular-ligament
+d.pt Ligamento curto e forte, em losango, da cartilagem da primeira costela à face inferior da clavícula.
+d.en Short, strong, rhomboid ligament from the cartilage of the first rib to the under surface of the clavicle.
+f.pt Fixa a clavícula à primeira costela e estabiliza a articulação esternoclavicular.
+f.en Holds the clavicle to the first rib and stabilises the sternoclavicular joint.
+r attached-to: clavicle | anterior: subclavius-muscle
+s GR:314; SP:NBK537258; SP:NBK525990
+k rhomboid
+
+@ interclavicular-ligament
+d.pt Faixa achatada que passa em curva de uma clavícula à outra e se prende também à margem superior do esterno.
+d.en Flattened band that curves from one clavicle to the other and is also attached to the upper margin of the sternum.
+f.pt Une as extremidades mediais das clavículas e dá estabilidade à articulação esternoclavicular.
+f.en Connects the medial ends of the clavicles and adds stability to the sternoclavicular joint.
+v.pt Varia bastante em forma e tamanho.
+v.en It varies considerably in form and size.
+r attached-to: clavicle, sternum
+s GR:314; SP:NBK525990; SP:NBK537258
+k varies considerably
+
+# Shoulder joint
+@ glenoid-labrum
+d.pt Orla de fibrocartilagem presa à margem da cavidade glenoidal da escápula.
+d.en Rim of fibrocartilage attached to the margin of the glenoid cavity of the scapula.
+f.pt Aprofunda a cavidade glenoidal. Na parte superior, dá origem à cabeça longa do bíceps braquial.
+f.en Deepens the glenoid cavity. Its upper part gives origin to the long head of the biceps brachii.
+r attached-to: scapula | attached-to: long-head-of-biceps-brachii
+s GR:319; OS:9.6; SP:NBK534836; SP:NBK519538
+k fibrocartilage
+
+@ superior-glenohumeral-ligament
+d.pt Faixa que reforça a parte superior da cápsula do ombro. Vai do ápice da cavidade glenoidal, junto ao processo coracoide, até acima do tubérculo menor do úmero.
+d.en Band that reinforces the upper part of the shoulder capsule. It runs from the apex of the glenoid cavity, near the coracoid process, to a point above the lesser tubercle of the humerus.
+f.pt Reforça a cápsula. Com o ligamento coracoumeral, acompanha o tendão da cabeça longa do bíceps no intervalo dos rotadores.
+f.en Reinforces the capsule. With the coracohumeral ligament, it accompanies the tendon of the long head of the biceps in the rotator interval.
+r attached-to: scapula, humerus
+s GR:318; SP:NBK537018; OS:9.6
+k rotator interval; lesser tubercle
+
+@ middle-glenohumeral-ligament
+d.pt Faixa que reforça a frente da cápsula do ombro, da margem medial da cavidade glenoidal à parte inferior do tubérculo menor do úmero.
+d.en Band that reinforces the front of the shoulder capsule, from the medial edge of the glenoid cavity to the lower part of the lesser tubercle of the humerus.
+f.pt Reforça a parede anterior da cápsula articular.
+f.en Strengthens the anterior wall of the articular capsule.
+r attached-to: scapula, humerus
+s GR:318; OS:9.6
+k lesser tubercle
+
+@ inferior-glenohumeral-ligament
+d.pt Faixa que reforça a parte inferior da cápsula do ombro, da margem inferior da cavidade glenoidal ao colo anatômico do úmero.
+d.en Band that reinforces the lower part of the shoulder capsule, from the lower edge of the glenoid cavity to the anatomical neck of the humerus.
+f.pt Reforça a parte inferior da cápsula articular.
+f.en Strengthens the lower part of the articular capsule.
+r attached-to: scapula, humerus
+s GR:318; OS:9.6
+k anatomical neck
+
+@ coracohumeral-ligament
+d.pt Faixa larga da parte superior da cápsula do ombro, do processo coracoide ao tubérculo maior do úmero.
+d.en Broad band of the upper part of the shoulder capsule, from the coracoid process to the greater tubercle of the humerus.
+f.pt Limita a rotação lateral e o deslocamento do úmero para baixo.
+f.en Limits lateral rotation and downward displacement of the humerus.
+r attached-to: scapula, humerus
+s GR:318; SP:NBK441844; SP:NBK537018
+k inferior translation; external rotation
+
+@ transverse-humeral-ligament
+d.pt Faixa entre os tubérculos menor e maior do úmero, sobre o sulco intertubercular.
+d.en Band between the lesser and greater tubercles of the humerus, over the intertubercular groove.
+f.pt Converte o sulco em canal e mantém nele o tendão da cabeça longa do bíceps braquial.
+f.en Converts the groove into a canal and holds in it the tendon of the long head of the biceps brachii.
+v.pt Há estudos que não o encontram como estrutura separada.
+v.en Some studies do not find it as a separate structure.
+r attached-to: humerus | posterior: long-head-of-biceps-brachii
+s GR:319; SP:NBK534821; SP:NBK537018
+k canal; absence of a distinct
+
+# Forearm, wrist and hand
+@ quadrate-ligament
+d.pt Fibras que vão da margem inferior do ligamento anular do rádio, abaixo da incisura radial, ao colo do rádio.
+d.en Fibres that run from the lower border of the annular ligament of the radius, below the radial notch, to the neck of the radius.
+f.pt Limita a rotação da cabeça do rádio.
+f.en Limits the rotation of the head of the radius.
+r attached-to: radius, ulna | superior: annular-ligament-of-radius
+s GR:324; SP:NBK551614
+k limits the rotation
+
+@ articular-disc-of-distal-radio-ulnar-joint
+d.pt Disco triangular abaixo da cabeça da ulna, preso à base do processo estiloide da ulna e à margem da incisura ulnar do rádio. Faz parte do complexo da fibrocartilagem triangular.
+d.en Triangular disc beneath the head of the ulna, attached to the base of the styloid process of the ulna and to the edge of the ulnar notch of the radius. It is part of the triangular fibrocartilage complex.
+f.pt Une as extremidades distais do rádio e da ulna.
+f.en Binds the lower ends of the radius and ulna together.
+v.pt O centro pode ser perfurado.
+v.en Its centre may be perforated.
+r attached-to: radius, ulna
+s GR:325; SP:NBK554564
+k triangular fibrocartilage; perforated
+
+@ scapholunate-interosseous-ligament
+d.pt Ligamento entre os ossos escafoide e semilunar.
+d.en Ligament between the scaphoid and lunate bones.
+f.pt É essencial para a estabilidade do punho.
+f.en It is crucial for the stability of the wrist.
+c.pt A lesão pode evoluir para instabilidade dorsal do carpo e, depois, para colapso carpal avançado.
+c.en Injury may progress to dorsal carpal instability and then to advanced collapse of the carpus.
+r attached-to: scaphoid-bone, lunate-bone
+s SP:NBK539744
+k crucial role; advanced collapse; dorsal intercalated segmental instability
+
+@ radioscaphocapitate-ligament
+d.pt Ligamento palmar do punho que nasce no processo estiloide do rádio e se insere no escafoide e no capitato.
+d.en Palmar ligament of the wrist that arises from the styloid process of the radius and inserts on the scaphoid and the capitate.
+f.pt Fixa o rádio ao escafoide e ao capitato na face palmar.
+f.en Attaches the radius to the scaphoid and capitate on the palmar side.
+r attached-to: radius, scaphoid-bone, capitate-bone
+s SP:NBK539744; SP:NBK544512
+k radial styloid
+
+@ pisohamate-ligament
+d.pt Faixa forte do osso pisiforme ao hamato, em continuação ao tendão do flexor ulnar do carpo.
+d.en Strong band from the pisiform bone to the hamate, in continuation with the tendon of the flexor carpi ulnaris.
+f.pt Transmite a tração do flexor ulnar do carpo ao hamato e participa dos limites do canal ulnar, no punho.
+f.en Transmits the pull of the flexor carpi ulnaris to the hamate and takes part in the boundaries of the ulnar canal, at the wrist.
+c.pt O nervo ulnar passa junto a ele no canal ulnar, ou de Guyon.
+c.en The ulnar nerve passes next to it in the ulnar, or Guyon, canal.
+r attached-to: pisiform-bone, hamate-bone | adjacent: ulnar-nerve
+s GR:329; SP:NBK526051; SP:NBK526056; SP:NBK536975
+k guyon s canal
+
+@ deep-transverse-metacarpal-ligament
+d.pt Faixa fibrosa estreita na face palmar das cabeças do segundo ao quinto metacarpais.
+d.en Narrow fibrous band on the palmar surface of the heads of the second to fifth metacarpal bones.
+f.pt Une as cabeças dos metacarpais e impede que se afastem.
+f.en Connects the heads of the metacarpal bones and keeps them from separating.
+m.pt No modelo, os músculos lumbricais passam atrás do ligamento. Pelas fontes, os tendões deles passam à frente.
+m.en In the model, the lumbrical muscles pass behind the ligament. According to the sources, their tendons pass in front of it.
+r attached-to: metacarpal-bones | anterior: lumbrical-muscles-of-hand
+s GR:331; SP:NBK538428; SP:NBK538343; SP:NBK534876
+k preventing separation
+
+@ collateral-metacarpophalangeal-ligaments
+d.pt Cordões fortes de cada lado das articulações metacarpofalângicas, com uma parte própria e outra acessória.
+d.en Strong cords on each side of the metacarpophalangeal joints, with a proper and an accessory part.
+f.pt São os principais estabilizadores dessas articulações.
+f.en They are the primary stabilisers of these joints.
+c.pt A lesão do ligamento ulnar do polegar é conhecida como polegar do esquiador.
+c.en Injury to the ulnar ligament of the thumb is known as skier's thumb.
+r attached-to: metacarpal-bones
+s SP:NBK538428; SP:NBK538343
+k primary stabilizers; skier s thumb; accessory
+
+# Pelvis and hip
+@ iliolumbar-ligament
+d.pt Ligamento que irradia do processo transverso da quinta vértebra lombar até a crista ilíaca e a base do sacro.
+d.en Ligament that radiates from the transverse process of the fifth lumbar vertebra to the iliac crest and the base of the sacrum.
+f.pt Liga a pelve à coluna vertebral. Nele se origina parte do músculo quadrado do lombo.
+f.en Connects the pelvis with the vertebral column. Part of the quadratus lumborum arises from it.
+r attached-to: hip-bone, sacrum, quadratus-lumborum-muscle
+s GR:306; SP:NBK551649
+k connects the pelvis; crest of the ilium
+
+@ obturator-membrane
+d.pt Lâmina fibrosa que fecha quase todo o forame obturado do osso do quadril. Em cima, deixa o canal obturatório.
+d.en Fibrous sheet that almost completely closes the obturator foramen of the hip bone. Above, it leaves the obturator canal.
+f.pt Dá origem aos músculos obturadores e limita o canal por onde passam o nervo e os vasos obturatórios.
+f.en Gives origin to the obturator muscles and bounds the canal through which the obturator nerve and vessels pass.
+r attached-to: hip-bone, obturator-externus, obturator-internus | gives-passage: obturator-nerve, obturator-artery
+s GR:476; SP:NBK500008; SP:NBK519524
+k obturator canal; almost completely closes
+
+@ interpubic-disc
+d.pt Lâmina de fibrocartilagem que une os dois púbis. Costuma ser mais larga e espessa na mulher.
+d.en Plate of fibrocartilage that joins the two pubic bones. It tends to be broader and thicker in women.
+f.pt Une os púbis na linha mediana e permite pequenos movimentos.
+f.en Joins the pubic bones in the midline and allows slight movement.
+v.pt Com frequência tem uma cavidade no interior.
+v.en It often contains a cavity.
+r attached-to: hip-bone
+s GR:311; SP:NBK538523; SP:NBK513259
+k often contains a cavity; broader and thicker in females
+
+@ acetabular-labrum
+d.pt Orla de fibrocartilagem presa à margem do acetábulo.
+d.en Rim of fibrocartilage attached to the margin of the acetabulum.
+f.pt Aprofunda o acetábulo, aumenta a estabilidade do quadril e ajuda a resistir à luxação. Aumenta o volume do acetábulo em cerca de 33%.
+f.en Deepens the acetabulum, increases the stability of the hip and helps resist dislocation. It increases the volume of the acetabulum by about 33%.
+r attached-to: hip-bone
+s OS:9.6; SP:NBK519524; SP:NBK526019; GR:336
+k resist dislocation
+
+@ transverse-acetabular-ligament
+d.pt Fibras fortes que completam o lábio do acetábulo na parte inferior e cruzam a incisura do acetábulo.
+d.en Strong fibres that complete the acetabular labrum below and cross the acetabular notch.
+f.pt Converte a incisura em forame, por onde entram vasos e nervos na articulação. Dá origem ao ligamento da cabeça do fêmur.
+f.en Converts the notch into a foramen through which vessels and nerves enter the joint. It gives origin to the ligament of the head of the femur.
+r attached-to: hip-bone, ligament-of-head-of-femur
+s GR:336-337; SP:NBK526019
+k foramen
+
+@ ischiofemoral-ligament
+d.pt Faixa triangular da parte posterior da cápsula do quadril, do ísquio, abaixo e atrás do acetábulo, às fibras circulares da cápsula.
+d.en Triangular band of the posterior part of the hip capsule, from the ischium, below and behind the acetabulum, to the circular fibres of the capsule.
+f.pt Limita a rotação medial do quadril.
+f.en Limits medial rotation of the hip.
+r attached-to: hip-bone
+s GR:335; SP:NBK526019; SP:NBK519524
+k limits internal rotation
+
+@ pubofemoral-ligament
+d.pt Ligamento da parte anterior da cápsula do quadril. Vem do ramo superior do púbis e se mistura à cápsula e ao ligamento iliofemoral.
+d.en Ligament of the anterior part of the hip capsule. It comes from the superior ramus of the pubis and blends with the capsule and the iliofemoral ligament.
+f.pt Limita a abdução e a extensão do quadril.
+f.en Limits abduction and extension of the hip.
+r attached-to: hip-bone
+s GR:335; SP:NBK526019; SP:NBK470555; SP:NBK519524
+k abduction and extension
+
+@ zona-orbicularis
+d.pt Fibras circulares da cápsula do quadril, que formam um colar em volta do colo do fêmur.
+d.en Circular fibres of the hip capsule, which form a collar around the neck of the femur.
+f.pt Funciona como um anel que resiste à separação entre o fêmur e o acetábulo.
+f.en Acts as a ring that resists the separation of the femur from the acetabulum.
+r adjacent: femur
+s GR:334; SP:NBK526019
+k sling or collar; distraction forces
+
+# Knee
+@ transverse-ligament-of-knee
+d.pt Faixa que une a margem anterior do menisco lateral à extremidade anterior do menisco medial.
+d.en Band that connects the anterior margin of the lateral meniscus with the anterior end of the medial meniscus.
+f.pt Mantém unidas as partes anteriores dos meniscos.
+f.en Holds the anterior parts of the menisci together.
+v.pt A espessura varia, e o ligamento pode faltar.
+v.en Its thickness varies and it may be absent.
+r attached-to: lateral-meniscus, medial-meniscus
+s GR:343; SP:NBK519494
+k sometimes absent
+
+@ oblique-popliteal-ligament
+d.pt Faixa larga e plana na parte posterior da cápsula do joelho, em parte derivada do tendão do semimembranáceo.
+d.en Broad, flat band on the posterior part of the knee capsule, partly derived from the tendon of the semimembranosus.
+f.pt Reforça a parte posterior da cápsula articular. Dá origem a parte do músculo plantar.
+f.en Reinforces the posterior part of the articular capsule. It gives origin to part of the plantaris muscle.
+r attached-to: femur, tibia, semimembranosus-muscle, plantaris-muscle
+s GR:340; SP:NBK538501; SP:NBK537028; SP:NBK500017
+k broad flat
+
+@ medial-meniscotibial-ligament
+d.pt Parte da cápsula do joelho que prende o menisco medial à margem da tíbia.
+d.en Part of the knee capsule that attaches the medial meniscus to the margin of the tibia.
+f.pt Fixa a periferia do menisco medial à tíbia.
+f.en Holds the periphery of the medial meniscus to the tibia.
+r attached-to: medial-meniscus, tibia
+s GR:343; SP:NBK507780
+k medial meniscus
+
+@ lateral-meniscotibial-ligament
+d.pt Parte da cápsula do joelho que prende o menisco lateral à margem da tíbia.
+d.en Part of the knee capsule that attaches the lateral meniscus to the margin of the tibia.
+f.pt Fixa a periferia do menisco lateral à tíbia.
+f.en Holds the periphery of the lateral meniscus to the tibia.
+r attached-to: lateral-meniscus, tibia
+s GR:343
+
+@ infrapatellar-fat-pad
+d.pt Massa de gordura atrás do ligamento da patela, fora da membrana sinovial do joelho.
+d.en Mass of fat behind the patellar ligament, outside the synovial membrane of the knee.
+f.pt Separa o ligamento da patela da membrana sinovial. Leva vasos e nervos à região do ligamento cruzado anterior.
+f.en Separates the patellar ligament from the synovial membrane. It carries vessels and nerves to the region of the anterior cruciate ligament.
+r anterior: patellar-ligament
+s GR:340; SP:NBK559233
+k large infrapatellar pad
+
+# Leg and foot
+@ interosseous-membrane-of-leg
+d.pt Lâmina fina de fibras oblíquas entre as margens interósseas da tíbia e da fíbula. Tem em cima uma abertura para os vasos tibiais anteriores.
+d.en Thin sheet of oblique fibres between the interosseous borders of the tibia and fibula. Above, it has an opening for the anterior tibial vessels.
+f.pt Separa os músculos da frente dos da parte de trás da perna. Atrás dela ficam o tibial posterior e o flexor longo do hálux.
+f.en Separates the muscles on the front from those on the back of the leg. Behind it lie the tibialis posterior and the flexor hallucis longus.
+r attached-to: tibia, fibula | posterior: tibialis-posterior-muscle, flexor-hallucis-longus | gives-passage: anterior-tibial-artery
+s GR:348
+k separates the muscles
+
+@ talocalcaneal-interosseous-ligament
+d.pt Ligamento espesso e forte, do sulco entre as faces articulares inferiores do tálus à depressão correspondente do calcâneo.
+d.en Thick, strong ligament from the groove between the articular facets of the under surface of the talus to the corresponding depression of the calcaneus.
+f.pt É o principal meio de união entre os dois ossos.
+f.en It is the chief bond of union between the two bones.
+r attached-to: talus, calcaneus
+s GR:353; SP:NBK562289
+k chief bond of union
+
+@ plantar-calcaneonavicular-ligament
+d.pt Faixa larga e espessa do sustentáculo do tálus, no calcâneo, à face plantar do navicular. Também é chamada de ligamento mola.
+d.en Broad, thick band from the sustentaculum tali of the calcaneus to the plantar surface of the navicular. It is also called the spring ligament.
+f.pt Sustenta a cabeça do tálus e ajuda a manter o arco medial do pé.
+f.en Supports the head of the talus and helps to maintain the medial arch of the foot.
+c.pt Sua lesão pode contribuir para o pé plano.
+c.en Its injury may contribute to flatfoot.
+r attached-to: calcaneus, navicular-bone | superior: talus
+s GR:355; SP:NBK547675; SP:NBK562289; SP:NBK587361
+k spring ligament; pes planus; supports the head of the talus
+
+@ long-plantar-ligament
+d.pt O mais longo dos ligamentos do tarso, da face plantar do calcâneo à tuberosidade do cuboide. As fibras superficiais seguem até as bases dos metatarsais.
+d.en The longest of the ligaments of the tarsus, from the plantar surface of the calcaneus to the tuberosity of the cuboid. Its superficial fibres continue to the bases of the metatarsal bones.
+f.pt Sustenta o arco do pé e fecha o canal do tendão do fibular longo, no cuboide.
+f.en Supports the arch of the foot and closes the canal for the fibularis longus tendon, on the cuboid.
+r attached-to: calcaneus, cuboid-bone, metatarsal-bones | superior: plantar-calcaneocuboid-ligament
+s GR:354; SP:NBK519544
+k longest of all the ligaments; arch of the foot
+
+@ plantar-calcaneocuboid-ligament
+d.pt Faixa curta, larga e muito forte entre o calcâneo e o cuboide, acima do ligamento plantar longo.
+d.en Short, wide and very strong band between the calcaneus and the cuboid, above the long plantar ligament.
+f.pt Une o calcâneo ao cuboide e ajuda a manter o arco do pé.
+f.en Joins the calcaneus to the cuboid and helps to maintain the arch of the foot.
+r attached-to: calcaneus, cuboid-bone
+s GR:354; SP:NBK587361
+k great strength
+
+@ calcaneonavicular-ligament
+d.pt Parte medial do ligamento bifurcado, do dorso do calcâneo ao lado lateral do navicular.
+d.en Medial part of the bifurcate ligament, from the upper surface of the calcaneus to the lateral side of the navicular.
+f.pt Une a primeira e a segunda fileiras do tarso.
+f.en Joins the first and second rows of the tarsal bones.
+r attached-to: calcaneus, navicular-bone | lateral: calcaneocuboid-ligament
+s GR:354; SP:NBK547675
+k y shaped; second rows
+
+@ calcaneocuboid-ligament
+d.pt Parte lateral do ligamento bifurcado, do dorso do calcâneo ao lado medial do cuboide.
+d.en Lateral part of the bifurcate ligament, from the upper surface of the calcaneus to the medial side of the cuboid.
+f.pt Une a primeira e a segunda fileiras do tarso.
+f.en Joins the first and second rows of the tarsal bones.
+r attached-to: calcaneus, cuboid-bone
+s GR:354; SP:NBK549872
+k y shaped
+
+@ deep-transverse-metatarsal-ligament
+d.pt Faixa estreita que une as cabeças de todos os metatarsais. Os tendões dos flexores passam abaixo dela e os dos interósseos, acima.
+d.en Narrow band that connects the heads of all the metatarsal bones. The flexor tendons run below it and those of the interossei above.
+f.pt Mantém unidas as cabeças dos metatarsais.
+f.en Holds the heads of the metatarsal bones together.
+c.pt O nervo digital pode ser comprimido junto a ele, no terceiro espaço.
+c.en The digital nerve may be compressed next to it, in the third web space.
+r attached-to: metatarsal-bones
+s GR:359; SP:NBK587361
+k 3rd webspace; intermetatarsal ligaments

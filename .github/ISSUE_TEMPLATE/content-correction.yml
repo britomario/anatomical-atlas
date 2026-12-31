@@ -1,0 +1,31 @@
+name: Correção de conteúdo / Content correction
+description: Um nome, texto ou forma do atlas está errado. / A name, text or shape in the atlas is wrong.
+title: "[Conteúdo / Content] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Escreva em português ou inglês. Toda correção precisa de fonte. Não inclua dados de pacientes.
+        Write in Portuguese or English. Every correction needs a source. Do not include patient data.
+  - type: input
+    id: structure
+    attributes:
+      label: Estrutura / Structure
+      description: Nome da ficha ou endereço dela no atlas. / Name of the record or its address in the atlas.
+      placeholder: "https://anatomicalatlas.app/#/femur"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: O que está errado / What is wrong
+      description: O que a ficha diz ou mostra, e o que deveria dizer ou mostrar. / What the record says or shows, and what it should say or show.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Fonte / Source
+      description: Título, edição e página ou link. O título deve ser da própria estrutura ou do conjunto dela. / Title, edition and page or link. The title must be about the structure itself or its set.
+    validations:
+      required: true

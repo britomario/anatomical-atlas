@@ -1,0 +1,349 @@
+# Dural sinuses and orbit
+@ inferior-sagittal-sinus
+d.pt Seio da dura-máter na margem inferior da foice do cérebro, logo acima do corpo caloso.
+d.en Dural venous sinus in the lower margin of the falx cerebri, just above the corpus callosum.
+f.pt Une-se à veia cerebral magna para formar o seio reto.
+f.en Joins the great cerebral vein to form the straight sinus.
+r inferior: corpus-callosum | drains-to: straight-sinus
+s SP:NBK546605; SP:NBK482257
+k straight sinus
+
+@ superior-petrosal-sinus
+d.pt Seio par da dura-máter entre as fossas cranianas média e posterior, na margem superior da parte petrosa do temporal.
+d.en Paired dural venous sinus between the middle and posterior cranial fossae, on the upper border of the petrous part of the temporal bone.
+f.pt Leva sangue do seio cavernoso ao seio sigmóideo ou ao transverso. Recebe a veia petrosa superior.
+f.en Carries blood from the cavernous sinus to the sigmoid or transverse sinus. It receives the superior petrosal vein.
+c.pt O modo como a veia petrosa superior desemboca nele influencia a escolha do acesso cirúrgico.
+c.en The way the superior petrosal vein drains into it can determine the surgical approach.
+r continues-from: cavernous-sinus | inferior: sensory-root-of-trigeminal-nerve
+s SP:NBK547681; SP:NBK546605; GR:658-659
+k surgical approach
+
+@ inferior-petrosal-sinus
+d.pt Seio par da dura-máter no sulco entre a parte petrosa do temporal e a parte basilar do occipital.
+d.en Paired dural venous sinus in the groove between the petrous part of the temporal bone and the basilar part of the occipital bone.
+f.pt Leva sangue do seio cavernoso, do bulbo, da ponte e do cerebelo à veia jugular interna.
+f.en Carries blood from the cavernous sinus, the medulla, the pons and the cerebellum to the internal jugular vein.
+r continues-from: cavernous-sinus | drains-to: internal-jugular-vein
+s SP:NBK541093; SP:NBK546605; GR:648; GR:658
+k internal jugular vein
+
+@ occipital-sinus
+d.pt O menor dos seios da dura-máter, na margem fixa da foice do cerebelo.
+d.en The smallest of the dural venous sinuses, in the attached margin of the falx cerebelli.
+f.pt Leva sangue da região occipital à confluência dos seios.
+f.en Carries blood from the occipital region to the confluence of sinuses.
+s GR:658; SP:NBK482257; SP:NBK546605
+k smallest; confluence of sinuses
+
+@ basilar-venous-plexus
+d.pt Rede venosa da dura-máter sobre o clivo, até o forame magno.
+d.en Venous network of the dura mater over the clivus, down to the foramen magnum.
+f.pt Recolhe o sangue da parte anterior do tronco encefálico e une os seios petrosos inferiores.
+f.en Collects blood from the anterior brainstem and connects the inferior petrosal sinuses.
+s SP:NBK546605; GR:660
+k clivus; anterior brainstem
+
+@ anterior-intercavernous-sinus
+d.pt Canal venoso da dura-máter à frente do infundíbulo da hipófise.
+d.en Venous channel of the dura mater in front of the infundibulum of the pituitary gland.
+f.pt Liga os dois seios cavernosos.
+f.en Connects the two cavernous sinuses.
+r posterior: hypophysis
+s SP:NBK459244; SP:NBK482257
+k infundibulum of the pituitary
+
+@ posterior-intercavernous-sinus
+d.pt Canal venoso da dura-máter atrás do infundíbulo da hipófise.
+d.en Venous channel of the dura mater behind the infundibulum of the pituitary gland.
+f.pt Liga os dois seios cavernosos.
+f.en Connects the two cavernous sinuses.
+r anterior: hypophysis
+s SP:NBK459244; SP:NBK482257
+k infundibulum of the pituitary
+
+@ superior-ophthalmic-vein
+d.pt Veia da órbita que passa pela fissura orbital superior.
+d.en Vein of the orbit that passes through the superior orbital fissure.
+f.pt Drena a órbita para o seio cavernoso.
+f.en Drains the orbit into the cavernous sinus.
+c.pt Liga as veias da face ao seio cavernoso.
+c.en It links the veins of the face with the cavernous sinus.
+r drains-to: cavernous-sinus
+s SP:NBK459244; SP:NBK536921; GR:659
+k superior orbital fissure
+
+@ inferior-ophthalmic-vein
+d.pt Veia do assoalho da órbita.
+d.en Vein of the floor of the orbit.
+f.pt Drena a parte inferior da órbita para o plexo pterigóideo e o seio cavernoso.
+f.en Drains the lower part of the orbit into the pterygoid plexus and the cavernous sinus.
+r drains-to: cavernous-sinus
+s SP:NBK536921; SP:NBK553189; GR:659
+k pterygoid venous plexus
+
+# Face and neck
+@ angular-vein
+d.pt Veia do ângulo medial do olho, formada pela união das veias supratroclear e supraorbital. Continua como veia facial.
+d.en Vein at the medial angle of the eye, formed by the union of the supratrochlear and supra-orbital veins. It continues as the facial vein.
+f.pt Drena a fronte e o lado do nariz e se comunica com a veia oftálmica superior.
+f.en Drains the forehead and the side of the nose and communicates with the superior ophthalmic vein.
+r continues-as: facial-vein | adjacent: superior-ophthalmic-vein
+s SP:NBK557549; GR:645
+k superior ophthalmic
+
+@ maxillary-veins
+d.pt Tronco curto que sai da parte posterior do plexo pterigóideo.
+d.en Short trunk that leaves the posterior part of the pterygoid plexus.
+f.pt Drena as cavidades nasais, os seios paranasais, a nasofaringe e os dentes.
+f.en Drains the nasal cavity, the paranasal sinuses, the nasopharynx and the teeth.
+s SP:NBK555896; GR:645-646
+k short trunk; pterygoid plexus
+
+@ anterior-division-of-retromandibular-vein
+d.pt Divisão da veia retromandibular que segue para a frente e se une à veia facial.
+d.en Division of the retromandibular vein that passes forward and joins the facial vein.
+f.pt Forma com a veia facial a veia facial comum, que drena para a jugular interna.
+f.en Forms with the facial vein the common facial vein, which drains into the internal jugular vein.
+r continues-as: common-facial-vein
+s SP:NBK534833; SP:NBK540999; SP:NBK540961
+k internal jugular vein
+
+@ posterior-division-of-retromandibular-vein
+d.pt Divisão da veia retromandibular que se une à veia auricular posterior.
+d.en Division of the retromandibular vein that joins the posterior auricular vein.
+f.pt Forma com ela a veia jugular externa.
+f.en Forms with it the external jugular vein.
+r continues-as: external-jugular-vein
+s SP:NBK540961; SP:NBK540999; GR:646
+k external jugular vein
+
+@ common-facial-vein
+d.pt Veia curta formada pela união da veia facial com a divisão anterior da retromandibular.
+d.en Short vein formed by the union of the facial vein with the anterior division of the retromandibular vein.
+f.pt Drena a face para a veia jugular interna.
+f.en Drains the face into the internal jugular vein.
+r drains-to: internal-jugular-vein
+s SP:NBK534833; SP:NBK538325; GR:645
+k internal jugular vein
+
+@ anterior-jugular-vein
+d.pt Veia superficial da frente do pescoço, que desce perto da linha mediana.
+d.en Superficial vein of the front of the neck that descends near the midline.
+f.pt Drena a parte anterior do pescoço para a jugular externa ou a subclávia.
+f.en Drains the front of the neck into the external jugular or the subclavian vein.
+v.pt Varia de calibre, em geral em proporção inversa à jugular externa. Pode haver uma só.
+v.en It varies in size, usually in inverse proportion to the external jugular vein. There may be only one.
+r drains-to: external-jugular-vein
+s GR:647-648; SP:NBK545296; SP:NBK519014
+k inverse proportion
+
+@ lingual-vein
+d.pt Veia que drena a língua e o assoalho da boca.
+d.en Vein that drains the tongue and the floor of the mouth.
+f.pt Leva o sangue da língua à veia jugular interna.
+f.en Carries the blood of the tongue to the internal jugular vein.
+r drains-to: internal-jugular-vein
+s SP:NBK507782; SP:NBK538296; SP:NBK513258
+
+@ superior-thyroid-vein
+d.pt Veia que acompanha a artéria tireóidea superior.
+d.en Vein that accompanies the superior thyroid artery.
+f.pt Drena a parte superior da glândula tireoide para a veia jugular interna.
+f.en Drains the upper part of the thyroid gland into the internal jugular vein.
+r drains-to: internal-jugular-vein | adjacent: superior-thyroid-artery
+s SP:NBK541063; SP:NBK560666; GR:649
+k superior thyroid artery
+
+# Upper limb
+@ dorsal-venous-network-of-hand
+d.pt Rede de veias superficiais no dorso da mão, formada pelas veias metacarpais dorsais.
+d.en Network of superficial veins on the back of the hand, formed by the dorsal metacarpal veins.
+f.pt Drena a mão. O lado radial continua como veia cefálica e o lado ulnar, como veia basílica.
+f.en Drains the hand. Its radial side continues as the cephalic vein and its ulnar side as the basilic vein.
+r continues-as: cephalic-vein, basilic-vein
+s GR:660-661; SP:NBK538343
+k venous drainage
+
+@ median-antebrachial-vein
+d.pt Veia superficial da face anterior do antebraço, que drena a rede venosa da palma.
+d.en Superficial vein of the front of the forearm that drains the venous network of the palm.
+f.pt Leva o sangue da palma à veia basílica ou à mediana do cotovelo.
+f.en Carries the blood of the palm to the basilic or the median cubital vein.
+v.pt Pode se dividir em dois ramos, um para a basílica e outro para a cefálica.
+v.en It may divide into two branches, one for the basilic and one for the cephalic vein.
+r drains-to: basilic-vein
+s GR:662; OS:20.5; SP:NBK551674
+k median antebrachial vein
+
+@ brachial-veins
+d.pt Veias profundas, uma de cada lado da artéria braquial.
+d.en Deep veins, one on each side of the brachial artery.
+f.pt Drenam os músculos do braço e se unem à basílica para formar a veia axilar.
+f.en Drain the muscles of the arm and join the basilic vein to form the axillary vein.
+r continues-as: axillary-vein | adjacent: brachial-artery
+s SP:NBK507841; GR:663; SP:NBK538494
+k either side
+
+# Trunk
+@ accessory-hemi-azygos-vein
+d.pt Veia do lado esquerdo da coluna vertebral, na parte superior do tórax.
+d.en Vein on the left side of the vertebral column, in the upper thorax.
+f.pt Recebe as veias intercostais posteriores esquerdas e a veia bronquial esquerda e drena para a ázigo.
+f.en Receives the left posterior intercostal veins and the left bronchial vein and drains into the azygos vein.
+v.pt Varia em tamanho, em relação inversa com a intercostal superior esquerda.
+v.en It varies in size, in inverse relation to the left superior intercostal vein.
+r drains-to: azygos-vein
+s GR:667; SP:NBK554430; SP:NBK537353
+k varies inversely in size
+
+@ middle-cardiac-vein
+d.pt Veia do sulco interventricular posterior do coração, ao lado da artéria interventricular posterior.
+d.en Vein in the posterior interventricular sulcus of the heart, alongside the posterior interventricular artery.
+f.pt Drena a área irrigada por essa artéria para o seio coronário.
+f.en Drains the area supplied by that artery into the coronary sinus.
+r drains-to: coronary-sinus
+s SP:NBK549786; OS:19.1
+k posterior interventricular sulcus
+
+@ internal-thoracic-veins
+d.pt Veias que acompanham a artéria torácica interna.
+d.en Veins that accompany the internal thoracic artery.
+f.pt Drenam a parede anterior do tórax e parte da parede do abdome e da mama.
+f.en Drain the anterior chest wall and part of the abdominal wall and breast.
+r adjacent: internal-thoracic-artery
+s OS:20.5; GR:666; SP:NBK560486; SP:NBK554574
+k internal thoracic vein
+
+@ internal-pudendal-vein
+d.pt Veia que acompanha a artéria pudenda interna.
+d.en Vein that accompanies the internal pudendal artery.
+f.pt Drena o períneo e os órgãos genitais externos para a veia ilíaca interna.
+f.en Drains the perineum and the external genitalia into the internal iliac vein.
+r adjacent: internal-pudendal-artery
+s SP:NBK542289; SP:NBK547703
+k superficial perineal space
+
+@ deep-dorsal-vein-of-penis
+d.pt Veia da linha mediana do dorso do pênis, sob a fáscia profunda. Entra na pelve por baixo da sínfise púbica.
+d.en Vein in the midline of the dorsum of the penis, beneath the deep fascia. It enters the pelvis below the pubic symphysis.
+f.pt Drena a glande e os corpos cavernosos.
+f.en Drains the glans and the corpora cavernosa.
+c.pt Sua compressão pelo músculo bulboesponjoso reduz a saída de sangue e ajuda a ereção.
+c.en Its compression by the bulbospongiosus muscle reduces the outflow of blood and helps erection.
+r adjacent: dorsal-artery-of-penis
+s SP:NBK482236; GR:676; GR:310
+k bulbospongiosus
+
+@ superior-gluteal-veins
+d.pt Veias que acompanham a artéria glútea superior e entram na pelve pelo forame isquiático maior.
+d.en Veins that accompany the superior gluteal artery and enter the pelvis through the greater sciatic foramen.
+f.pt Drenam a região glútea para a veia ilíaca interna.
+f.en Drain the gluteal region into the internal iliac vein.
+r adjacent: superior-gluteal-artery
+s SP:NBK535408; SP:NBK557509; GR:674
+k gluteal region
+
+@ inferior-gluteal-veins
+d.pt Veias que acompanham a artéria glútea inferior.
+d.en Veins that accompany the inferior gluteal artery.
+f.pt Drenam a parte superior e posterior da coxa e a nádega para a veia ilíaca interna.
+f.en Drain the upper posterior thigh and the buttock into the internal iliac vein.
+r adjacent: inferior-gluteal-artery
+s SP:NBK557509; GR:674
+k buttock
+
+@ middle-colic-vein
+d.pt Veia que acompanha a artéria cólica média.
+d.en Vein that accompanies the middle colic artery.
+f.pt Drena o colo transverso para a veia mesentérica superior.
+f.en Drains the transverse colon into the superior mesenteric vein.
+r adjacent: middle-colic-artery
+s SP:NBK545162; GR:680-683
+k transverse colon
+
+@ right-gastro-omental-vein
+d.pt Veia que segue a curvatura maior do estômago, da esquerda para a direita.
+d.en Vein that follows the greater curvature of the stomach from left to right.
+f.pt Drena o estômago e o omento maior para a veia mesentérica superior.
+f.en Drains the stomach and the greater omentum into the superior mesenteric vein.
+v.pt Pode se unir a veias do colo e formar o tronco gastrocólico.
+v.en It may join veins of the colon to form the gastrocolic trunk.
+s SP:NBK545162; GR:680-683
+k gastrocolic trunk
+
+@ right-ascending-lumbar-vein
+d.pt Veia que sobe à frente dos processos transversos das vértebras lombares e liga as veias lombares entre si.
+d.en Vein that ascends in front of the transverse processes of the lumbar vertebrae and links the lumbar veins with each other.
+f.pt Continua com a veia ázigo e forma um caminho alternativo entre as veias cavas inferior e superior.
+f.en Continues with the azygos vein and forms an alternative path between the inferior and superior venae cavae.
+c.pt Essa via colateral ganha importância quando uma das veias cavas está obstruída.
+c.en This collateral pathway becomes important when either vena cava is obstructed.
+r continues-as: azygos-vein
+s SP:NBK535407; SP:NBK482353; GR:678
+k collateral pathway; obstructed
+
+@ left-ascending-lumbar-vein
+d.pt Veia que sobe à frente dos processos transversos das vértebras lombares e liga as veias lombares entre si.
+d.en Vein that ascends in front of the transverse processes of the lumbar vertebrae and links the lumbar veins with each other.
+f.pt Continua com a veia hemiázigo e forma um caminho alternativo entre as veias cavas inferior e superior.
+f.en Continues with the hemi-azygos vein and forms an alternative path between the inferior and superior venae cavae.
+c.pt Essa via colateral ganha importância quando uma das veias cavas está obstruída.
+c.en This collateral pathway becomes important when either vena cava is obstructed.
+r continues-as: hemi-azygos-vein
+s SP:NBK535407; SP:NBK482353; GR:678
+k collateral pathway; obstructed
+
+# Lower limb
+@ external-iliac-vein
+d.pt Continuação da veia femoral acima do ligamento inguinal. Une-se à veia ilíaca interna e forma a ilíaca comum.
+d.en Continuation of the femoral vein above the inguinal ligament. It joins the internal iliac vein to form the common iliac vein.
+f.pt Drena o membro inferior e a parte inferior da parede anterior do abdome.
+f.en Drains the lower limb and the lower part of the anterior abdominal wall.
+r continues-from: femoral-vein | continues-as: common-iliac-vein | adjacent: external-iliac-artery
+s OS:20.5; SP:NBK482258; GR:672
+k common iliac vein; inguinal ligament
+
+@ deep-femoral-vein
+d.pt Veia que acompanha a artéria femoral profunda.
+d.en Vein that accompanies the deep femoral artery.
+f.pt Drena os músculos profundos da coxa para a veia femoral.
+f.en Drains the deep muscles of the thigh into the femoral vein.
+r drains-to: femoral-vein | adjacent: deep-femoral-artery
+s OS:20.5; SP:NBK538501; SP:NBK557509
+k femoral vein
+
+@ anterior-tibial-veins
+d.pt Veias profundas que acompanham a artéria tibial anterior.
+d.en Deep veins that accompany the anterior tibial artery.
+f.pt Drenam o compartimento anterior da perna para a veia poplítea.
+f.en Drain the anterior compartment of the leg into the popliteal vein.
+r continues-as: popliteal-vein | adjacent: anterior-tibial-artery
+s OS:20.5; SP:NBK536981; GR:672
+k anterior compartment
+
+@ posterior-tibial-veins
+d.pt Veias profundas que acompanham a artéria tibial posterior e recebem as veias plantares.
+d.en Deep veins that accompany the posterior tibial artery and receive the plantar veins.
+f.pt Drenam a planta do pé e os músculos posteriores da perna para a veia poplítea.
+f.en Drain the sole of the foot and the posterior muscles of the leg into the popliteal vein.
+r continues-as: popliteal-vein | adjacent: posterior-tibial-artery | receives: medial-plantar-veins, lateral-plantar-veins
+s SP:NBK459362; OS:20.5; GR:670-672
+k plantar surface of the foot
+
+@ fibular-veins
+d.pt Veias profundas que acompanham a artéria fibular, na parte posterior e lateral da perna.
+d.en Deep veins that accompany the fibular artery, in the posterior and lateral part of the leg.
+f.pt Drenam o compartimento lateral da perna.
+f.en Drain the lateral compartment of the leg.
+r adjacent: fibular-artery
+s OS:20.5; SP:NBK538280; SP:NBK536981
+k posterior lateral aspect; lateral compartment
+
+@ perforating-veins
+d.pt Veias que atravessam a fáscia e ligam as veias superficiais às profundas do membro inferior.
+d.en Veins that pierce the fascia and connect the superficial with the deep veins of the lower limb.
+f.pt Comunicam os dois sistemas venosos e permitem a drenagem colateral.
+f.en Join the two venous systems and allow collateral drainage.
+s SP:NBK546676; SP:NBK542295
+k superficial veins and the deep veins

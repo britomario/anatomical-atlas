@@ -1,0 +1,254 @@
+@ deltoid-m
+d.pt Músculo espesso e triangular que cobre a articulação do ombro pela frente, por trás e lateralmente e dá ao ombro o contorno arredondado. Suas fibras convergem para a face lateral do úmero.
+d.en Thick, triangular muscle that covers the shoulder joint in front, behind and laterally and gives the shoulder its rounded contour. Its fibres converge on the lateral side of the humerus.
+f.pt Abduz o braço. A parte clavicular flete e roda medialmente o braço; a parte espinal da escápula estende e roda lateralmente.
+f.en Abducts the arm. The clavicular part flexes and medially rotates the arm; the scapular spinal part extends and laterally rotates it.
+o.pt Terço lateral da clavícula, acrômio e espinha da escápula.
+o.en Lateral third of the clavicle, acromion and spine of the scapula.
+i.pt Tuberosidade para o músculo deltoide, no úmero.
+i.en Deltoid tuberosity of the humerus.
+n.pt Nervo axilar.
+n.en Axillary nerve.
+c.pt O nervo axilar contorna o colo cirúrgico do úmero até chegar ao deltoide. Lesão do nervo axilar e ruptura da veia cefálica são complicações descritas nos acessos cirúrgicos ao ombro que mobilizam o músculo.
+c.en The axillary nerve courses around the surgical neck of the humerus to reach the deltoid. Axillary nerve damage and cephalic vein rupture are described complications of shoulder approaches that manipulate the muscle.
+r innervated-by: axillary-n | supplied-by: posterior-circumflex-humeral-a, thoraco-acromial-a | attached-to: clavicle, scapula, humerus
+s SP:NBK537056; OS:11.5; GR:439
+k rounded contour; surgical neck; cephalic vein
+
+@ supraspinatus-m
+d.pt Músculo do manguito rotador que ocupa a fossa supraespinal. Seu tendão passa sob o acrômio, cruza a parte superior da articulação do ombro e se une à cápsula articular.
+d.en Rotator cuff muscle that occupies the supraspinous fossa. Its tendon passes beneath the acromion, crosses the upper part of the shoulder joint and blends with the joint capsule.
+f.pt Inicia a abdução do braço, nos primeiros 15°, e depois auxilia o deltoide. Ajuda a estabilizar a cabeça do úmero.
+f.en Initiates abduction of the arm, over the first 15°, and then assists the deltoid. Helps to stabilise the head of the humerus.
+o.pt Fossa supraespinal da escápula.
+o.en Supraspinous fossa of the scapula.
+i.pt Tubérculo maior do úmero, na impressão superior.
+i.en Greater tubercle of the humerus, highest impression.
+n.pt Nervo supraescapular (C5, C6).
+n.en Suprascapular nerve (C5, C6).
+c.pt O nervo supraescapular passa pelo forame supraescapular, enquanto a artéria supraescapular passa acima dele. Essa disposição importa na descompressão do nervo.
+c.en The suprascapular nerve passes through the suprascapular foramen, whereas the suprascapular artery passes above it. This arrangement matters when the nerve is decompressed.
+r innervated-by: suprascapular-n | supplied-by: suprascapular-a | attached-to: scapula, humerus | superior: trapezius-m
+s SP:NBK441844; SP:NBK537056; GR:440
+k initiate abduction; acromion
+
+@ infraspinatus-m
+d.pt Músculo triangular e espesso do manguito rotador que ocupa a maior parte da fossa infraespinal. O tendão cruza a parte posterior da cápsula do ombro.
+d.en Thick, triangular rotator cuff muscle that occupies the chief part of the infraspinous fossa. The tendon crosses the posterior part of the shoulder joint capsule.
+f.pt Roda lateralmente o braço e estabiliza a articulação do ombro.
+f.en Laterally rotates the arm and stabilises the shoulder joint.
+o.pt Fossa infraespinal da escápula.
+o.en Infraspinous fossa of the scapula.
+i.pt Tubérculo maior do úmero, na impressão média.
+i.en Greater tubercle of the humerus, middle impression.
+n.pt Nervo supraescapular (C5, C6).
+n.en Suprascapular nerve (C5, C6).
+r innervated-by: suprascapular-n | supplied-by: suprascapular-a, circumflex-scapular-a | attached-to: scapula, humerus | inferior: teres-minor-m
+s SP:NBK441844; GR:441
+k lateral external rotators
+
+@ teres-minor-m
+d.pt Músculo estreito e alongado do manguito rotador, situado abaixo do infraespinal e acima do redondo maior. Forma o limite superior do espaço quadrangular.
+d.en Narrow, elongated rotator cuff muscle that lies below the infraspinatus and above the teres major. It forms the superior boundary of the quadrangular space.
+f.pt Roda lateralmente o braço e estabiliza a articulação do ombro contra a luxação anterior.
+f.en Laterally rotates the arm and stabilises the shoulder joint against anterior dislocation.
+o.pt Face posterior da escápula, junto à margem lateral.
+o.en Posterior surface of the scapula, along its lateral border.
+i.pt Tubérculo maior do úmero, na impressão inferior.
+i.en Greater tubercle of the humerus, lowest impression.
+n.pt Nervo axilar (C5, C6).
+n.en Axillary nerve (C5, C6).
+c.pt O nervo axilar e a artéria circunflexa posterior do úmero atravessam o espaço quadrangular, limitado acima pelo redondo menor, abaixo pelo redondo maior, lateralmente pelo colo cirúrgico do úmero e medialmente pela cabeça longa do tríceps.
+c.en The axillary nerve and the posterior circumflex humeral artery cross the quadrangular space, bounded above by the teres minor, below by the teres major, laterally by the surgical neck of the humerus and medially by the long head of the triceps.
+r innervated-by: axillary-n | supplied-by: posterior-circumflex-humeral-a, circumflex-scapular-a, subscapular-a | attached-to: scapula, humerus | superior: infraspinatus-m | inferior: teres-major-m
+s SP:NBK513324; SP:NBK441844; GR:441
+k quadrangular space; anterior dislocation
+
+@ teres-major-m
+d.pt Músculo espesso e achatado que vai do ângulo inferior da escápula ao úmero, passando à frente da cabeça longa do tríceps. No úmero, seu tendão fica atrás do tendão do latíssimo do dorso.
+d.en Thick, flattened muscle that runs from the inferior angle of the scapula to the humerus, passing anterior to the long head of the triceps. At the humerus its tendon lies behind that of the latissimus dorsi.
+f.pt Aduz, estende e roda medialmente o braço, junto com o latíssimo do dorso.
+f.en Adducts, extends and medially rotates the arm together with the latissimus dorsi.
+o.pt Face posterior do ângulo inferior da escápula.
+o.en Posterior surface of the inferior angle of the scapula.
+i.pt Lábio medial do sulco intertubercular do úmero.
+i.en Medial lip of the intertubercular groove of the humerus.
+n.pt Nervo subescapular inferior.
+n.en Lower subscapular nerve.
+v.pt Variantes são raras e foram descritas sobretudo na inserção.
+v.en Variants are rare and have been reported mainly at the insertion.
+c.pt O redondo maior participa da estabilização do ombro, mas não faz parte do manguito rotador. É usado em transferências tendíneas para reparo do manguito.
+c.en The teres major helps to stabilise the shoulder but is not one of the rotator cuff muscles. It is used in tendon transfers for rotator cuff repair.
+r innervated-by: inferior-subscapular-n | supplied-by: thoracodorsal-a, posterior-circumflex-humeral-a | attached-to: scapula, humerus | anterior: latissimus-dorsi-m | posterior: long-head-of-triceps-brachii | superior: teres-minor-m
+s SP:NBK580487; GR:442
+k tendon transfer
+
+@ subscapularis-m
+d.pt Grande músculo triangular do manguito rotador que preenche a fossa subescapular, na face anterior da escápula. O tendão passa à frente da articulação do ombro.
+d.en Large, triangular rotator cuff muscle that fills the subscapular fossa on the anterior aspect of the scapula. Its tendon passes in front of the shoulder joint.
+f.pt Principal rotador medial do braço no ombro. Ajuda a impedir a luxação anterior do úmero.
+f.en Primary medial rotator of the arm at the shoulder. Helps to prevent anterior dislocation of the humerus.
+o.pt Fossa subescapular da escápula.
+o.en Subscapular fossa of the scapula.
+i.pt Tubérculo menor do úmero.
+i.en Lesser tubercle of the humerus.
+n.pt Nervos subescapulares superior e inferior (C5, C6, C7).
+n.en Upper and lower subscapular nerves (C5, C6, C7).
+r innervated-by: superior-subscapular-n, inferior-subscapular-n | attached-to: scapula, humerus
+s SP:NBK441844; SP:NBK513324; GR:440-441
+k primary medial internal rotator; anterior dislocation
+
+@ trapezius-m
+d.pt Músculo plano e triangular que cobre a parte posterior do pescoço, o ombro e a parte superior do dorso. Tem partes descendente, transversa e ascendente e forma o limite posterior do trígono cervical posterior.
+d.en Flat, triangular muscle that covers the back of the neck, the shoulder and the upper back. It has descending, transverse and ascending parts and forms the posterior border of the posterior triangle of the neck.
+f.pt As fibras superiores elevam a escápula, as médias a retraem e as inferiores a deprimem. Em conjunto, rodam a escápula para cima; atuando dos dois lados, a parte superior estende a cabeça.
+f.en The upper fibres elevate the scapula, the middle fibres retract it and the lower fibres depress it. Together they rotate the scapula upwards; acting on both sides, the upper part extends the head.
+o.pt Protuberância occipital externa, linha nucal superior, ligamento nucal e processos espinhosos de C7 a T12.
+o.en External occipital protuberance, superior nuchal line, nuchal ligament and spinous processes of C7 to T12.
+i.pt Terço lateral da clavícula, acrômio e espinha da escápula.
+i.en Lateral third of the clavicle, acromion and spine of the scapula.
+n.pt Nervo acessório.
+n.en Accessory nerve.
+v.pt O suprimento arterial varia. No padrão mais comum, a artéria cervical transversa é a principal, com contribuição da artéria dorsal da escápula e de artérias intercostais posteriores.
+v.en The arterial supply varies. In the most common pattern the transverse cervical artery is the main source, with contributions from the dorsal scapular artery and posterior intercostal arteries.
+c.pt Quando o nervo acessório é lesado no trígono cervical posterior, só o trapézio é desnervado; o esternocleidomastóideo é poupado.
+c.en When the accessory nerve is injured in the posterior triangle of the neck, only the trapezius is denervated; the sternocleidomastoid is spared.
+r innervated-by: accessory-n | supplied-by: transverse-cervical-a | attached-to: occipital-bone, clavicle, scapula | adjacent: sternocleidomastoid-m
+s SP:NBK518994; GR:432
+k posterior triangle
+
+@ latissimus-dorsi-m
+d.pt Músculo largo, plano e triangular que cobre a região lombar e a metade inferior da região torácica e se estreita até o úmero. Suas fixações ficam à frente das do trapézio.
+d.en Broad, flat, triangular muscle that covers the lumbar region and the lower half of the thoracic region and narrows towards the humerus. Its attachments lie anterior to those of the trapezius.
+f.pt Aduz, estende e roda medialmente o braço na articulação do ombro.
+f.en Adducts, extends and medially rotates the arm at the shoulder joint.
+o.pt Processos espinhosos das seis últimas vértebras torácicas, fáscia toracolombar, crista ilíaca, três ou quatro últimas costelas e ângulo inferior da escápula.
+o.en Spinous processes of the lower six thoracic vertebrae, thoracolumbar fascia, iliac crest, lower three or four ribs and inferior angle of the scapula.
+i.pt Sulco intertubercular do úmero.
+i.en Intertubercular groove of the humerus.
+n.pt Nervo toracodorsal (C6, C7, C8).
+n.en Thoracodorsal nerve (C6, C7, C8).
+v.pt Pode haver um arco muscular entre a margem axilar do latíssimo do dorso e o peitoral maior, o coracobraquial ou a fáscia do bíceps, cruzando à frente dos vasos e nervos axilares.
+v.en A muscular arch may extend from the axillary border of the latissimus dorsi, anterior to the axillary vessels and nerves, to the pectoralis major, the coracobrachialis or the fascia of the biceps.
+c.pt É usado como retalho em cirurgias reconstrutivas, com perda funcional mínima quando os demais músculos que aduzem e rodam medialmente o braço estão íntegros.
+c.en It is used as a flap in reconstructive surgery, with minimal functional loss when the other muscles that adduct and medially rotate the arm are intact.
+r innervated-by: thoracodorsal-n | supplied-by: thoracodorsal-a | attached-to: humerus, scapula | posterior: trapezius-m, teres-major-m
+s SP:NBK448120; GR:432
+k reconstruction
+
+@ rhomboid-major-m
+d.pt Músculo plano e quadrangular situado abaixo do romboide menor e coberto pelo trapézio. Liga a coluna torácica à margem medial da escápula.
+d.en Flat, quadrangular muscle that lies below the rhomboid minor, deep to the trapezius. It joins the thoracic spine to the medial border of the scapula.
+f.pt Retrai a escápula, roda-a para baixo e a mantém junto à parede posterior do tórax.
+f.en Retracts the scapula, rotates it downwards and keeps it against the posterior thoracic wall.
+o.pt Processos espinhosos de T2 a T5.
+o.en Spinous processes of T2 to T5.
+i.pt Margem medial da escápula, abaixo da raiz da espinha.
+i.en Medial border of the scapula, below the root of the spine.
+n.pt Nervo dorsal da escápula (C5).
+n.en Dorsal scapular nerve (C5).
+c.pt A perda da função dos romboides produz escápula alada, com destaque da margem medial.
+c.en Loss of rhomboid function causes winging of the medial border of the scapula.
+r innervated-by: dorsal-scapular-n | attached-to: scapula | superior: rhomboid-minor-m | posterior: trapezius-m
+s SP:NBK534856; GR:434; OS:11.5
+k winging
+
+@ rhomboid-minor-m
+d.pt Pequeno músculo cilíndrico situado acima do romboide maior. Liga a transição cervicotorácica à escápula, na altura da raiz da espinha.
+d.en Small, cylindrical muscle that lies above the rhomboid major. It joins the cervicothoracic junction to the scapula, level with the root of the scapular spine.
+f.pt Retrai a escápula e a estabiliza durante os movimentos do cíngulo do membro superior.
+f.en Retracts the scapula and stabilises it during movements of the pectoral girdle.
+o.pt Ligamento nucal e processos espinhosos de C7 e T1.
+o.en Nuchal ligament and spinous processes of C7 and T1.
+i.pt Margem medial da escápula, junto à base da espinha.
+i.en Medial border of the scapula, near the base of the spine.
+n.pt Nervo dorsal da escápula (C5).
+n.en Dorsal scapular nerve (C5).
+r innervated-by: dorsal-scapular-n | attached-to: scapula | inferior: rhomboid-major-m | superior: levator-scapulae
+s SP:NBK534856; GR:434; OS:11.5
+k ligamentum nuchae
+
+@ levator-scapulae
+d.pt Músculo situado na parte posterior e lateral do pescoço, que participa do assoalho do trígono cervical posterior. É coberto acima pelo esternocleidomastóideo e abaixo pelo trapézio.
+d.en Muscle at the back and side of the neck that forms part of the floor of the posterior triangle. It is covered above by the sternocleidomastoid and below by the trapezius.
+f.pt Eleva a escápula e a roda para baixo. Auxilia a extensão, a rotação e a flexão lateral do pescoço para o mesmo lado.
+f.en Elevates the scapula and rotates it downwards. Assists extension, ipsilateral rotation and lateral flexion of the neck.
+o.pt Processos transversos de C1 a C4.
+o.en Transverse processes of C1 to C4.
+i.pt Margem medial da escápula, entre o ângulo superior e a raiz da espinha.
+i.en Medial border of the scapula, between the superior angle and the root of the spine.
+n.pt Nervo dorsal da escápula e ramos dos nervos cervicais C3 e C4.
+n.en Dorsal scapular nerve and branches of cervical nerves C3 and C4.
+c.pt A artéria cervical transversa se divide em ramos superficial e profundo ao nível deste músculo, que serve de referência em bloqueios paravertebrais cervicais por via posterior.
+c.en The transverse cervical artery divides into superficial and deep branches at the level of this muscle, which serves as a landmark for cervical paravertebral blocks by the posterior approach.
+r innervated-by: dorsal-scapular-n | attached-to: atlas, axis, scapula | inferior: rhomboid-minor-m
+s SP:NBK553120; GR:434-435
+k posterior triangle; paravertebral block
+
+@ pectoralis-major-m
+d.pt Músculo espesso, em leque, o maior da parede anterior do tórax. Fica sob o tecido mamário e forma a parede anterior da axila. Tem parte clavicular, parte esternocostal e parte abdominal.
+d.en Thick, fan-shaped muscle, the largest of the anterior chest wall. It lies beneath the breast tissue and forms the anterior wall of the axilla. It has clavicular, sternocostal and abdominal parts.
+f.pt Aduz e roda medialmente o braço. A parte clavicular flete o braço; a esternocostal o estende a partir da posição fletida.
+f.en Adducts and medially rotates the arm. The clavicular head flexes the arm; the sternocostal head extends it from the flexed position.
+o.pt Metade medial da clavícula, face anterior do esterno, primeiras cartilagens costais e aponeurose do músculo oblíquo externo do abdome.
+o.en Medial half of the clavicle, anterior surface of the sternum, upper costal cartilages and aponeurosis of the external oblique muscle.
+i.pt Lábio lateral do sulco intertubercular do úmero.
+i.en Lateral lip of the intertubercular groove of the humerus.
+n.pt Nervos peitorais lateral e medial.
+n.en Lateral and medial pectoral nerves.
+v.pt O músculo esternal, uma faixa muscular ao lado do esterno, é encontrado em 5% a 8% da população.
+v.en The sternalis, a strip of muscle beside the sternum, is found in 5% to 8% of the population.
+c.pt As rupturas do tendão ocorrem quase só em homens de 20 a 40 anos, e cerca de 50% acontecem em exercícios com carga, como o supino.
+c.en Tendon tears occur almost only in men aged 20 to 40 years, and around 50% happen during weight-bearing exercise such as the bench press.
+r innervated-by: lateral-pectoral-n, medial-pectoral-n | supplied-by: thoraco-acromial-a | attached-to: clavicle, sternum, humerus | posterior: pectoralis-minor-m
+s SP:NBK525991; SP:NBK545241; GR:436
+k anterior wall of axilla; bench press
+
+@ pectoralis-minor-m
+d.pt Músculo fino e triangular situado sob o peitoral maior. Cruza à frente da artéria axilar e a divide, por convenção, em três partes.
+d.en Thin, triangular muscle that lies beneath the pectoralis major. It crosses in front of the axillary artery and by convention divides it into three parts.
+f.pt Deprime a escápula e a traciona para a frente; eleva as costelas quando a escápula está fixa.
+f.en Depresses the scapula and draws it forwards; raises the ribs when the scapula is fixed.
+o.pt Terceira, quarta e quinta costelas, junto às cartilagens.
+o.en Third, fourth and fifth ribs, near their cartilages.
+i.pt Processo coracoide da escápula.
+i.en Coracoid process of the scapula.
+n.pt Nervo peitoral medial.
+n.en Medial pectoral nerve.
+c.pt O espaço entre o músculo e as costelas dá passagem ao feixe vasculonervoso do membro superior.
+c.en The space between the muscle and the ribs transmits the neurovascular bundle of the upper limb.
+r innervated-by: medial-pectoral-n | attached-to: scapula, ribs | anterior: pectoralis-major-m | posterior: axillary-a, brachial-plexus
+s SP:NBK545241; SP:NBK482174; GR:438
+k coracoid process
+
+@ serratus-anterior-m
+d.pt Lâmina muscular fina situada entre as costelas e a escápula, na parte superior e lateral do tórax. Suas digitações são palpáveis entre o peitoral maior e o latíssimo do dorso.
+d.en Thin muscular sheet between the ribs and the scapula at the upper and lateral part of the thorax. It is palpable between the pectoralis major and the latissimus dorsi.
+f.pt Traciona a escápula para a frente e a mantém contra o tórax. Com o trapézio, roda a escápula para cima, o que permite elevar o braço acima da cabeça.
+f.en Draws the scapula forwards and holds it against the thorax. With the trapezius it rotates the scapula upwards, which allows overhead lifting.
+o.pt Oito ou nove primeiras costelas.
+o.en First eight or nine ribs.
+i.pt Face costal da margem medial da escápula, do ângulo superior ao inferior.
+i.en Costal surface of the medial border of the scapula, from the superior to the inferior angle.
+n.pt Nervo torácico longo (C5, C6, C7).
+n.en Long thoracic nerve (C5, C6, C7).
+c.pt O nervo torácico longo desce ao longo do músculo. Mastectomia radical, linfadenectomia axilar, ressecção da primeira costela e toracotomia posterolateral estão entre os procedimentos associados à sua lesão, que causa escápula alada.
+c.en The long thoracic nerve descends along the muscle. Radical mastectomy, axillary lymph node dissection, first rib resection and posterolateral thoracotomy are among the procedures associated with its injury, which causes scapular winging.
+r innervated-by: long-thoracic-n | supplied-by: lateral-thoracic-a, thoracodorsal-a | attached-to: scapula, ribs | posterior: subscapularis-m
+s SP:NBK531457; SP:NBK545241; GR:438
+k winging; radical mastectomy
+
+@ subclavius-m
+d.pt Pequeno músculo triangular situado entre a clavícula e a primeira costela.
+d.en Small, triangular muscle placed between the clavicle and the first rib.
+f.pt Deprime e estabiliza a clavícula durante os movimentos do ombro.
+f.en Depresses and stabilises the clavicle during movements of the shoulder.
+o.pt Primeira costela e sua cartilagem.
+o.en First rib and its cartilage.
+i.pt Sulco na face inferior da clavícula.
+i.en Groove on the under surface of the clavicle.
+n.pt Nervo subclávio.
+n.en Subclavian nerve.
+r innervated-by: subclavian-n | supplied-by: thoraco-acromial-a | attached-to: first-rib, clavicle
+s SP:NBK545241; GR:438; OS:11.5
+k first rib

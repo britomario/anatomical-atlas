@@ -1,0 +1,310 @@
+@ splenius-capitis-m
+d.pt Músculo da parte posterior do pescoço, situado sob o trapézio e sobre o semiespinal da cabeça e o longuíssimo da cabeça. Forma parte do assoalho do trígono cervical posterior.
+d.en Muscle of the back of the neck, deep to the trapezius and superficial to the semispinalis capitis and longissimus capitis. It forms part of the floor of the posterior triangle of the neck.
+f.pt De um lado, roda a cabeça para o mesmo lado; dos dois lados, estende a cabeça.
+f.en Acting on one side, rotates the head to the same side; on both sides, extends the head.
+o.pt Ligamento nucal e processos espinhosos de C7 a T3 ou T4.
+o.en Nuchal ligament and spinous processes of C7 to T3 or T4.
+i.pt Processo mastoide e terço lateral da linha nucal superior.
+i.en Mastoid process and lateral third of the superior nuchal line.
+n.pt Ramos posteriores de C2 e C3.
+n.en Posterior rami of C2 and C3.
+v.pt Pode faltar ou variar em suas fixações vertebrais.
+v.en It may be absent or vary in its vertebral attachments.
+r attached-to: temporal-bone, occipital-bone | posterior: trapezius-m
+s SP:NBK537074; OS:11.3; GR:397
+k posterior triangle
+
+@ erector-spinae
+d.pt Conjunto de músculos longos que ocupa o sulco ao lado da coluna vertebral, do sacro ao crânio. Divide-se em três colunas: iliocostal, lateral; longuíssimo, intermediária e maior; e espinal, medial.
+d.en Set of long muscles that lies in the groove beside the vertebral column, from the sacrum to the skull. It splits into three columns: iliocostalis, lateral; longissimus, intermediate and largest; and spinalis, medial.
+f.pt Estende a coluna vertebral e a mantém ereta; de um lado, inclina-a lateralmente.
+f.en Extends the vertebral column and keeps it erect; acting on one side, bends it laterally.
+n.pt Ramos posteriores dos nervos espinais.
+n.en Posterior rami of the spinal nerves.
+r attached-to: sacrum, ribs, hip-bone | anterior: multifidus-ms
+s SP:NBK537074; OS:11.3; GR:397-399
+k dorsal rami; extension
+
+@ multifidus-ms
+d.pt Feixes carnosos e tendíneos que preenchem o sulco ao lado dos processos espinhosos, do sacro ao áxis. Cada feixe sobe de 2 a 4 segmentos e cobre as lâminas das vértebras.
+d.en Fleshy and tendinous fasciculi that fill the groove beside the spinous processes, from the sacrum to the axis. Each fasciculus spans 2 to 4 segments and covers the laminae of the vertebrae.
+f.pt Estabiliza a coluna, auxilia a extensão e roda o tronco para o lado oposto.
+f.en Stabilises the vertebral column, assists extension and rotates the trunk to the opposite side.
+n.pt Ramos posteriores dos nervos espinais.
+n.en Posterior rami of the spinal nerves.
+c.pt O multífido medial recebe um único ramo do ramo posterior, sem suprimento intersegmentar, o que o torna vulnerável nas cirurgias da coluna.
+c.en The medial multifidus receives only one branch of the posterior ramus, with no intersegmental supply, which makes it vulnerable during spinal surgery.
+r attached-to: sacrum, axis | posterior: erector-spinae
+s SP:NBK537074; GR:400
+k intersegmental supply
+
+@ suboccipital-ms
+d.pt Quatro pequenos pares de músculos situados sob o occipital, entre o áxis, o atlas e o crânio. Três deles delimitam o trígono suboccipital, onde se encontram a artéria vertebral e o nervo suboccipital.
+d.en Four small pairs of muscles below the occipital bone, between the axis, the atlas and the skull. Three of them bound the suboccipital triangle, which locates the vertebral artery and the suboccipital nerve.
+f.pt Estendem e rodam a cabeça e controlam sua posição sobre a coluna cervical.
+f.en Extend and rotate the head and control its position on the cervical spine.
+n.pt Nervo suboccipital, ramo posterior de C1.
+n.en Suboccipital nerve, the posterior ramus of C1.
+c.pt A artéria vertebral passa sob estes músculos, o que importa no acesso cirúrgico à fossa posterior do crânio.
+c.en The vertebral artery passes beneath these muscles, which matters in surgical access to the posterior cranial fossa.
+r supplied-by: vertebral-a | attached-to: atlas, axis, occipital-bone
+s SP:NBK567762; GR:401-402
+k suboccipital triangle
+
+@ serratus-posterior-superior-m
+d.pt Músculo fino e quadrilátero da parte superior e posterior do tórax.
+d.en Thin, quadrilateral muscle at the upper and back part of the thorax.
+f.pt Eleva as costelas 2 a 5 na inspiração.
+f.en Elevates ribs 2 to 5 during inspiration.
+o.pt Ligamento nucal e processos espinhosos de C7 a T2 ou T3.
+o.en Nuchal ligament and spinous processes of C7 to T2 or T3.
+i.pt Margens superiores das costelas 2 a 5.
+i.en Upper borders of ribs 2 to 5.
+n.pt Nervos intercostais 2 a 5.
+n.en Intercostal nerves 2 to 5.
+r innervated-by: intercostal-ns | attached-to: ribs
+s SP:NBK537216; SP:NBK538321; GR:404
+k inspiration
+
+@ serratus-posterior-inferior-m
+d.pt Músculo quadrilátero irregular, na transição entre as regiões torácica e lombar, mais largo que o serrátil posterior superior.
+d.en Irregularly quadrilateral muscle at the junction of the thoracic and lumbar regions, broader than the serratus posterior superior.
+f.pt Puxa as últimas costelas para baixo.
+f.en Draws the lower ribs downwards.
+o.pt Processos espinhosos das duas últimas vértebras torácicas e das duas ou três primeiras lombares.
+o.en Spinous processes of the lower two thoracic and upper two or three lumbar vertebrae.
+i.pt Margens inferiores das quatro últimas costelas.
+i.en Inferior borders of the lower four ribs.
+n.pt Ramos anteriores de T9 a T12.
+n.en Anterior rami of T9 to T12.
+r attached-to: ribs | posterior: latissimus-dorsi-m
+s SP:NBK537216; SP:NBK538321; GR:404
+k lower ribs
+
+@ external-intercostal-ms
+d.pt Onze pares de músculos, a camada mais superficial dos espaços intercostais. Vão dos tubérculos das costelas até perto das cartilagens costais, onde continuam como membrana.
+d.en Eleven pairs of muscles, the most superficial layer of the intercostal spaces. They extend from the tubercles of the ribs to the costal cartilages, where they continue as a membrane.
+f.pt Elevam as costelas na inspiração.
+f.en Elevate the ribs during inspiration.
+o.pt Margem inferior da costela de cima.
+o.en Lower border of the rib above.
+i.pt Margem superior da costela de baixo.
+i.en Upper border of the rib below.
+n.pt Nervos intercostais.
+n.en Intercostal nerves.
+c.pt Vasos e nervos correm junto à margem inferior de cada costela; por isso, agulhas e drenos são introduzidos logo acima da costela de baixo.
+c.en Vessels and nerves run along the inferior border of each rib; needles and drains are therefore introduced immediately above the rib below.
+r innervated-by: intercostal-ns | supplied-by: posterior-intercostal-as | attached-to: ribs | medial: internal-intercostal-ms
+s SP:NBK538321; SP:NBK535414; OS:11.4; GR:403
+k superior to rib
+
+@ internal-intercostal-ms
+d.pt Onze pares de músculos situados sob os intercostais externos, com fibras perpendiculares às deles. Começam no esterno e vão até os ângulos das costelas.
+d.en Eleven pairs of muscles beneath the external intercostals, with fibres perpendicular to them. They start at the sternum and extend to the angles of the ribs.
+f.pt Aproximam as costelas na expiração forçada.
+f.en Bring the ribs closer together in forced exhalation.
+o.pt Sulco da costela de cima.
+o.en Costal groove of the rib above.
+i.pt Margem superior da costela de baixo.
+i.en Upper border of the rib below.
+n.pt Nervos intercostais.
+n.en Intercostal nerves.
+r innervated-by: intercostal-ns | attached-to: ribs | lateral: external-intercostal-ms | medial: innermost-intercostal-ms, intercostal-ns
+s SP:NBK538321; SP:NBK535414; OS:11.4; GR:403
+k perpendicular
+
+@ innermost-intercostal-ms
+d.pt Camada muscular mais profunda dos espaços intercostais. A veia, a artéria e o nervo intercostais, nessa ordem de cima para baixo, correm entre ela e os intercostais internos.
+d.en Deepest muscle layer of the intercostal spaces. The intercostal vein, artery and nerve, in that order from above downwards, run between it and the internal intercostals.
+f.pt Atua com os intercostais internos na expiração.
+f.en Acts with the internal intercostals in exhalation.
+o.pt Parte medial do sulco da costela de cima.
+o.en Medial aspect of the costal groove of the rib above.
+i.pt Face interna da costela de baixo.
+i.en Internal aspect of the rib below.
+n.pt Nervos intercostais.
+n.en Intercostal nerves.
+r innervated-by: intercostal-ns | attached-to: ribs | lateral: internal-intercostal-ms, intercostal-ns, posterior-intercostal-as
+s SP:NBK538321; SP:NBK535414; SP:NBK538238
+k vein artery nerve
+
+@ diaphragm
+d.pt Septo musculofibroso em cúpula que separa o tórax do abdome. As fibras partem do esterno, das costelas e das vértebras lombares e convergem para um centro tendíneo. O lado esquerdo fica um pouco mais baixo que o direito por causa do fígado.
+d.en Dome-shaped musculofibrous septum that separates the thorax from the abdomen. Its fibres arise from the sternum, the ribs and the lumbar vertebrae and converge on a central tendon. The left side lies slightly lower than the right because of the liver.
+f.pt Principal músculo da inspiração: ao contrair, abaixa o centro tendíneo e aumenta o diâmetro vertical do tórax. Também eleva a pressão intra-abdominal.
+f.en Main muscle of inspiration: on contraction it lowers the central tendon and increases the vertical diameter of the thorax. It also raises intra-abdominal pressure.
+o.pt Processo xifoide, seis últimas costelas e vértebras lombares.
+o.en Xiphoid process, lower six ribs and lumbar vertebrae.
+i.pt Centro tendíneo.
+i.en Central tendon.
+n.pt Nervo frênico (C3, C4, C5). Os seis últimos nervos intercostais dão a sensibilidade da periferia.
+n.en Phrenic nerve (C3, C4, C5). The lower six intercostal nerves supply the periphery.
+c.pt O hiato aórtico fica à frente de T12; o hiato esofágico, ao nível de T10; o forame da veia cava, entre T8 e T9. A hérnia diafragmática congênita leva órgãos abdominais ao tórax.
+c.en The aortic hiatus lies in front of T12; the oesophageal hiatus, at the level of T10; the caval foramen, between T8 and T9. A congenital diaphragmatic hernia lets abdominal organs move into the chest.
+r attached-to: sternum, ribs | supplied-by: inferior-phrenic-a, superior-phrenic-as | superior: heart, lungs | inferior: liver, stomach, spleen
+s SP:NBK519558; OS:11.4; GR:404-406
+k central tendon; phrenic nerve; congenital
+
+@ external-abdominal-oblique-m
+d.pt O maior e mais superficial dos três músculos planos do abdome. A parte carnosa ocupa o lado, e a aponeurose, a parede anterior. A margem inferior da aponeurose forma o ligamento inguinal.
+d.en Largest and most superficial of the three flat muscles of the abdomen. Its muscular part occupies the side and its aponeurosis the anterior wall. The lower border of the aponeurosis forms the inguinal ligament.
+f.pt Flete e roda o tronco, inclina-o lateralmente e comprime o abdome.
+f.en Flexes and rotates the trunk, bends it laterally and compresses the abdomen.
+o.pt Faces externas das oito últimas costelas.
+o.en External surfaces of the lower eight ribs.
+i.pt Linha alba, crista ilíaca e púbis.
+i.en Linea alba, iliac crest and pubis.
+n.pt Nervos intercostais inferiores (T7 a T12).
+n.en Lower intercostal nerves (T7 to T12).
+c.pt Sua aponeurose forma a parede anterior do canal inguinal.
+c.en Its aponeurosis forms the anterior wall of the inguinal canal.
+r innervated-by: intercostal-ns | attached-to: ribs, hip-bone, linea-alba, inguinal-ligament | medial: internal-abdominal-oblique-m
+s SP:NBK470334; SP:NBK551649; SP:NBK470204; OS:11.4; GR:409-411
+k inguinal canal
+
+@ internal-abdominal-oblique-m
+d.pt Músculo plano situado entre o oblíquo externo e o transverso do abdome, mais fino e menor que o oblíquo externo. Sua aponeurose participa das lâminas anterior e posterior da bainha do músculo reto do abdome.
+d.en Flat muscle between the external oblique and the transversus abdominis, thinner and smaller than the external oblique. Its aponeurosis contributes to the anterior and posterior layers of the rectus sheath.
+f.pt Flete e roda o tronco, inclina-o lateralmente e comprime o abdome.
+f.en Flexes and rotates the trunk, bends it laterally and compresses the abdomen.
+o.pt Ligamento inguinal, crista ilíaca e fáscia toracolombar.
+o.en Inguinal ligament, iliac crest and thoracolumbar fascia.
+i.pt Costelas inferiores e linha alba.
+i.en Lower ribs and linea alba.
+n.pt Nervos intercostais inferiores, ílio-hipogástrico e ilioinguinal.
+n.en Lower intercostal, iliohypogastric and ilio-inguinal nerves.
+c.pt Com o transverso, forma o teto do canal inguinal e a foice inguinal (tendão conjunto).
+c.en With the transversus abdominis it forms the roof of the inguinal canal and the conjoint tendon.
+r innervated-by: intercostal-ns, iliohypogastric-n, ilio-inguinal-n | attached-to: hip-bone, inguinal-ligament, ribs, linea-alba | lateral: external-abdominal-oblique-m | medial: transversus-abdominis-m
+s SP:NBK470334; SP:NBK470204; SP:NBK551649; GR:412-417
+k conjoint tendon; roof
+
+@ transversus-abdominis-m
+d.pt O mais profundo dos músculos planos do abdome, com fibras transversais. Sob ele está a fáscia transversal.
+d.en Deepest of the flat muscles of the abdomen, with transverse fibres. The transversalis fascia lies just beneath it.
+f.pt Comprime a cavidade abdominal, o que auxilia a expiração forçada, a defecação, a micção e o parto.
+f.en Compresses the abdominal cavity, which assists forceful exhalation, defecation, urination and childbirth.
+o.pt Ligamento inguinal, crista ilíaca, seis últimas cartilagens costais e fáscia toracolombar.
+o.en Inguinal ligament, iliac crest, cartilages of the lower six ribs and thoracolumbar fascia.
+i.pt Linha alba e púbis.
+i.en Linea alba and pubis.
+n.pt Nervos intercostais inferiores, ílio-hipogástrico e ilioinguinal.
+n.en Lower intercostal, iliohypogastric and ilio-inguinal nerves.
+r innervated-by: intercostal-ns, iliohypogastric-n, ilio-inguinal-n | attached-to: hip-bone, inguinal-ligament, linea-alba | lateral: internal-abdominal-oblique-m | medial: transversalis-fascia
+s SP:NBK470334; OS:11.4; GR:414-417
+k childbirth
+
+@ rectus-abdominis-m
+d.pt Músculo longo e plano que ocupa toda a extensão da frente do abdome, separado do par pela linha alba. Fica dentro da bainha formada pelas aponeuroses dos três músculos planos.
+d.en Long, flat muscle that extends along the whole length of the front of the abdomen, separated from its fellow by the linea alba. It lies in the sheath formed by the aponeuroses of the three flat muscles.
+f.pt Flete o tronco.
+f.en Flexes the trunk.
+o.pt Crista do púbis e sínfise púbica.
+o.en Crest of the pubis and pubic symphysis.
+i.pt Quinta, sexta e sétima cartilagens costais e processo xifoide.
+i.en Fifth, sixth and seventh costal cartilages and xiphoid process.
+n.pt Nervos intercostais inferiores.
+n.en Lower intercostal nerves.
+c.pt Abaixo da linha arqueada, situada a um terço da distância entre o umbigo e o púbis, as aponeuroses passam todas à frente do músculo; atrás resta só a fáscia transversal.
+c.en Below the arcuate line, one-third of the distance between the umbilicus and the pubis, all the aponeuroses pass in front of the muscle; only the transversalis fascia remains behind it.
+r innervated-by: intercostal-ns | supplied-by: inferior-epigastric-a, superior-epigastric-a | attached-to: hip-bone, sternum | medial: linea-alba | adjacent: pyramidalis-m
+s SP:NBK537153; SP:NBK470334; OS:11.4; GR:415-417
+k arcuate line
+
+@ pyramidalis-m
+d.pt Pequeno músculo triangular na parte inferior do abdome, à frente do reto e dentro da mesma bainha.
+d.en Small, triangular muscle at the lower part of the abdomen, in front of the rectus and within the same sheath.
+f.pt Tensiona a linha alba.
+f.en Tightens the linea alba.
+o.pt Púbis.
+o.en Pubis.
+i.pt Linha alba.
+i.en Linea alba.
+n.pt Em geral, T12.
+n.en Usually T12.
+v.pt Pode faltar em um ou nos dois lados.
+v.en It may be wanting on one or both sides.
+r attached-to: hip-bone, linea-alba | posterior: rectus-abdominis-m
+s SP:NBK470334; GR:416-417
+k linea alba
+
+@ linea-alba
+d.pt Rafe tendínea na linha mediana do abdome, do processo xifoide à sínfise púbica. Resulta da união das aponeuroses dos oblíquos e do transverso.
+d.en Tendinous raphe in the midline of the abdomen, from the xiphoid process to the pubic symphysis. It is formed by the blending of the aponeuroses of the obliques and the transversus.
+f.pt Une os músculos planos dos dois lados e separa os retos do abdome.
+f.en Joins the flat muscles of the two sides and separates the recti.
+c.pt É pouco vascularizada. Por isso a incisão mediana, feita através dela, sangra pouco e não secciona nervos.
+c.en It is poorly vascularised, so the midline incision made through it bleeds little and cuts no nerves.
+r attached-to: sternum, pubic-symphysis | lateral: rectus-abdominis-m
+s SP:NBK470334; GR:417
+k midline incision
+
+@ inguinal-ligament
+d.pt Margem inferior da aponeurose do oblíquo externo, estendida da espinha ilíaca anterossuperior ao tubérculo púbico. É contínua com a fáscia lata.
+d.en Lower border of the aponeurosis of the external oblique, stretching from the anterior superior iliac spine to the pubic tubercle. It is continuous with the fascia lata.
+f.pt Forma o assoalho do canal inguinal e o limite superior do trígono femoral.
+f.en Forms the floor of the inguinal canal and the upper border of the femoral triangle.
+c.pt Os vasos femorais, o nervo femoral e o iliopsoas passam sob ele para a coxa.
+c.en The femoral vessels, the femoral nerve and the iliopsoas pass beneath it into the thigh.
+r attached-to: hip-bone | superior: external-abdominal-oblique-m | posterior: femoral-n, femoral-a, femoral-v, iliopsoas-m
+s SP:NBK470204; SP:NBK541140; SP:NBK538501; GR:411
+k floor; anterior superior iliac spine
+
+@ quadratus-lumborum-m
+d.pt Músculo quadrilátero da parede posterior do abdome, ao lado da coluna lombar. Suas fibras formam três camadas, entre a crista ilíaca, a décima segunda costela e os processos transversos lombares.
+d.en Quadrilateral muscle of the posterior abdominal wall, lateral to the lumbar spine. Its fibres form three layers between the iliac crest, the twelfth rib and the lumbar transverse processes.
+f.pt Inclina a coluna lateralmente e fixa a última costela durante a inspiração.
+f.en Bends the vertebral column laterally and fixes the last rib during inspiration.
+o.pt Crista ilíaca e ligamento iliolombar.
+o.en Iliac crest and iliolumbar ligament.
+i.pt Margem inferior da última costela e processos transversos de L1 a L4.
+i.en Lower border of the last rib and transverse processes of L1 to L4.
+n.pt Décimo segundo nervo torácico e nervos ílio-hipogástrico e ilioinguinal.
+n.en Twelfth thoracic, iliohypogastric and ilio-inguinal nerves.
+r innervated-by: iliohypogastric-n, ilio-inguinal-n | attached-to: hip-bone, ribs | medial: psoas-major
+s SP:NBK535407; OS:11.4; GR:420
+k iliolumbar ligament
+
+@ levator-ani
+d.pt Músculo largo e fino que forma, com o coccígeo, o diafragma da pelve. Compreende o puborretal, o pubococcígeo e o iliococcígeo. O puborretal faz uma alça em torno da junção anorretal.
+d.en Broad, thin muscle that forms the pelvic diaphragm with the coccygeus. It comprises the puborectalis, the pubococcygeus and the iliococcygeus. The puborectalis forms a sling around the anorectal junction.
+f.pt Sustenta as vísceras pélvicas e, com os esfíncteres do ânus, mantém a continência e participa da defecação.
+f.en Supports the pelvic viscera and, with the anal sphincters, maintains continence and takes part in defecation.
+o.pt Púbis e arco tendíneo do músculo levantador do ânus.
+o.en Pubis and tendinous arch of the levator ani.
+i.pt Cóccix e rafe anococcígea.
+i.en Coccyx and anococcygeal raphe.
+n.pt Nervo para o músculo levantador do ânus (S3, S4) e ramos do nervo pudendo.
+n.en Nerve to the levator ani (S3, S4) and branches of the pudendal nerve.
+c.pt O nervo do levantador do ânus pode ser lesado no parto ou em cirurgias reconstrutivas da pelve.
+c.en The levator ani nerve may be injured during childbirth or pelvic reconstructive surgery.
+r innervated-by: pudendal-n | attached-to: hip-bone, coccyx, tendinous-arch-of-levator-ani | posterior: coccygeus-m | lateral: obturator-internus | adjacent: external-anal-sphincter
+s SP:NBK556078; SP:NBK482200; GR:422-424
+k anorectal junction; childbirth
+
+@ coccygeus-m
+d.pt Lâmina triangular de fibras musculares e tendíneas situada atrás do levantador do ânus.
+d.en Triangular plane of muscular and tendinous fibres situated behind the levator ani.
+f.pt Com o levantador do ânus e o piriforme, fecha a parte posterior da abertura inferior da pelve.
+f.en With the levator ani and the piriformis it closes the back part of the pelvic outlet.
+o.pt Espinha isquiática e ligamento sacroespinal.
+o.en Ischial spine and sacrospinous ligament.
+i.pt Margem do cóccix e último segmento do sacro.
+i.en Margin of the coccyx and lowest piece of the sacrum.
+n.pt Nervos sacrais S4 e S5.
+n.en Sacral nerves S4 and S5.
+r attached-to: hip-bone, sacrum, coccyx | anterior: levator-ani | superior: piriformis-m
+s SP:NBK482200; GR:424
+k sacrospinous ligament
+
+@ external-anal-sphincter
+d.pt Plano elíptico de fibras musculares em torno do canal anal, aderido à pele da margem do ânus.
+d.en Elliptical plane of muscular fibres around the anal canal, adherent to the skin at the margin of the anus.
+f.pt Mantém o ânus fechado por contração tônica e pode ser contraído voluntariamente.
+f.en Keeps the anus closed by tonic contraction and can be contracted voluntarily.
+n.pt Nervo pudendo.
+n.en Pudendal nerve.
+r innervated-by: pudendal-n | attached-to: coccyx | superior: levator-ani | medial: anal-canal
+s SP:NBK554531; GR:425-426
+k voluntary

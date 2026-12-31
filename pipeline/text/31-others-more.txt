@@ -1,0 +1,329 @@
+# Paranasal sinuses
+@ sinus-of-frontal-bone
+d.pt Cavidade com ar no osso frontal, atrás do arco superciliar e acima do olho. Um septo ósseo fino a separa da do outro lado.
+d.en Air-filled cavity in the frontal bone, behind the superciliary arch and above the eye. A thin bony septum separates it from the one on the other side.
+f.pt Aquece e umedece o ar inspirado e aumenta a ressonância da voz. Drena para o meato nasal médio.
+f.en Warms and humidifies the inhaled air and increases the resonance of the voice. It drains into the middle nasal meatus.
+v.pt Raramente é simétrico, porque o septo costuma desviar da linha mediana.
+v.en It is rarely symmetrical, because the septum frequently deviates from the midline.
+r adjacent: frontal-bone
+s GR:998; SP:NBK499826; SP:NBK532926; SP:NBK459258; OS:7.2
+k rarely symmetrical; middle meatus; resonance
+
+@ sinus-of-sphenoid-bone
+d.pt Cavidade com ar no corpo do osso esfenoide, abaixo da sela turca.
+d.en Air-filled cavity in the body of the sphenoid bone, below the sella turcica.
+f.pt Aquece e umedece o ar inspirado e aumenta a ressonância da voz.
+f.en Warms and humidifies the inhaled air and increases the resonance of the voice.
+c.pt A artéria carótida interna e o nervo óptico têm relação próxima com ele. Sua parede posterior é a via de acesso transesfenoidal à hipófise.
+c.en The internal carotid artery and the optic nerve are closely related to it. Its posterior wall is the route of the transsphenoidal approach to the pituitary gland.
+r superior: hypophysis | adjacent: internal-carotid-artery, optic-nerve | supplied-by: posterior-ethmoidal-artery
+s SP:NBK499826; OS:7.2; SP:NBK551529; SP:NBK532926; SP:NBK459258; GR:998
+k optic nerve; sella turcica; posterior wall of the sphenoid sinus
+
+@ anterior-cells-of-ethmoid-bone
+d.pt Grupo anterior das pequenas cavidades com ar do labirinto etmoidal, entre a parte superior da cavidade nasal e a órbita.
+d.en Anterior group of the small air-filled cavities of the ethmoidal labyrinth, between the upper part of the nasal cavity and the orbit.
+f.pt Aquecem e umedecem o ar inspirado. Drenam para o meato nasal médio.
+f.en They warm and humidify the inhaled air. They drain into the middle nasal meatus.
+c.pt Na sinusite etmoidal anterior, a secreção sai pelo meato médio.
+c.en In anterior ethmoid sinusitis, the discharge drains through the middle meatus.
+r supplied-by: anterior-ethmoidal-artery
+s GR:998; SP:NBK499826; SP:NBK532926; SP:NBK537063; OS:22.1
+k anterior ethmoiditis; middle meatus
+
+@ middle-cells-of-ethmoid-bone
+d.pt Grupo médio das pequenas cavidades com ar do labirinto etmoidal, entre a cavidade nasal e a órbita.
+d.en Middle group of the small air-filled cavities of the ethmoidal labyrinth, between the nasal cavity and the orbit.
+f.pt Aquecem e umedecem o ar inspirado. Drenam para o meato nasal médio.
+f.en They warm and humidify the inhaled air. They drain into the middle nasal meatus.
+r supplied-by: anterior-ethmoidal-artery
+s GR:998; SP:NBK537063; OS:22.1
+k middle meatus
+
+@ posterior-cells-of-ethmoid-bone
+d.pt Grupo posterior das pequenas cavidades com ar do labirinto etmoidal, entre a cavidade nasal e a órbita.
+d.en Posterior group of the small air-filled cavities of the ethmoidal labyrinth, between the nasal cavity and the orbit.
+f.pt Aquecem e umedecem o ar inspirado. Drenam para o meato nasal superior.
+f.en They warm and humidify the inhaled air. They drain into the superior nasal meatus.
+v.pt Podem se estender para os lados e para trás; essas extensões são as células de Onodi.
+v.en They may extend laterally and backward; these extensions are the Onodi cells.
+s GR:998; SP:NBK499826; SP:NBK532926; OS:22.1
+k onodi cells; superior meatus
+
+# Airways
+@ right-superior-lobar-bronchus
+d.pt Ramo do brônquio principal direito para o lobo superior do pulmão direito.
+d.en Branch of the right main bronchus for the superior lobe of the right lung.
+f.pt Ventila o lobo superior direito por três brônquios segmentares: apical, anterior e posterior.
+f.en Ventilates the right superior lobe through three segmental bronchi: apical, anterior and posterior.
+r branch-of: right-main-bronchus
+s SP:NBK470197; SP:NBK537353; SP:NBK459258
+k 3 segments; apical; lobar bronchi
+
+@ middle-lobar-bronchus
+d.pt Brônquio do lobo médio do pulmão direito.
+d.en Bronchus of the middle lobe of the right lung.
+f.pt Ventila o lobo médio por dois brônquios segmentares: lateral e medial.
+f.en Ventilates the middle lobe through two segmental bronchi: lateral and medial.
+s SP:NBK470197; SP:NBK537353; SP:NBK459258
+k medial and lateral segments
+
+@ right-inferior-lobar-bronchus
+d.pt Brônquio do lobo inferior do pulmão direito.
+d.en Bronchus of the inferior lobe of the right lung.
+f.pt Ventila o lobo inferior direito por cinco brônquios segmentares: superior, medial, anterior, lateral e posterior.
+f.en Ventilates the right inferior lobe through five segmental bronchi: superior, medial, anterior, lateral and posterior.
+s SP:NBK470197; SP:NBK537353; SP:NBK459258
+k superior medial anterior lateral
+
+@ left-superior-lobar-bronchus
+d.pt Ramo do brônquio principal esquerdo para o lobo superior do pulmão esquerdo.
+d.en Branch of the left main bronchus for the superior lobe of the left lung.
+f.pt Ventila o lobo superior esquerdo pelos brônquios segmentares apicoposterior, anterior e lingulares superior e inferior.
+f.en Ventilates the left superior lobe through the apicoposterior, anterior and superior and inferior lingular segmental bronchi.
+r branch-of: left-main-bronchus
+s SP:NBK470197; SP:NBK537353; SP:NBK459258
+k apicoposterior; superior lingular
+
+@ left-inferior-lobar-bronchus
+d.pt Ramo do brônquio principal esquerdo para o lobo inferior do pulmão esquerdo.
+d.en Branch of the left main bronchus for the inferior lobe of the left lung.
+f.pt Ventila o lobo inferior esquerdo.
+f.en Ventilates the left inferior lobe.
+r branch-of: left-main-bronchus
+s SP:NBK470197; SP:NBK537353; SP:NBK459258
+k lobar bronchi
+
+@ corniculate-cartilage
+d.pt Pequena cartilagem elástica par da laringe, sobre o ápice da cartilagem aritenóidea.
+d.en Small paired elastic cartilage of the larynx, on the apex of the arytenoid cartilage.
+f.pt Prolonga a cartilagem aritenóidea. Não recebe inserção de músculos.
+f.en Extends the arytenoid cartilage. It has no muscular insertions.
+r inferior: arytenoid-cartilage
+s SP:NBK470179; SP:NBK545265; GR:281
+k muscular insertions; elastic
+
+# Eye
+@ zonular-fibres
+d.pt Fibras finas que vão do corpo ciliar à lente.
+d.en Thin fibres that run from the ciliary body to the lens.
+f.pt Suspendem a lente. O músculo ciliar age sobre elas.
+f.en Suspend the lens. The ciliary muscle acts on them.
+s SP:NBK470534; SP:NBK482428
+k suspend the lens
+
+@ superior-tarsus
+d.pt Placa de tecido conjuntivo denso da pálpebra superior.
+d.en Plate of dense connective tissue in the upper eyelid.
+f.pt Dá sustentação à pálpebra. Contém as glândulas tarsais, ou de Meibomio.
+f.en Supports the eyelid. It contains the tarsal, or Meibomian, glands.
+r attached-to: levator-palpebrae-superioris
+s SP:NBK482304; SP:NBK536921; SP:NBK540964
+k main structural component; meibomian glands; dense connective tissue
+
+@ inferior-tarsus
+d.pt Placa de tecido conjuntivo denso da pálpebra inferior.
+d.en Plate of dense connective tissue in the lower eyelid.
+f.pt Dá sustentação à pálpebra. Contém glândulas tarsais, ou de Meibomio.
+f.en Supports the eyelid. It contains tarsal, or Meibomian, glands.
+s SP:NBK482304; GR:1026
+k main structural component; meibomian glands
+
+@ lacrimal-canaliculus
+d.pt Canal fino em cada pálpebra. Do ponto lacrimal, segue 2 mm na vertical, dobra em direção medial e corre de 8 a 10 mm.
+d.en Narrow channel in each eyelid. From the punctum it runs 2 mm vertically, turns medially and runs for 8 to 10 mm.
+f.pt Leva a lágrima ao saco lacrimal.
+f.en Carries the tears to the lacrimal sac.
+r continues-as: lacrimal-sac
+s SP:NBK482304; SP:NBK531487
+k punctum; common canaliculus
+
+@ common-tendinous-ring
+d.pt Anel tendíneo do fundo da órbita, preso junto ao canal óptico.
+d.en Tendinous ring at the back of the orbit, attached at the optic canal.
+f.pt Dá origem aos quatro músculos retos do olho.
+f.en Gives origin to the four rectus muscles of the eye.
+r attached-to: superior-rectus-muscle, inferior-rectus-muscle, medial-rectus-muscle, lateral-rectus-muscle
+s OS:11.3; SP:NBK519026; SP:NBK518978
+k annulus of zinn
+
+# Knee, ankle and foot
+@ medial-patellar-retinaculum
+d.pt Expansão fibrosa do músculo vasto medial, presa à base e à margem medial da patela.
+d.en Fibrous expansion of the vastus medialis muscle, attached to the base and medial border of the patella.
+f.pt Reforça a cápsula do joelho e ajuda a manter a patela no lugar.
+f.en Reinforces the knee capsule and helps to hold the patella in place.
+r attached-to: patella, vastus-medialis-muscle
+s SP:NBK538425; SP:NBK580477
+k reinforcing the joint capsule
+
+@ lateral-patellar-retinaculum
+d.pt Expansão fibrosa do músculo vasto lateral, presa à base e à margem lateral da patela.
+d.en Fibrous expansion of the vastus lateralis muscle, attached to the base and lateral border of the patella.
+f.pt Reforça a parte lateral da cápsula do joelho.
+f.en Reinforces the lateral part of the knee capsule.
+r attached-to: patella, vastus-lateralis-muscle
+s SP:NBK538425; GR:340
+k lateral patellar retinaculum
+
+@ superior-extensor-retinaculum-of-ankle
+d.pt Faixa transversal da fáscia da perna, acima do tornozelo, entre a tíbia e a fíbula.
+d.en Transverse band of the fascia of the leg, above the ankle, between the tibia and fibula.
+f.pt Mantém no lugar os tendões dos músculos extensores. O nervo fibular profundo e a artéria tibial anterior passam sob ela.
+f.en Holds the tendons of the extensor muscles in place. The deep fibular nerve and the anterior tibial artery pass beneath it.
+v.pt Em cerca de 25% dos casos, forma um túnel separado para o tendão do tibial anterior.
+v.en In about 25% of cases it forms a separate tunnel for the tibialis anterior tendon.
+r attached-to: tibia, fibula | posterior: deep-fibular-nerve, anterior-tibial-artery
+s SP:NBK513304; SP:NBK545158; GR:488
+k separate tunnel; transverse
+
+@ superior-fibular-retinaculum
+d.pt Faixa fibrosa da extremidade distal da fíbula à face lateral do calcâneo.
+d.en Fibrous band from the distal end of the fibula to the lateral side of the calcaneus.
+f.pt Mantém no lugar os tendões dos músculos fibulares longo e curto, atrás do maléolo lateral.
+f.en Holds the tendons of the fibularis longus and brevis muscles in place, behind the lateral malleolus.
+r attached-to: fibula, calcaneus
+s SP:NBK535427; GR:489
+k covers the peroneal muscle tendons
+
+@ sesamoid-bones-of-foot
+d.pt Dois ossos pequenos, medial e lateral, nos tendões do flexor curto do hálux, sob a cabeça do primeiro metatarsal.
+d.en Two small bones, medial and lateral, in the tendons of the flexor hallucis brevis, beneath the head of the first metatarsal bone.
+f.pt Protegem o tendão, reduzem o atrito e aumentam a alavanca do músculo.
+f.en Protect the tendon, reduce friction and give the muscle leverage.
+r articulates-with: metatarsal-bones
+s SP:NBK546698; SP:NBK578171; GR:277
+k sesamoid bones of the hallux
+
+# Deep back
+@ rotatores
+d.pt Músculos pequenos sob o multífido. Cada um vai do processo transverso à lâmina da vértebra acima.
+d.en Small muscles beneath the multifidus. Each runs from the transverse process to the lamina of the vertebra above.
+f.pt Fazem parte da camada profunda do dorso, com o semiespinal e o multífido, e ajudam a estabilizar a coluna.
+f.en Belong to the deep layer of the back, with the semispinalis and multifidus, and help to stabilise the column.
+o.pt Processos transversos das vértebras.
+o.en Transverse processes of the vertebrae.
+i.pt Lâmina da vértebra acima, até a raiz do processo espinhoso.
+i.en Lamina of the vertebra above, as far as the root of the spinous process.
+s GR:400; SP:NBK560691; SP:NBK459153; OS:11.3
+k intrinsic stabilizers; beneath the multifidus
+
+# Lymph nodes
+@ submental-nodes
+d.pt Linfonodos situados no trígono submentual, na frente do pescoço.
+d.en Nodes located in the submental triangle, at the front of the neck.
+f.pt Drenam o lábio inferior, o assoalho da boca e o ápice da língua.
+f.en Drain the lower lip, the floor of the mouth and the tip of the tongue.
+s SP:NBK554398; SP:NBK557717
+k submental triangle; apex of the tongue
+
+@ submandibular-nodes
+d.pt Linfonodos do trígono submandibular, junto à glândula submandibular.
+d.en Nodes of the submandibular triangle, next to the submandibular gland.
+f.pt Drenam a parte medial das pálpebras, a bochecha e a parte anterior da cavidade nasal.
+f.en Drain the medial part of the eyelids, the cheek and the anterior nasal cavity.
+r adjacent: submandibular-gland
+s SP:NBK537278; SP:NBK546659; SP:NBK544232; SP:NBK554398
+k medial eyelids; anterior nasal cavity
+
+@ pre-auricular-nodes
+d.pt Linfonodos à frente da orelha.
+d.en Nodes in front of the ear.
+f.pt Drenam a parte lateral das pálpebras e enviam a linfa aos linfonodos cervicais profundos.
+f.en Drain the lateral part of the eyelids and send the lymph to the deep cervical nodes.
+s SP:NBK536921; SP:NBK537278; SP:NBK441907
+k deep cervical lymph nodes
+
+@ mastoid-nodes
+d.pt Linfonodos sobre o processo mastoide, na inserção do músculo esternocleidomastóideo.
+d.en Nodes on the mastoid process, at the insertion of the sternocleidomastoid muscle.
+f.pt Drenam o couro cabeludo atrás da orelha.
+f.en Drain the scalp behind the ear.
+r adjacent: sternocleidomastoid-muscle
+s SP:NBK557717; SP:NBK551565; SP:NBK546687
+k posterior to the ear
+
+@ occipital-nodes
+d.pt Linfonodos junto à margem lateral do músculo trapézio, na nuca.
+d.en Nodes at the lateral border of the trapezius muscle, on the back of the neck.
+f.pt Drenam a parte posterior do couro cabeludo.
+f.en Drain the back of the scalp.
+r adjacent: trapezius-muscle
+s SP:NBK557717; SP:NBK541093; SP:NBK551565
+k lateral border of the trapezius
+
+@ retropharyngeal-nodes
+d.pt Linfonodos atrás da faringe, mediais à artéria carótida interna.
+d.en Nodes behind the pharynx, medial to the internal carotid artery.
+f.pt Recebem linfa da faringe e da parte posterior da cavidade nasal e a enviam aos linfonodos cervicais profundos.
+f.en Receive lymph from the pharynx and the posterior nasal cavity and send it to the deep cervical nodes.
+r lateral: internal-carotid-artery | anterior: pharynx
+s SP:NBK537044; SP:NBK544271; SP:NBK544232
+k behind the pharynx
+
+@ supraclavicular-nodes
+d.pt Linfonodos junto à margem superior da clavícula, no trígono cervical posterior.
+d.en Nodes along the upper border of the clavicle, in the posterior triangle of the neck.
+f.pt Recebem parte da linfa da mama. O do lado esquerdo recebe também linfa do abdome, pelo ducto torácico.
+f.en Receive part of the lymph of the breast. The one on the left side also receives lymph from the abdomen, through the thoracic duct.
+c.pt O linfonodo supraclavicular esquerdo é o linfonodo de Virchow.
+c.en The left supraclavicular node is the Virchow node.
+r inferior: clavicle | supplied-by: transverse-cervical-artery
+s SP:NBK551521; SP:NBK537289; SP:NBK554398; SP:NBK544300; SP:NBK547666
+k virchow node; posterior triangle; thoracic duct
+
+@ parasternal-nodes
+d.pt Linfonodos ao lado do esterno, junto aos vasos torácicos internos.
+d.en Nodes beside the sternum, along the internal thoracic vessels.
+f.pt Drenam de 20% a 25% da linfa da mama e a parte superior da parede do abdome.
+f.en Drain 20% to 25% of the lymph of the breast and the upper part of the abdominal wall.
+r adjacent: internal-thoracic-artery
+s SP:NBK547666; SP:NBK551649; SP:NBK535414
+k 20% to 25%; superior epigastric
+
+@ inferior-tracheobronchial-nodes
+d.pt Linfonodos abaixo da carina da traqueia, entre os brônquios principais.
+d.en Nodes below the carina of the trachea, between the main bronchi.
+f.pt Drenam os pulmões.
+f.en Drain the lungs.
+c.pt No câncer de pulmão, correspondem à estação 7, a dos linfonodos subcarinais.
+c.en In lung cancer they correspond to station 7, the subcarinal nodes.
+r superior: trachea
+s SP:NBK532863
+k station 7; subcarinal; lung cancer
+
+@ coeliac-nodes
+d.pt Linfonodos em volta do tronco celíaco.
+d.en Nodes around the coeliac trunk.
+f.pt Recebem a linfa do estômago, do fígado e, pelos linfonodos mesentéricos superiores, do intestino delgado.
+f.en Receive the lymph of the stomach, the liver and, through the superior mesenteric nodes, the small intestine.
+r adjacent: coeliac-trunk
+s SP:NBK482334; SP:NBK557720; SP:NBK459366; SP:NBK525959
+k celiac lymph nodes
+
+@ ileocolic-nodes
+d.pt De dez a vinte linfonodos, em cadeia em volta da artéria ileocólica.
+d.en From ten to twenty nodes, in a chain around the ileocolic artery.
+f.pt Recebem a linfa do ceco e do apêndice vermiforme e a enviam aos linfonodos mesentéricos superiores.
+f.en Receive the lymph of the caecum and the vermiform appendix and send it to the superior mesenteric nodes.
+s SP:NBK459205; GR:709
+k appendix and cecum; superior mesenteric nodes
+
+@ obturator-nodes
+d.pt Linfonodos do grupo medial dos ilíacos externos, na parede lateral da pelve.
+d.en Nodes of the medial group of the external iliac nodes, on the lateral wall of the pelvis.
+f.pt Drenam a próstata e recebem uma das vias de drenagem do útero.
+f.en Drain the prostate and receive one of the drainage pathways of the uterus.
+c.pt São local frequente de metástase do câncer de próstata.
+c.en They are a common site of metastasis from prostate cancer.
+s SP:NBK519552; SP:NBK538435
+k landing zone; prostatic cancer metastasis
+
+@ cubital-nodes
+d.pt Linfonodos junto ao cotovelo.
+d.en Nodes at the elbow.
+f.pt Drenam a mão e o lado medial do antebraço e enviam a linfa aos linfonodos axilares.
+f.en Drain the hand and the medial side of the forearm and send the lymph to the axillary nodes.
+s SP:NBK538494; SP:NBK538343; SP:NBK546603
+k medial side of the hand; axillary nodes
