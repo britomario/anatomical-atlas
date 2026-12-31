@@ -6,7 +6,7 @@ abstract: "Open, verifiable 3D atlas of human anatomy in English and Portuguese,
 authors:
   - family-names: Brito
     given-names: Mario
-version: 4.9.0
+version: 4.10.0
 date-released: 2026-12-31
 url: "https://anatomicalatlas.app"
 repository-code: "https://github.com/britomario/anatomical-atlas"

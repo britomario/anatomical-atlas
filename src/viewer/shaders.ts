@@ -1,4 +1,4 @@
-import { MATERIAL_COUNT } from './materials';
+import { CLEAR, MATERIAL_COUNT } from './materials';
 
 const HEAD = `#version 300 es
 precision highp float;
@@ -122,6 +122,7 @@ void main() {
   // Slight per-structure variation keeps neighbouring structures distinguishable.
   float id = hash(vec3(float(vPart) * 0.731, float(vPart) * 0.317, 3.7));
   albedo *= vMat == 39u ? 0.985 + 0.03 * id : 0.9 + 0.2 * id;
+  float lit = 1.0;
 
   if (b.y > 0.5) {
     if (b.y < 1.5) {
@@ -142,17 +143,33 @@ void main() {
       albedo *= mix(vec3(0.86, 0.8, 0.7), vec3(1.06, 1.05, 1.03), m);
     } else if (b.y < 3.5) {
       albedo *= 0.88 + 0.24 * noise(vRest * vec3(7.0, 2.0, 7.0));
-    } else {
+    } else if (b.y < 4.5) {
       float stripe = (vRest.x + vRest.y + vRest.z) * 3.2;
       float soft = max(fwidth(stripe), 0.04);
       float band = abs(fract(stripe) - 0.5) * 2.0;
       albedo *= mix(1.0, mix(0.82, 1.05, smoothstep(0.5 - soft, 0.5 + soft, band)), 1.0 - smoothstep(0.35, 0.9, soft));
+    } else {
+      vec4 eye = texelFetch(uAxis, ivec2(int(vPart) & 63, int(vPart) >> 6), 0);
+      vec3 q = vRest - eye.xyz;
+      if (eye.w < 0.0) {
+        // No light reaches the inside of the eyeball: that is why the pupil looks black.
+        if (dot(N, q) < 0.0) { albedo *= 0.06; lit = 0.0; }
+      } else {
+        // Fibres of the iris, from the pupil to the edge: colour only, the relief is that of the model.
+        float r = length(q.xy);
+        vec2 d = q.xy / max(r, 1e-4);
+        r /= eye.w;
+        float f = noise(vec3(d * 17.0, r * 2.5)) * 0.55 + noise(vec3(d * 43.0, r * 4.0 + 7.0)) * 0.45;
+        albedo *= mix(1.0, 0.45 + 1.1 * f, 1.0 - smoothstep(0.01, 0.04, uDetail));
+        albedo *= 1.0 + 0.4 * (1.0 - smoothstep(0.0, 0.16, abs(r - 0.5)));
+        albedo *= mix(1.0, 0.3, smoothstep(0.78, 1.0, r));
+      }
     }
   }
 
   float sel = vState.b, hov = vState.g, dim = vState.a;
   albedo = mix(albedo, uAccent, sel * 0.56);
-  float ao = vAo * vAo * 0.55 + vAo * 0.45;
+  float ao = (vAo * vAo * 0.55 + vAo * 0.45) * lit;
 
   float nl = dot(N, uKey), nv = max(dot(N, V), 0.001);
   float w = 0.18 + b.x * 0.34;
@@ -168,7 +185,8 @@ void main() {
   float nh = max(dot(N, H), 0.0), al = rough * rough;
   float dn = nh * nh * (al * al - 1.0) + 1.0;
   float fr = 0.04 + 0.96 * pow(1.0 - max(dot(H, V), 0.0), 5.0);
-  c += key * (al * al / (3.14159 * dn * dn)) * fr * 0.3 * clamp(nl, 0.0, 1.0) * ao;
+  vec3 gloss = key * (al * al / (3.14159 * dn * dn)) * fr * 0.3 * clamp(nl, 0.0, 1.0) * ao;
+  c += gloss;
   float rim = pow(1.0 - nv, 3.2);
   c += (1.0 - uPaper) * vec3(0.42, 0.52, 0.64) * rim * 0.42 * (0.35 + 0.65 * hemi) * ao * (0.5 + 0.5 * b.x);
   c *= 1.0 - uPaper * (0.12 + 0.45 * rim);
@@ -180,6 +198,16 @@ void main() {
   if (uPass == 0) { outColor = vec4(c, 1.0); return; }
   float o = vState.r;
   float alpha = pow(o, mix(1.7, 0.55, pow(1.0 - nv, 1.6)));
+  if (vMat == ${CLEAR}u && o > 0.3) {
+    // Clear as in life, with the glint of a wet surface; what lies behind the cornea keeps enough of a veil to be told once uncovered.
+    vec4 eye = texelFetch(uAxis, ivec2(int(vPart) & 63, int(vPart) >> 6), 0);
+    alpha *= mix(eye.w > 0.0 ? 0.1 : 0.6, 1.0, pow(1.0 - nv, 2.0));
+    // Where the cornea meets the sclera it is no longer clear.
+    if (eye.w > 0.0) alpha = max(alpha, 0.94 * smoothstep(0.78, 0.9, length(vRest.xy - eye.xy) / eye.w));
+    c = c * alpha + tonemap(gloss) * (1.0 - alpha);
+    outColor = vec4(c, alpha);
+    return;
+  }
   outColor = vec4(c * alpha, alpha);
 }`;
 

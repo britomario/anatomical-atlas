@@ -1,6 +1,6 @@
 {
   "name": "atlas-anatomico",
-  "version": "4.9.0",
+  "version": "4.10.0",
   "private": true,
   "type": "module",
   "description": "Atlas anatômico 3D interativo, bilíngue (PT/EN), com fontes rastreáveis",

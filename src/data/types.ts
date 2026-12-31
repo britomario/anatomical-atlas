@@ -95,4 +95,6 @@ type Range = [number, number, number, number];
  * place of its section among those it runs into: the highest covers the others]
  */
 export type PartRow = [string, Side, number, Range, Range, V3, V3, V3, V3, number, string, (0 | 1 | 2)?, number?];
+/** Finer geometry of some parts of the body: structure id, side, layer and range of each. */
+export interface DetailFile extends LodFile { step: number; parts: [string, Side, LayerId, Range][] }
 export interface ManifestFile { step: number; layers: { id: LayerId; hi: LodFile; lo: LodFile }[]; parts: PartRow[] }

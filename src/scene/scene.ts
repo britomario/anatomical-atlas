@@ -1,6 +1,6 @@
 import type { Atlas } from '../data/atlas';
 import { cutDepth, innerOf, INTERIORS, isWithin, organOf, overlayOf, restOf, type Overlay } from '../data/interior';
-import type { LayerId } from '../data/types';
+import type { DetailFile, LayerId } from '../data/types';
 import { app, STRATA, type AppState, type Theme } from '../state/app';
 import type { Pose } from '../viewer/camera';
 import { clamp, normalize, sub } from '../viewer/math';
@@ -22,8 +22,20 @@ const ORDER: LayerId[] = [
   'artery', 'vein', 'nerve', 'muscle-d', 'muscle-s', 'fascia', 'skin',
 ];
 const THIN: LayerId[] = ['nerve', 'artery', 'vein', 'lymph'];
-/** Transparent in life: drawn as glass so the iris shows, yet still clickable. */
-const CLEAR = new Set(['cornea', 'anterior-chamber-of-eyeball']);
+/** Transparent in life: drawn as glass so the iris and the pupil show, yet still clickable. */
+const CLEAR = new Set(['cornea', 'anterior-chamber-of-eyeball', 'lens', 'vitreous-body']);
+/** What has a finer geometry, fetched when it is first seen from close: height in view and distance from its centre, in cm. */
+const CLOSE_UP = { file: 'head', region: 'region:head', height: 70, reach: 25 };
+/** On this side the model has only a speck of these fibres, in the middle of the pupil: drawn when chosen. */
+const STRAY = { id: 'zonular-fibres', side: 'L' };
+type Corner = [number, number, number];
+const middle = (a: Corner, b: Corner) => a.map((v, k) => (v + b[k]) / 2) as Corner;
+/** Where the shader draws the fibres of the iris, the edge of the cornea and the dark of the eyeball. */
+const EYE: Record<string, (min: Corner, max: Corner) => [number, number, number, number]> = {
+  iris: (min, max) => [...middle(min, max), (max[0] - min[0]) / 2],
+  cornea: (min, max) => [...middle(min, max), (max[0] - min[0]) / 2],
+  retina: (min, max) => [...middle(min, max), -1],
+};
 export const WHOLE_BODY = { target: [0, 87, 0] as [number, number, number], yaw: 0, pitch: 0.02 };
 const BODY_RADIUS = 89;
 /** Least half width, in cm, shown around a part of an open organ, so that its place can still be told. */
@@ -54,6 +66,7 @@ export class Scene {
   private before: Pose | null = null;
   /** The eye came down from above because what is cut across was put together again; it goes back up with the next cut. */
   private lowered = false;
+  private asked = false;
   readonly light = lightweight();
 
   constructor(canvas: HTMLCanvasElement, private readonly atlas: Atlas, events: SceneEvents) {
@@ -66,6 +79,7 @@ export class Scene {
       max: row[6],
       offset: row[7],
       axis: row[8],
+      eye: EYE[row[0]]?.(row[5], row[6]),
       // Vessels and nerves, also those that show a section of their own.
       thin: THIN.includes(manifest.layers[row[2]].id) || row[11] === 1 || (row[11] === 2 && THIN.includes(atlas.parts[i].structure.layer!)),
       cut: row[11] ?? 0,
@@ -77,7 +91,10 @@ export class Scene {
       onHover: (part, x, y) => events.onHover(part === null ? null : { part, x, y }),
       onPick: (part) => events.onPick(part),
       onLayer: (id, state, loaded) => this.onLayer(id as LayerId, state, loaded),
-      onFrame: events.onFrame,
+      onFrame: (viewer) => {
+        events.onFrame(viewer);
+        this.approach();
+      },
       onContextLost: events.onContextLost,
     });
     this.viewer.reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -383,7 +400,8 @@ export class Scene {
       const opened = p.inside ? s.opened.has(p.inside) : p.structure.opens && s.opened.has(p.structure.id);
       if (p.inside ? !opened : opened) return;
       const mode = s.layers[p.layer];
-      const base = mode === 'off' || p.peel <= s.peel || s.hidden.has(p.structure.id) ? 0 : mode === 'ghost' ? 0.16 : CLEAR.has(p.structure.id) ? 0.43 : 1;
+      const stray = p.structure.id === STRAY.id && p.side === STRAY.side;
+      const base = stray || mode === 'off' || p.peel <= s.peel || s.hidden.has(p.structure.id) ? 0 : mode === 'ghost' ? 0.16 : CLEAR.has(p.structure.id) ? 0.43 : 1;
       const boneLike = p.layer === 'bone' || p.layer === 'joint';
       if (area) {
         if (picked) out.opacity = base;
@@ -426,6 +444,26 @@ export class Scene {
     const layer = manifest.layers.find((l) => l.id === id)!;
     const file = this.light ? layer.lo : layer.hi;
     return this.viewer.load({ id, url: `./models/${id}${this.light ? '.lo' : ''}.bin`, step: manifest.step, ...file }).catch(() => undefined);
+  }
+  /** Brings the finer geometry of what is seen from close. Without it, that of the layers stays. */
+  private async approach() {
+    const { inside, sceneReady, loading } = app.get();
+    if (this.asked || this.light || inside || !sceneReady || Object.keys(loading).length) return;
+    const { camera } = this.viewer;
+    if (camera.unitsPerPixel * camera.height > CLOSE_UP.height) return;
+    const { center } = this.viewer.boundsOf(this.atlas.partsOf(CLOSE_UP.region))!;
+    if (Math.hypot(...sub(center, camera.pose.target)) > CLOSE_UP.reach) return;
+    this.asked = true;
+    try {
+      const response = await fetch(`./models/${CLOSE_UP.file}.json`);
+      if (!response.ok) return;
+      const { parts, ...file } = (await response.json()) as DetailFile;
+      const at = new Map(this.atlas.parts.map((p) => [`${p.structure.id}/${p.side}/${p.layer}`, p.index]));
+      const ranges = new Map(parts.map(([id, side, layer, range]) => [at.get(`${id}/${side}/${layer}`)!, range]));
+      await this.viewer.refine({ ...file, id: CLOSE_UP.file, url: `./models/${CLOSE_UP.file}.bin` }, ranges);
+    } catch {
+      // Only finer geometry is missing.
+    }
   }
   private onLayer(id: LayerId, state: 'loading' | 'ready' | 'error', loaded: number) {
     const { loading, sceneReady } = app.get();

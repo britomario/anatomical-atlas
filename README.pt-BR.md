@@ -50,7 +50,7 @@ Cada vista tem endereço próprio: `#/femur`, `#/region:head`, `#/heart/inside`,
 | Pasta | Conteúdo |
 |---|---|
 | `content/` | Dados anatômicos, regiões, sistemas, referências e correções do modelo, em JSON |
-| `public/models/` | Geometria compactada em dois níveis de detalhe: 18 camadas do corpo e o interior do coração (`heart-in`), do encéfalo (`brain-in`), da perna direita (`leg-in`), da coxa direita (`thigh-in`) e do fêmur direito (`femur-in`) |
+| `public/models/` | Geometria compactada em dois níveis de detalhe: 18 camadas do corpo e o interior do coração (`heart-in`), do encéfalo (`brain-in`), da perna direita (`leg-in`), da coxa direita (`thigh-in`) e do fêmur direito (`femur-in`); `head.bin` e `head.json` trazem geometria mais fina da face, pedida só quando a cabeça é vista de perto |
 | `src/viewer/` | Motor WebGL2 |
 | `src/scene/`, `src/state/`, `src/data/` | Ligação entre dados, estado e cena |
 | `src/ui/`, `src/i18n/` | Interface (Preact) e seus textos nos dois idiomas |
@@ -79,13 +79,14 @@ Cada relação é gravada uma vez, na ponta que tem fonte; a interface deriva a 
 
 ## Regerar a geometria e os dados
 
-Só é necessário para mudar malhas ou textos. Os scripts são o registro do processo e dependem dos arquivos originais do Z-Anatomy e da HRA, que não estão neste repositório; a cópia em `pipeline/` não foi reexecutada a partir desta pasta. Ordem: `master`, `names_final`, `tree`, `build`, `skin`, `expose`, `final`, `views`, `final`, `neigh`, `inside`, `inside_brain`, `rename_capsule`, `inside_leg`, `inside_thigh`, `inside_femur`, `export`.
+Só é necessário para mudar malhas ou textos. Os scripts são o registro do processo e dependem dos arquivos originais do Z-Anatomy e da HRA, que não estão neste repositório; a cópia em `pipeline/` não foi reexecutada a partir desta pasta. Ordem: `master`, `names_final`, `tree`, `build`, `skin`, `expose`, `final`, `views`, `final`, `neigh`, `inside`, `inside_brain`, `rename_capsule`, `inside_leg`, `inside_thigh`, `inside_femur`, `head`, `export`.
 
 - `inside` monta o interior do coração a partir de `pipeline/heart/`, nesta ordem: `field`, `labels`, `walls`, `member`, `solids`, `leaflets`, `cords`, `vessels`, `scheme1`, `scheme2`, `scheme3`. Os três últimos desenham as peças esquemáticas.
 - `inside_brain` monta o interior do encéfalo a partir de `pipeline/brain/`, nesta ordem: `zoom`, `close`, `basins`, `tissue`, `tissue2`, `tissue3`, `tissue4`, `solids`. `tissue2` a `tissue4` desenham as peças esquemáticas e completam as que faltam. `capsule` é a medida que mostra que a malha "Lentiform nucleus" do modelo é a cápsula interna; `rename_capsule` corrige o nome e a cor dela na camada do corpo. Os afastamentos ficam em `inside_brain` e podem ser trocados sem refazer a geometria (`inside_brain.py <pasta> offsets`).
 - `inside_leg` monta o interior da perna direita só com o que está em `public/models/`: não precisa dos arquivos originais. Tampa as pontas abertas de vasos, nervos e tendões, dá 1 mm aos septos, desloca as artérias tibial anterior e fibular pelos pontos da tabela `COURSE` e grava, para cada peça, a ordem em que as faces se cobrem onde duas malhas se atravessam. Os afastamentos também podem ser trocados à parte (`inside_leg.py <pasta> offsets`).
 - `inside_thigh` faz o mesmo para a coxa direita, depois de `inside_leg`. Corta os nervos no ligamento inguinal, desloca o isquiático, o femoral e o safeno pelos pontos da tabela `COURSE`, leva as artérias perfurantes para trás do fêmur (`turn`) e os dois septos para o intervalo entre os músculos que separam (`slide`), e dá 1 mm à fáscia lata e aos septos.
 - `inside_femur` desenha as camadas do fêmur direito, depois de `inside_thigh`, também só com `public/models/`. Do modelo usa o contorno do osso e a área da cartilagem; as espessuras, medidas na figura 249 de Gray (1918), estão nas tabelas `side` e `mid`, e as linhas epifisiais, nas funções que seguem as figuras 253 e 254. Usa `pipeline/heart/nets.py`.
+- `head` prepara de novo, dos arquivos originais e com muito menos simplificação, os músculos, vasos e nervos da face, os dentes, a gengiva, as cartilagens do nariz e a parte da frente do olho. As formas são as do modelo de origem; as fibras da íris e o escuro da pupila são só cor, em `src/viewer/shaders.ts`.
 
 ## Para professores
 

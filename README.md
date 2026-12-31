@@ -50,7 +50,7 @@ Every view has its own address: `#/femur`, `#/region:head`, `#/heart/inside`, `#
 | Folder | Contents |
 |---|---|
 | `content/` | Anatomical data, regions, systems, references and corrections to the model, in JSON |
-| `public/models/` | Packed geometry in two levels of detail: 18 layers of the body and the inside of the heart (`heart-in`), brain (`brain-in`), right leg (`leg-in`), right thigh (`thigh-in`) and right femur (`femur-in`) |
+| `public/models/` | Packed geometry in two levels of detail: 18 layers of the body and the inside of the heart (`heart-in`), brain (`brain-in`), right leg (`leg-in`), right thigh (`thigh-in`) and right femur (`femur-in`); `head.bin` and `head.json` bring finer geometry of the face, fetched only when the head is seen from close |
 | `src/viewer/` | WebGL2 engine |
 | `src/scene/`, `src/state/`, `src/data/` | Link between data, state and scene |
 | `src/ui/`, `src/i18n/` | Interface (Preact) and its texts in both languages |
@@ -79,13 +79,14 @@ Each relation is stored once, at the end that has a source; the interface derive
 
 ## Regenerating the geometry and the data
 
-Needed only to change meshes or texts. The scripts are the record of the process and depend on the original files of Z-Anatomy and of the HRA, which are not in this repository; the copy in `pipeline/` has not been run again from this folder. Order: `master`, `names_final`, `tree`, `build`, `skin`, `expose`, `final`, `views`, `final`, `neigh`, `inside`, `inside_brain`, `rename_capsule`, `inside_leg`, `inside_thigh`, `inside_femur`, `export`.
+Needed only to change meshes or texts. The scripts are the record of the process and depend on the original files of Z-Anatomy and of the HRA, which are not in this repository; the copy in `pipeline/` has not been run again from this folder. Order: `master`, `names_final`, `tree`, `build`, `skin`, `expose`, `final`, `views`, `final`, `neigh`, `inside`, `inside_brain`, `rename_capsule`, `inside_leg`, `inside_thigh`, `inside_femur`, `head`, `export`.
 
 - `inside` builds the inside of the heart from `pipeline/heart/`, in this order: `field`, `labels`, `walls`, `member`, `solids`, `leaflets`, `cords`, `vessels`, `scheme1`, `scheme2`, `scheme3`. The last three draw the schematic parts.
 - `inside_brain` builds the inside of the brain from `pipeline/brain/`, in this order: `zoom`, `close`, `basins`, `tissue`, `tissue2`, `tissue3`, `tissue4`, `solids`. `tissue2` to `tissue4` draw the schematic parts and complete those that are missing. `capsule` is the measurement showing that the model's "Lentiform nucleus" mesh is the internal capsule; `rename_capsule` corrects its name and colour in the layer of the body. The spreading distances are in `inside_brain` and can be changed without redoing the geometry (`inside_brain.py <folder> offsets`).
 - `inside_leg` builds the inside of the right leg only from `public/models/`: it does not need the original files. It closes the open ends of vessels, nerves and tendons, gives the septa 1 mm, moves the anterior tibial and fibular arteries along the points of the `COURSE` table and records, for each part, the order in which faces cover one another where two meshes intersect. The spreading distances can also be changed separately (`inside_leg.py <folder> offsets`).
 - `inside_thigh` does the same for the right thigh, after `inside_leg`. It cuts the nerves at the inguinal ligament, moves the sciatic, femoral and saphenous nerves along the points of the `COURSE` table, takes the perforating arteries behind the femur (`turn`) and the two septa into the gap between the muscles they separate (`slide`), and gives the fascia lata and the septa 1 mm.
 - `inside_femur` draws the layers of the right femur, after `inside_thigh`, also only from `public/models/`. It takes from the model the outline of the bone and the area of the cartilage; the thicknesses, measured on figure 249 of Gray (1918), are in the `side` and `mid` tables, and the epiphysial lines, in the functions that follow figures 253 and 254. It uses `pipeline/heart/nets.py`.
+- `head` prepares again, from the original files and with far less simplification, the muscles, vessels and nerves of the face, the teeth, gums and nasal cartilages and the front of the eye. The forms are those of the source model; the fibres of the iris and the dark of the pupil are only colour, in `src/viewer/shaders.ts`.
 
 ## For teachers
 

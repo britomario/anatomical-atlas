@@ -26,6 +26,8 @@ export interface PartGeometry {
   offset: Vec3;
   /** Main axis, used to orient muscle fibres. */
   axis: Vec3;
+  /** Iris, cornea and retina: centre and radius, negative for the retina. Takes the place of the main axis. */
+  eye?: [number, number, number, number];
   /** Thin structures (nerves, vessels) get a wider hit area. */
   thin: boolean;
   /** What the cutting plane does: 0 nothing, 1 cuts it open, 2 cuts it and shows the solid section. */
@@ -64,6 +66,9 @@ export interface ViewerTheme {
   paper: boolean;
 }
 
+/** Runs of indices to draw: of the layer itself and of its parts that have a finer geometry. */
+interface Runs { own: number[]; fine: number[] }
+type Look = 'opaque' | 'ghost' | 'mask';
 interface LoadedLayer extends LayerGeometry {
   vao: WebGLVertexArrayObject;
   buffers: WebGLBuffer[];
@@ -71,7 +76,12 @@ interface LoadedLayer extends LayerGeometry {
   /** Start and count of the indices of each part. */
   ranges: Map<number, [number, number]>;
   inner: boolean;
-  runs: { opaque: number[]; ghost: number[]; mask: number[] };
+  runs: Record<Look, Runs>;
+}
+/** Finer geometry of some parts of the body, whatever their layer, drawn instead of the one they have there. */
+interface Detail extends LayerGeometry {
+  vao: WebGLVertexArrayObject;
+  ranges: Map<number, [number, number]>;
 }
 type PartPrograms = Record<'surface' | 'depth' | 'pick' | 'mask', Program>;
 
@@ -84,6 +94,9 @@ export function nextFrame(run: (now: number) => void): () => void {
   const id = requestAnimationFrame(run);
   return () => cancelAnimationFrame(id);
 }
+
+const noRuns = (): Record<Look, Runs> => ({ opaque: { own: [], fine: [] }, ghost: { own: [], fine: [] }, mask: { own: [], fine: [] } });
+const drawn = (l: LoadedLayer, look: Look) => l.runs[look].own.length + l.runs[look].fine.length > 0;
 
 const TEX_W = 64;
 const PICK_SIZE = 25;
@@ -102,8 +115,9 @@ export class Viewer {
   private worker: Worker;
   private layers = new Map<string, LoadedLayer>();
   private pending = new Map<string, Promise<void>>();
-  private jobs = new Map<number, { layer: LayerGeometry; resolve(): void; reject(e: Error): void }>();
+  private jobs = new Map<number, { layer: LayerGeometry; detail?: Detail['ranges']; resolve(): void; reject(e: Error): void }>();
   private jobId = 0;
+  private detail: Detail | null = null;
 
   private programs: PartPrograms & Record<'ao' | 'aoApply' | 'composite', Program>;
   /** The programs that draw structures, with the cutting plane; made the first time it is used. */
@@ -170,7 +184,7 @@ export class Viewer {
     this.stateBytes = new Uint8Array(TEX_W * h * 4);
     this.texState = createTexture(gl, gl.RGBA8, TEX_W, h, gl.NEAREST);
     this.texOffset = this.vectorTexture(parts.map((p) => [...p.offset, p.cut + p.level / 64]), h);
-    this.texAxis = this.vectorTexture(parts.map((p) => p.axis), h);
+    this.texAxis = this.vectorTexture(parts.map((p) => p.eye ?? p.axis), h);
     this.programs = {
       ...this.partPrograms((source) => source),
       ao: createProgram(gl, S.FULLSCREEN_VS, S.AO_FS),
@@ -340,9 +354,22 @@ export class Viewer {
     this.events.onLayer(layer.id, 'loading', 0);
     const job = new Promise<void>((resolve, reject) => this.jobs.set(id, { layer, resolve, reject }));
     this.pending.set(layer.id, job);
+    this.decode(id, layer, ranges);
+    return job;
+  }
+
+  /** Brings the finer geometry of some parts, which keep their place, their look and their layer. */
+  refine(layer: LayerGeometry, parts: Map<number, PartGeometry['range']>): Promise<void> {
+    const id = ++this.jobId;
+    const detail = new Map([...parts].map(([part, r]): [number, [number, number]] => [part, [r[2], r[3]]]));
+    const job = new Promise<void>((resolve, reject) => this.jobs.set(id, { layer, detail, resolve, reject }));
+    this.decode(id, layer, [...parts].flatMap(([part, r]) => [r[0], r[1], part]));
+    return job;
+  }
+
+  private decode(id: number, layer: LayerGeometry, ranges: number[]) {
     const request: DecodeRequest = { id, url: new URL(layer.url, document.baseURI).href, bytes: layer.bytes, ranges: new Uint32Array(ranges) };
     this.worker.postMessage(request, [request.ranges.buffer]);
-    return job;
   }
 
   isReady = (layer: string) => this.layers.has(layer);
@@ -399,7 +426,20 @@ export class Viewer {
   private onDecoded(m: DecodeMessage) {
     const job = this.jobs.get(m.id);
     if (!job) return;
-    const { layer } = job;
+    const { layer, detail } = job;
+    if (detail) {
+      if (m.type === 'progress') return;
+      this.jobs.delete(m.id);
+      if (m.type === 'error') {
+        job.reject(new Error(m.message));
+        return;
+      }
+      this.detail = { ...layer, vao: this.upload(m.vertices, m.indices).vao, ranges: detail };
+      this.dirtyState = true;
+      job.resolve();
+      this.invalidate();
+      return;
+    }
     if (m.type === 'progress') {
       this.events.onLayer(layer.id, 'loading', m.loaded);
       return;
@@ -413,7 +453,7 @@ export class Viewer {
     }
     const parts = this.parts.flatMap((p, i) => (p.layer === layer.id ? [i] : [])).sort((a, b) => this.parts[a].range[2] - this.parts[b].range[2]);
     const ranges = new Map(parts.map((id): [number, [number, number]] => [id, [this.parts[id].range[2], this.parts[id].range[3]]]));
-    this.layers.set(layer.id, { ...layer, ...this.upload(m.vertices, m.indices), parts, ranges, inner: this.parts[parts[0]].inner, runs: { opaque: [], ghost: [], mask: [] } });
+    this.layers.set(layer.id, { ...layer, ...this.upload(m.vertices, m.indices), parts, ranges, inner: this.parts[parts[0]].inner, runs: noRuns() });
     const solid = parts.filter((id) => this.parts[id].cut === 2);
     if (solid.length) {
       // The higher faces go last: the coarse depth of a pick takes them for level with those they cover.
@@ -472,7 +512,7 @@ export class Viewer {
     const s = section(solids.vertices, solids.indices, solids.parts, plane, axis);
     this.layers.set(SECTION, {
       ...layer, id: SECTION, indices: s.indices.length, ...this.upload(s.vertices, s.indices), parts: [...s.ranges.keys()], ranges: s.ranges, inner: true,
-      runs: { opaque: [], ghost: [], mask: [] },
+      runs: noRuns(),
     });
     this.dirtyState = true;
   }
@@ -606,20 +646,33 @@ export class Viewer {
     return true;
   }
 
-  /** Merges consecutive matching structures into [start, count] index runs. */
-  private runs(layer: LoadedLayer, test: (offset: number) => boolean): number[] {
-    const out: number[] = [];
-    let end = -1;
-    for (const id of layer.parts) {
-      if (!test(id * 4)) continue;
-      const [start, count] = layer.ranges.get(id)!;
-      if (start === end) out[out.length - 1] += count;
-      else out.push(start, count);
-      end = start + count;
-    }
-    // Past this many draw calls it is cheaper to draw everything and cull in the vertex shader.
-    if (out.length > 96) return [out[0], out[out.length - 2] + out[out.length - 1] - out[0]];
-    return out;
+  private runs(layer: LoadedLayer, test: (offset: number) => boolean): Runs {
+    // An organ explored from within is shown as it always was, among the geometry of the layers.
+    const fine = this.within || layer.id === SECTION ? undefined : this.detail?.ranges;
+    return { own: this.merge(layer.parts, layer.ranges, test, fine), fine: fine ? this.merge(layer.parts.filter((id) => fine.has(id)), fine, test) : [] };
+  }
+
+  /** Merges consecutive matching structures into [start, count] index runs, leaving out those drawn elsewhere. */
+  private merge(parts: number[], ranges: Map<number, [number, number]>, test: (offset: number) => boolean, elsewhere?: Map<number, unknown>): number[] {
+    const collect = (bridge: boolean) => {
+      const out: number[] = [];
+      let end = -1;
+      for (const id of parts) {
+        if (elsewhere?.has(id)) {
+          end = -1;
+          continue;
+        }
+        if (!test(id * 4)) continue;
+        const [start, count] = ranges.get(id)!;
+        if (end >= 0 && (bridge || start === end)) out[out.length - 1] = start + count - out[out.length - 2];
+        else out.push(start, count);
+        end = start + count;
+      }
+      return out;
+    };
+    const out = collect(false);
+    // Past this many draw calls it is cheaper to draw what lies between them too and cull it in the vertex shader.
+    return out.length > 96 ? collect(true) : out;
   }
 
   private bindPart(p: Program, viewProj: Mat4) {
@@ -640,23 +693,30 @@ export class Viewer {
     this.gl.bindTexture(this.gl.TEXTURE_2D, t);
   }
 
-  private drawLayer(p: Program, layer: LoadedLayer, runs: number[]) {
+  private drawLayer(p: Program, layer: LoadedLayer, runs: Runs) {
     const gl = this.gl;
-    gl.uniform3fv(p.u.uOrigin, layer.origin);
-    gl.uniform1f(p.u.uStep, layer.step);
-    gl.uniform1f(p.u.uExplode, layer.inner ? this.innerNow : this.explodeNow);
+    if (this.detail && runs.fine.length) this.drawRuns(p, this.detail, this.explodeNow, runs.fine);
+    if (!runs.own.length) return;
     // The faces of the section stand at the plane or a hair before it: they are not cut themselves.
     if (this.cut) gl.uniform1f(p.u.uCut, this.plane + Number(layer.id === SECTION));
-    gl.bindVertexArray(layer.vao);
     if (layer.id === this.shell) gl.enable(gl.CULL_FACE);
     const lift = layer.id === SECTION && this.cutter.axis === 1;
     if (lift) {
       gl.enable(gl.POLYGON_OFFSET_FILL);
       gl.polygonOffset(0, -LIFT);
     }
-    for (let i = 0; i < runs.length; i += 2) gl.drawElements(gl.TRIANGLES, runs[i + 1], gl.UNSIGNED_INT, runs[i] * 4);
+    this.drawRuns(p, layer, layer.inner ? this.innerNow : this.explodeNow, runs.own);
     gl.disable(gl.CULL_FACE);
     if (lift) gl.disable(gl.POLYGON_OFFSET_FILL);
+  }
+
+  private drawRuns(p: Program, { origin, step, vao }: LoadedLayer | Detail, explode: number, runs: number[]) {
+    const gl = this.gl;
+    gl.uniform3fv(p.u.uOrigin, origin);
+    gl.uniform1f(p.u.uStep, step);
+    gl.uniform1f(p.u.uExplode, explode);
+    gl.bindVertexArray(vao);
+    for (let i = 0; i < runs.length; i += 2) gl.drawElements(gl.TRIANGLES, runs[i + 1], gl.UNSIGNED_INT, runs[i] * 4);
   }
 
   private quad() {
@@ -705,7 +765,7 @@ export class Viewer {
     gl.uniform1i(surface.u.uPass, 0);
     for (let i = layers.length - 1; i >= 0; i--) this.drawLayer(surface, layers[i], layers[i].runs.opaque);
 
-    const hasMask = layers.some((l) => l.runs.mask.length);
+    const hasMask = layers.some((l) => drawn(l, 'mask'));
     const useAo = this.quality !== 'low';
     if (useAo || hasMask) {
       gl.bindFramebuffer(gl.READ_FRAMEBUFFER, t.msaa);
@@ -714,11 +774,11 @@ export class Viewer {
     }
     if (useAo) this.ambientOcclusion(t);
 
-    if (layers.some((l) => l.runs.ghost.length)) {
+    if (layers.some((l) => drawn(l, 'ghost'))) {
       gl.enable(gl.DEPTH_TEST);
       // What is explored goes first: the body around it, once drawn, would hide it.
       for (const l of [...layers.filter((x) => x.inner), ...layers.filter((x) => !x.inner)]) {
-        if (!l.runs.ghost.length) continue;
+        if (!drawn(l, 'ghost')) continue;
         // Depth first, then colour: only the nearest translucent surface of each layer blends.
         this.bindPart(depth, vp);
         gl.uniform1i(depth.u.uPass, 1);
@@ -766,7 +826,7 @@ export class Viewer {
         } else gl.disable(gl.DEPTH_TEST);
         gl.colorMask(!visible, visible, false, false);
         gl.uniform4f(mask.u.uChannel, visible ? 0 : 1, visible ? 1 : 0, 0, 0);
-        for (const l of layers) if (l.runs.mask.length) this.drawLayer(mask, l, l.runs.mask);
+        for (const l of layers) if (drawn(l, 'mask')) this.drawLayer(mask, l, l.runs.mask);
       }
       gl.disable(gl.POLYGON_OFFSET_FILL);
       gl.colorMask(true, true, true, true);
@@ -886,13 +946,13 @@ export class Viewer {
     this.bindPart(p, viewProj);
     gl.uniform1f(p.u.uPickMin, 0.42);
     for (const l of this.layers.values()) {
-      const merged = l.runs.ghost.length ? [0, l.indices] : l.runs.opaque;
-      if (merged.length) this.drawLayer(p, l, merged);
+      if (drawn(l, 'ghost')) this.drawLayer(p, l, { own: [0, l.indices], fine: [] });
+      else if (drawn(l, 'opaque')) this.drawLayer(p, l, l.runs.opaque);
     }
     if (!this.within) return;
     gl.clear(gl.DEPTH_BUFFER_BIT);
     gl.uniform1f(p.u.uPickMin, 0.995);
-    for (const l of this.layers.values()) if (l.runs.opaque.length) this.drawLayer(p, l, l.runs.opaque);
+    for (const l of this.layers.values()) if (drawn(l, 'opaque')) this.drawLayer(p, l, l.runs.opaque);
   }
 
   /** Reads the structure under a point, widening the search for touch and thin structures. */

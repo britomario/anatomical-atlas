@@ -8,7 +8,7 @@ interface Tissue {
   rough: number;
   /** Subsurface softness, 0 (bone, enamel) to 1 (soft tissue). */
   sss: number;
-  /** Procedural detail: 0 none, 1 muscle fibre, 2 bone grain, 3 fascia weave, 4 hatching of what is only drawn as a scheme. */
+  /** Procedural detail: 0 none, 1 muscle fibre, 2 bone grain, 3 fascia weave, 4 hatching of what is only drawn as a scheme, 5 iris and retina. */
   pattern: number;
 }
 const t = (color: string, rough: number, sss: number, pattern = 0): Tissue => ({ color, rough, sss, pattern });
@@ -40,7 +40,7 @@ const TISSUES: Tissue[] = [
   /* dura        */ t('#b9adab', 0.55, 0.45, 3),
   /* sclera      */ t('#efe9e0', 0.25, 0.4),
   /* clear       */ t('#a9c6cf', 0.12, 0.5),
-  /* iris        */ t('#5f7c80', 0.35, 0.3),
+  /* iris        */ t('#5f7c80', 0.35, 0.3, 5),
   /* gland       */ t('#cf9a6c', 0.48, 0.6),
   /* mucosa      */ t('#cf8379', 0.36, 0.7),
   /* intestine   */ t('#d79c88', 0.36, 0.7),
@@ -115,6 +115,8 @@ export function hexToLinear(hex: string): [number, number, number] {
 }
 
 export const MATERIAL_COUNT = TISSUES.length;
+/** Transparent media of the eye: cornea, chamber, lens and vitreous body. */
+export const CLEAR = 25;
 /** What the solid section of a tissue is painted with: cut muscle for the myocardium, the pericardium without its hatching, darker shades for the great masses of the brain. */
 export const CUT_FACE: Record<number, number> = { 14: 49, 52: 49, 54: 46 };
 for (let own = 56; own < 76; own++) CUT_FACE[own] = own;
