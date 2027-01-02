@@ -191,7 +191,7 @@ export class Viewer {
       aoApply: createProgram(gl, S.FULLSCREEN_VS, S.AO_APPLY_FS),
       composite: createProgram(gl, S.FULLSCREEN_VS, S.COMPOSITE_FS),
     };
-    this.pickFbo = createFramebuffer(gl, createTexture(gl, gl.RGBA8, PICK_SIZE, PICK_SIZE, gl.NEAREST), createTexture(gl, gl.DEPTH_COMPONENT16, PICK_SIZE, PICK_SIZE, gl.NEAREST));
+    this.pickFbo = createFramebuffer(gl, createTexture(gl, gl.RGBA8, PICK_SIZE, PICK_SIZE, gl.NEAREST), createTexture(gl, gl.DEPTH_COMPONENT24, PICK_SIZE, PICK_SIZE, gl.NEAREST));
     this.emptyVao = gl.createVertexArray()!;
     this.worker = new Worker(workerUrl, { type: 'module' });
     this.worker.onmessage = (e: MessageEvent<DecodeMessage>) => this.onDecoded(e.data);
@@ -456,7 +456,7 @@ export class Viewer {
     this.layers.set(layer.id, { ...layer, ...this.upload(m.vertices, m.indices), parts, ranges, inner: this.parts[parts[0]].inner, runs: noRuns() });
     const solid = parts.filter((id) => this.parts[id].cut === 2);
     if (solid.length) {
-      // The higher faces go last: the coarse depth of a pick takes them for level with those they cover.
+      // The higher faces go last: from afar the depth buffer takes them for level with those they cover.
       const order = solid.map((id) => this.solid(id, m)).sort((a, b) => a.level - b.level);
       this.solids.set(layer.id, { layer, vertices: m.vertices, indices: m.indices, parts: order, drawn: null });
       this.drawSection();
